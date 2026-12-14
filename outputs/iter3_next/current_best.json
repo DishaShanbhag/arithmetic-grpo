@@ -1,0 +1,26 @@
+{
+ "name": "3a",
+ "adapter": "/content/drive/MyDrive/project 2/outputs/iter3a/final_adapter",
+ "greedy": {
+  "n_wrong": 7,
+  "n": 600,
+  "hit_128": 0,
+  "max_tokens": 119,
+  "by_template": {
+   "(N - N) * N": 1.0,
+   "N * N": 1.0,
+   "N * N - N": 0.94,
+   "N + N": 1.0,
+   "N + N * N": 0.99,
+   "N - N": 1.0
+  },
+  "wrong_by_split": {
+   "dev": 4,
+   "val": 3
+  }
+ },
+ "sampled": {
+  "val": 17,
+  "dev": 22
+ }
+}

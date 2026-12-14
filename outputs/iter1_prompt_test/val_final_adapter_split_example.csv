@@ -1,0 +1,879 @@
+id,expression,template,answer,completion,pred,correct,split,n_tokens
+validation_0000,69 - 41,N - N,28,"69 - 41 = 28
+FINAL: 28
+",28,True,False,17
+validation_0001,17 * 9,N * N,153,"17 * 9 = 153
+FINAL: 153
+",153,True,False,18
+validation_0002,79 - 78,N - N,1,"79 - 78 = 1
+FINAL: 1
+",1,True,False,15
+validation_0003,66 * 78 - 26,N * N - N,5122,"66 * 78 = 5268
+5268 - 26 = 5242
+FINAL: 5242",5242,False,False,35
+validation_0004,50 + 8 * 9,N + N * N,122,"First, do the multiplication inside the parentheses: 8 * 9 = 72
+Then, add the result to 50: 50 + 72 = 122
+FINAL: 122
+",122,True,False,49
+validation_0005,31 + 89,N + N,120,"31 + 89 = 120
+FINAL: 120
+",120,True,False,19
+validation_0006,(75 - 23) * 7,(N - N) * N,364,"75 - 23 = 52
+52 * 7 = 364
+FINAL: 364",364,True,False,28
+validation_0007,25 + 47,N + N,72,"25 + 47 = 72
+FINAL: 72",72,True,False,16
+validation_0008,22 + 45,N + N,67,"22 + 45 = 67
+FINAL: 67",67,True,False,16
+validation_0009,39 * 64 - 29,N * N - N,2467,"39 * 64 = 2576
+2576 - 29 = 2547
+FINAL: 2547",2547,False,False,35
+validation_0010,42 * 7,N * N,294,"42 * 7 = 294
+FINAL: 294",294,True,False,17
+validation_0011,86 + 5 * 7,N + N * N,121,"First, do the multiplication inside the parentheses: 5 * 7 = 35
+Then, add the result to 86: 86 + 35 = 121
+FINAL: 121
+",121,True,False,49
+validation_0012,24 * 3,N * N,72,"24 * 3 = 72
+FINAL: 72
+",72,True,False,16
+validation_0013,49 + 2 * 4,N + N * N,57,"First, do the multiplication inside the parentheses: 2 * 4 = 8
+Then, add the result to 49: 49 + 8 = 57
+FINAL: 57
+",57,True,False,45
+validation_0014,(99 - 42) * 8,(N - N) * N,456,"99 - 42 = 57
+57 * 8 = 456
+FINAL: 456",456,True,False,28
+validation_0015,45 * 2,N * N,90,"45 * 2 = 90
+FINAL: 90",90,True,False,15
+validation_0016,15 * 8,N * N,120,"15 * 8 = 120
+FINAL: 120",120,True,False,17
+validation_0017,46 + 83,N + N,129,"46 + 83 = 129
+FINAL: 129",129,True,False,18
+validation_0018,(75 - 57) * 5,(N - N) * N,90,"75 - 57 = 18
+18 * 5 = 90
+FINAL: 90",90,True,False,26
+validation_0019,73 + 3 * 6,N + N * N,91,"First, do the multiplication inside the parentheses: 3 * 6 = 18
+Then, add the result to 73: 73 + 18 = 91
+FINAL: 91
+",91,True,False,47
+validation_0020,72 * 85 - 44,N * N - N,6076,"72 * 85 = 6120
+6120 - 44 = 6076
+FINAL: 6076",6076,True,False,35
+validation_0021,(89 - 18) * 6,(N - N) * N,426,"89 - 18 = 71
+71 * 6 = 426
+FINAL: 426",426,True,False,28
+validation_0022,85 + 94,N + N,179,"85 + 94 = 179
+FINAL: 179
+",179,True,False,19
+validation_0023,84 - 13,N - N,71,"84 - 13 = 71
+FINAL: 71",71,True,False,16
+validation_0024,(65 - 19) * 9,(N - N) * N,414,"65 - 19 = 46
+46 * 9 = 414
+FINAL: 414",414,True,False,28
+validation_0025,22 + 5 * 6,N + N * N,52,"First, do the multiplication inside the parentheses: 5 * 6 = 30
+Then, add the result to the first number: 22 + 30 = 52
+FINAL: 52
+",52,True,False,47
+validation_0026,39 + 65,N + N,104,"39 + 65 = 104
+FINAL: 104
+",104,True,False,19
+validation_0027,(65 - 33) * 5,(N - N) * N,160,"65 - 33 = 32
+32 * 5 = 160
+FINAL: 160",160,True,False,28
+validation_0028,92 * 3,N * N,276,"92 * 3 = 276
+FINAL: 276
+",276,True,False,18
+validation_0029,75 + 3 * 5,N + N * N,90,"First, do the multiplication inside the parentheses: 3 * 5 = 15
+Then, add the result to 75: 75 + 15 = 90
+FINAL: 90
+",90,True,False,47
+validation_0030,44 + 76,N + N,120,"44 + 76 = 120
+FINAL: 120",120,True,False,18
+validation_0031,(36 - 15) * 8,(N - N) * N,168,"36 - 15 = 21
+21 * 8 = 168
+FINAL: 168",168,True,False,28
+validation_0032,(99 - 52) * 7,(N - N) * N,329,"99 - 52 = 47
+47 * 7 = 329
+FINAL: 329",329,True,False,28
+validation_0033,(93 - 93) * 9,(N - N) * N,0,"93 - 93 = 0
+0 * 9 = 0
+FINAL: 0
+",0,True,False,23
+validation_0034,68 + 4 * 8,N + N * N,100,"First, do the multiplication inside the parentheses: 4 * 8 = 32
+Then, add the result to 68: 68 + 32 = 100
+FINAL: 100
+",100,True,False,49
+validation_0035,32 * 2,N * N,64,"32 * 2 = 64
+FINAL: 64
+",64,True,False,16
+validation_0036,46 - 38,N - N,8,"46 - 38 = 8
+FINAL: 8
+",8,True,False,15
+validation_0037,33 * 9,N * N,297,"33 * 9 = 297
+FINAL: 297",297,True,False,17
+validation_0038,79 + 87,N + N,166,"79 + 87 = 166
+FINAL: 166",166,True,False,18
+validation_0039,18 * 75 - 86,N * N - N,1264,"18 * 75 = 1350
+1350 - 86 = 1264
+FINAL: 1264",1264,True,False,35
+validation_0040,13 * 67 - 84,N * N - N,787,"13 * 67 = 871
+871 - 84 = 787
+FINAL: 787",787,True,False,31
+validation_0041,96 + 3 * 3,N + N * N,105,"First, do the multiplication inside the parentheses: 3 * 3 = 9
+Then, add the result to 96: 96 + 9 = 105
+FINAL: 105
+",105,True,False,47
+validation_0042,16 * 61 - 38,N * N - N,938,"16 * 61 = 976
+976 - 38 = 938
+FINAL: 938",938,True,False,31
+validation_0043,65 + 97,N + N,162,"65 + 97 = 162
+FINAL: 162",162,True,False,18
+validation_0044,88 * 2,N * N,176,"88 * 2 = 176
+FINAL: 176",176,True,False,17
+validation_0045,11 * 49 - 65,N * N - N,474,"11 * 49 = 539
+539 - 65 = 474
+FINAL: 474",474,True,False,31
+validation_0046,40 * 95 - 50,N * N - N,3750,"40 * 95 = 3800
+3800 - 50 = 3750
+FINAL: 3750",3750,True,False,35
+validation_0047,43 * 8,N * N,344,"43 * 8 = 344
+FINAL: 344
+",344,True,False,18
+validation_0048,13 * 8,N * N,104,"13 * 8 = 104
+FINAL: 104
+",104,True,False,18
+validation_0049,98 + 5 * 9,N + N * N,143,"First, do the multiplication inside the parentheses: 5 * 9 = 45
+Then, add the result to 98: 98 + 45 = 143
+FINAL: 143
+",143,True,False,49
+validation_0050,70 + 5 * 8,N + N * N,110,"First, do the multiplication inside the parentheses: 5 * 8 = 40
+Then, add the result to 70: 70 + 40 = 110
+FINAL: 110
+",110,True,False,49
+validation_0051,47 + 77,N + N,124,"47 + 77 = 124
+FINAL: 124",124,True,False,18
+validation_0052,57 + 69,N + N,126,"57 + 69 = 126
+FINAL: 126",126,True,False,18
+validation_0053,40 * 5,N * N,200,"40 * 5 = 200
+FINAL: 200",200,True,False,17
+validation_0054,26 * 2,N * N,52,"26 * 2 = 52
+FINAL: 52
+",52,True,False,16
+validation_0055,(82 - 62) * 8,(N - N) * N,160,"82 - 62 = 20
+20 * 8 = 160
+FINAL: 160
+",160,True,False,29
+validation_0056,59 - 15,N - N,44,"59 - 15 = 44
+FINAL: 44",44,True,False,16
+validation_0057,28 * 7,N * N,196,"28 * 7 = 196
+FINAL: 196
+",196,True,False,18
+validation_0058,39 * 6,N * N,234,"39 * 6 = 234
+FINAL: 234",234,True,False,17
+validation_0059,40 + 3 * 6,N + N * N,58,"First, do the multiplication inside the parentheses: 3 * 6 = 18
+Then, add the result to 40: 40 + 18 = 58
+FINAL: 58
+",58,True,False,47
+validation_0060,44 * 8,N * N,352,"44 * 8 = 352
+FINAL: 352
+",352,True,False,18
+validation_0061,(72 - 58) * 5,(N - N) * N,70,"72 - 58 = 14
+14 * 5 = 70
+FINAL: 70",70,True,False,26
+validation_0062,37 + 99,N + N,136,"37 + 99 = 136
+FINAL: 136
+",136,True,False,19
+validation_0063,28 - 18,N - N,10,"28 - 18 = 10
+FINAL: 10",10,True,False,16
+validation_0064,58 + 2 * 5,N + N * N,68,"First, do the multiplication inside the parentheses: 2 * 5 = 10
+Then, add the result to 58: 58 + 10 = 68
+FINAL: 68
+",68,True,False,47
+validation_0065,63 * 73 - 16,N * N - N,4583,"63 * 73 = 4529
+4529 - 16 = 4513
+FINAL: 4513",4513,False,False,35
+validation_0066,56 * 78 - 25,N * N - N,4343,"56 * 78 = 4368
+4368 - 25 = 4343
+FINAL: 4343",4343,True,False,35
+validation_0067,(84 - 11) * 4,(N - N) * N,292,"84 - 11 = 73
+73 * 4 = 292
+FINAL: 292",292,True,False,28
+validation_0068,27 * 56 - 19,N * N - N,1493,"27 * 56 = 1512
+1512 - 19 = 1493
+FINAL: 1493",1493,True,False,35
+validation_0069,(66 - 41) * 5,(N - N) * N,125,"66 - 41 = 25
+25 * 5 = 125
+FINAL: 125",125,True,False,28
+validation_0070,84 - 57,N - N,27,"84 - 57 = 27
+FINAL: 27",27,True,False,16
+validation_0071,11 * 46 - 93,N * N - N,413,"11 * 46 = 506
+506 - 93 = 413
+FINAL: 413",413,True,False,31
+validation_0072,31 * 9,N * N,279,"31 * 9 = 279
+FINAL: 279
+",279,True,False,18
+validation_0073,(77 - 60) * 9,(N - N) * N,153,"77 - 60 = 17
+17 * 9 = 153
+FINAL: 153",153,True,False,28
+validation_0074,60 - 38,N - N,22,"60 - 38 = 22
+FINAL: 22
+",22,True,False,17
+validation_0075,21 * 7,N * N,147,"21 * 7 = 147
+FINAL: 147",147,True,False,17
+validation_0076,46 - 31,N - N,15,"46 - 31 = 15
+FINAL: 15
+",15,True,False,17
+validation_0077,62 - 50,N - N,12,"62 - 50 = 12
+FINAL: 12
+",12,True,False,17
+validation_0078,(75 - 54) * 2,(N - N) * N,42,"75 - 54 = 21
+21 * 2 = 42
+FINAL: 42",42,True,False,26
+validation_0079,12 + 74,N + N,86,"12 + 74 = 86
+FINAL: 86
+",86,True,False,17
+validation_0080,16 + 4 * 5,N + N * N,36,"First, do the multiplication inside the parentheses: 4 * 5 = 20
+Then, add the result to 16: 16 + 20 = 36
+FINAL: 36
+",36,True,False,47
+validation_0081,70 - 68,N - N,2,"70 - 68 = 2
+FINAL: 2
+",2,True,False,15
+validation_0082,45 - 30,N - N,15,"45 - 30 = 15
+FINAL: 15
+",15,True,False,17
+validation_0083,36 * 81 - 62,N * N - N,2854,"36 * 81 = 2916
+2916 - 62 = 2854
+FINAL: 2854",2854,True,False,35
+validation_0084,45 + 88,N + N,133,"45 + 88 = 133
+FINAL: 133",133,True,False,18
+validation_0085,17 + 67,N + N,84,"17 + 67 = 84
+FINAL: 84",84,True,False,16
+validation_0086,40 + 92,N + N,132,"40 + 92 = 132
+FINAL: 132",132,True,False,18
+validation_0087,28 + 59,N + N,87,"28 + 59 = 87
+FINAL: 87",87,True,False,16
+validation_0088,65 + 2 * 9,N + N * N,83,"First, do the multiplication inside the parentheses: 2 * 9 = 18
+Then, add the result to 65: 65 + 18 = 83
+FINAL: 83
+",83,True,False,47
+validation_0089,97 - 40,N - N,57,"97 - 40 = 57
+FINAL: 57",57,True,False,16
+validation_0090,(90 - 36) * 8,(N - N) * N,432,"90 - 36 = 54
+54 * 8 = 432
+FINAL: 432",432,True,False,28
+validation_0091,43 - 39,N - N,4,"43 - 39 = 4
+FINAL: 4
+",4,True,False,15
+validation_0092,90 + 3 * 9,N + N * N,117,"First, do the multiplication inside the parentheses: 3 * 9 = 27
+Then, add the result to 90: 90 + 27 = 117
+FINAL: 117",117,True,False,48
+validation_0093,15 + 37,N + N,52,"15 + 37 = 52
+FINAL: 52
+",52,True,False,17
+validation_0094,31 + 54,N + N,85,"31 + 54 = 85
+FINAL: 85
+",85,True,False,17
+validation_0095,57 * 79 - 22,N * N - N,4481,"57 * 79 = 4483
+4483 - 22 = 4461
+FINAL: 4461",4461,False,False,35
+validation_0096,57 + 95,N + N,152,"57 + 95 = 152
+FINAL: 152
+",152,True,False,19
+validation_0097,30 * 37 - 71,N * N - N,1039,"30 * 37 = 1110
+1110 - 71 = 1039
+FINAL: 1039",1039,True,False,35
+validation_0098,31 + 48,N + N,79,"31 + 48 = 79
+FINAL: 79
+",79,True,False,17
+validation_0099,87 + 94,N + N,181,"87 + 94 = 181
+FINAL: 181
+",181,True,False,19
+validation_0100,45 * 4,N * N,180,"45 * 4 = 180
+FINAL: 180",180,True,False,17
+validation_0101,39 + 80,N + N,119,"39 + 80 = 119
+FINAL: 119",119,True,False,18
+validation_0102,52 + 6 * 8,N + N * N,100,"First, do the multiplication inside the parentheses: 6 * 8 = 48
+Then, add the result to 52: 52 + 48 = 100
+FINAL: 100
+",100,True,False,49
+validation_0103,72 + 3 * 7,N + N * N,93,"First, do the multiplication inside the parentheses: 3 * 7 = 21
+Then, add the result to 72: 72 + 21 = 93
+FINAL: 93
+",93,True,False,47
+validation_0104,(86 - 29) * 8,(N - N) * N,456,"86 - 29 = 57
+57 * 8 = 456
+FINAL: 456",456,True,False,28
+validation_0105,79 * 9,N * N,711,"79 * 9 = 711
+FINAL: 711",711,True,False,17
+validation_0106,21 * 62 - 88,N * N - N,1214,"21 * 62 = 1302
+1302 - 88 = 1214
+FINAL: 1214",1214,True,False,35
+validation_0107,(53 - 34) * 8,(N - N) * N,152,"53 - 34 = 19
+19 * 8 = 152
+FINAL: 152
+",152,True,False,29
+validation_0108,78 * 97 - 68,N * N - N,7498,"78 * 97 = 7546
+68 + 7546 = 7614
+FINAL: 7614",7614,False,False,35
+validation_0109,(65 - 38) * 5,(N - N) * N,135,"65 - 38 = 27
+27 * 5 = 135
+FINAL: 135",135,True,False,28
+validation_0110,83 - 81,N - N,2,"83 - 81 = 2
+FINAL: 2",2,True,False,14
+validation_0111,11 * 34 - 27,N * N - N,347,"11 * 34 = 374
+374 - 27 = 347
+FINAL: 347",347,True,False,31
+validation_0112,(65 - 20) * 2,(N - N) * N,90,"65 - 20 = 45
+45 * 2 = 90
+FINAL: 90",90,True,False,26
+validation_0113,(44 - 10) * 6,(N - N) * N,204,"44 - 10 = 34
+34 * 6 = 204
+FINAL: 204",204,True,False,28
+validation_0114,(65 - 45) * 8,(N - N) * N,160,"65 - 45 = 20
+20 * 8 = 160
+FINAL: 160",160,True,False,28
+validation_0115,49 + 75,N + N,124,"49 + 75 = 124
+FINAL: 124
+",124,True,False,19
+validation_0116,68 + 2 * 5,N + N * N,78,"First, do the multiplication inside the parentheses: 2 * 5 = 10
+Then, add the result to 68: 68 + 10 = 78
+FINAL: 78
+",78,True,False,47
+validation_0117,94 + 3 * 7,N + N * N,115,"First, do the multiplication inside the parentheses: 3 * 7 = 21
+Then, add the result to 94: 94 + 21 = 115
+FINAL: 115
+",115,True,False,49
+validation_0118,51 + 5 * 8,N + N * N,91,"First, do the multiplication inside the parentheses: 5 * 8 = 40
+Then, add the result to 51: 51 + 40 = 91
+FINAL: 91
+",91,True,False,47
+validation_0119,(67 - 45) * 8,(N - N) * N,176,"67 - 45 = 22
+22 * 8 = 176
+FINAL: 176",176,True,False,28
+validation_0120,13 * 35 - 31,N * N - N,424,"13 * 35 = 455
+455 - 31 = 424
+FINAL: 424",424,True,False,31
+validation_0121,33 + 42,N + N,75,"33 + 42 = 75
+FINAL: 75",75,True,False,16
+validation_0122,38 * 8,N * N,304,"38 * 8 = 304
+FINAL: 304
+",304,True,False,18
+validation_0123,35 * 9,N * N,315,"35 * 9 = 315
+FINAL: 315",315,True,False,17
+validation_0124,(48 - 14) * 7,(N - N) * N,238,"48 - 14 = 34
+34 * 7 = 238
+FINAL: 238",238,True,False,28
+validation_0125,71 - 47,N - N,24,"71 - 47 = 24
+FINAL: 24",24,True,False,16
+validation_0126,35 * 92 - 56,N * N - N,3164,"35 * 92 = 3260
+3260 - 56 = 3104
+FINAL: 3104",3104,False,False,35
+validation_0127,61 * 68 - 36,N * N - N,4112,"61 * 68 = 4108
+4108 - 36 = 4072
+FINAL: 4072",4072,False,False,35
+validation_0128,11 - 11,N - N,0,"11 - 11 = 0
+FINAL: 0",0,True,False,14
+validation_0129,34 + 86,N + N,120,"34 + 86 = 120
+FINAL: 120
+",120,True,False,19
+validation_0130,83 * 98 - 18,N * N - N,8116,"83 * 98 = 83 * (100 - 2)
+83 * 100 = 8300
+83 * 2 = 166
+8300 - 166 = 8134
+FINAL: 8134",8134,False,False,67
+validation_0131,35 * 44 - 34,N * N - N,1506,"35 * 44 = 1540
+1540 - 34 = 1506
+FINAL: 1506",1506,True,False,35
+validation_0132,85 + 86,N + N,171,"85 + 86 = 171
+FINAL: 171",171,True,False,18
+validation_0133,66 * 3,N * N,198,"66 * 3 = 198
+FINAL: 198",198,True,False,17
+validation_0134,69 + 74,N + N,143,"69 + 74 = 143
+FINAL: 143",143,True,False,18
+validation_0135,73 * 9,N * N,657,"73 * 9 = 657
+FINAL: 657",657,True,False,17
+validation_0136,38 * 7,N * N,266,"38 * 7 = 266
+FINAL: 266",266,True,False,17
+validation_0137,36 * 82 - 50,N * N - N,2902,"36 * 82 = 2992
+2992 - 50 = 2942
+FINAL: 2942",2942,False,False,35
+validation_0138,81 * 5,N * N,405,"81 * 5 = 405
+FINAL: 405",405,True,False,17
+validation_0139,40 + 4 * 9,N + N * N,76,"First, do the multiplication inside the parentheses: 4 * 9 = 36
+Then, add the result to 40: 40 + 36 = 76
+FINAL: 76
+",76,True,False,47
+validation_0140,76 - 37,N - N,39,"76 - 37 = 39
+FINAL: 39",39,True,False,16
+validation_0141,67 * 78 - 39,N * N - N,5187,"67 * 78 = 5246
+5246 - 39 = 5207
+FINAL: 5207",5207,False,False,35
+validation_0142,59 * 6,N * N,354,"59 * 6 = 354
+FINAL: 354",354,True,False,17
+validation_0143,33 * 75 - 88,N * N - N,2387,"33 * 75 = 2475
+2475 - 88 = 2387
+FINAL: 2387",2387,True,False,35
+validation_0144,(99 - 62) * 3,(N - N) * N,111,"99 - 62 = 37
+37 * 3 = 111
+FINAL: 111",111,True,False,28
+validation_0145,50 + 2 * 2,N + N * N,54,"First, do the multiplication inside the parentheses: 2 * 2 = 4
+Then, add the result to 50: 50 + 4 = 54
+FINAL: 54
+",54,True,False,45
+validation_0146,90 * 8,N * N,720,"90 * 8 = 720
+FINAL: 720
+",720,True,False,18
+validation_0147,77 + 5 * 6,N + N * N,107,"First, do the multiplication inside the parentheses: 5 * 6 = 30
+Then, add the result to 77: 77 + 30 = 107
+FINAL: 107
+",107,True,False,49
+validation_0148,31 + 91,N + N,122,"31 + 91 = 122
+FINAL: 122
+",122,True,False,19
+validation_0149,80 + 6 * 9,N + N * N,134,"First, do the multiplication inside the parentheses: 6 * 9 = 54
+Then, add the result to 80: 80 + 54 = 134
+FINAL: 134
+",134,True,False,49
+validation_0150,(88 - 42) * 8,(N - N) * N,368,"88 - 42 = 46
+46 * 8 = 368
+FINAL: 368",368,True,False,28
+validation_0151,71 + 9 * 9,N + N * N,152,"First, do the multiplication inside the parentheses: 9 * 9 = 81
+Then, add the result to 71: 71 + 81 = 152
+FINAL: 152
+",152,True,False,49
+validation_0152,49 + 95,N + N,144,"49 + 95 = 144
+FINAL: 144",144,True,False,18
+validation_0153,27 + 5 * 6,N + N * N,57,"First, do the multiplication inside the parentheses: 5 * 6 = 30
+Then, add the result to 27: 27 + 30 = 57
+FINAL: 57
+",57,True,False,47
+validation_0154,49 * 50 - 73,N * N - N,2377,"49 * 50 = 2450
+2450 - 73 = 2377
+FINAL: 2377",2377,True,True,35
+validation_0155,35 * 66 - 69,N * N - N,2241,"35 * 66 = 2370
+2370 - 69 = 2201
+FINAL: 2201",2201,False,False,35
+validation_0156,31 * 67 - 32,N * N - N,2045,"31 * 67 = 2047
+2047 - 32 = 2015
+FINAL: 2015",2015,False,False,35
+validation_0157,47 * 76 - 57,N * N - N,3515,"47 * 76 = 3552
+3552 - 57 = 3495
+FINAL: 3495",3495,False,False,35
+validation_0158,81 + 9 * 9,N + N * N,162,"First, do the multiplication inside the parentheses: 9 * 9 = 81
+Then, add the result to 81: 81 + 81 = 162
+FINAL: 162
+",162,True,False,49
+validation_0159,81 + 6 * 8,N + N * N,129,"First, do the multiplication inside the parentheses: 6 * 8 = 48
+Then, add the result to 81: 81 + 48 = 129
+FINAL: 129
+",129,True,False,49
+validation_0160,19 * 31 - 69,N * N - N,520,"19 * 31 = 589
+589 - 69 = 520
+FINAL: 520",520,True,False,31
+validation_0161,59 * 80 - 82,N * N - N,4638,"59 * 80 = 4720
+4720 - 82 = 4638
+FINAL: 4638",4638,True,True,35
+validation_0162,(88 - 58) * 8,(N - N) * N,240,"88 - 58 = 30
+30 * 8 = 240
+FINAL: 240",240,True,False,28
+validation_0163,25 * 6,N * N,150,"25 * 6 = 150
+FINAL: 150",150,True,False,17
+validation_0164,54 - 10,N - N,44,"54 - 10 = 44
+FINAL: 44
+",44,True,False,17
+validation_0165,61 + 2 * 4,N + N * N,69,"First, do the multiplication inside the parentheses: 2 * 4 = 8
+Then, add the result to 61: 61 + 8 = 69
+FINAL: 69
+",69,True,False,45
+validation_0166,30 + 98,N + N,128,"30 + 98 = 128
+FINAL: 128
+",128,True,False,19
+validation_0167,45 * 3,N * N,135,"45 * 3 = 135
+FINAL: 135",135,True,False,17
+validation_0168,87 - 32,N - N,55,"87 - 32 = 55
+FINAL: 55",55,True,False,16
+validation_0169,81 - 34,N - N,47,"81 - 34 = 47
+FINAL: 47",47,True,False,16
+validation_0170,(62 - 13) * 7,(N - N) * N,343,"62 - 13 = 49
+49 * 7 = 343
+FINAL: 343",343,True,False,28
+validation_0171,58 + 67,N + N,125,"58 + 67 = 125
+FINAL: 125",125,True,False,18
+validation_0172,34 * 7,N * N,238,"34 * 7 = 238
+FINAL: 238
+",238,True,False,18
+validation_0173,15 + 56,N + N,71,"15 + 56 = 71
+FINAL: 71
+",71,True,False,17
+validation_0174,11 + 4 * 9,N + N * N,47,"First, do the multiplication inside the parentheses: 4 * 9 = 36
+Then, add the result to 11: 11 + 36 = 47
+FINAL: 47
+",47,True,False,47
+validation_0175,91 * 7,N * N,637,"91 * 7 = 637
+FINAL: 637",637,True,False,17
+validation_0176,52 + 2 * 7,N + N * N,66,"First, do the multiplication inside the parentheses: 2 * 7 = 14
+Then, add the result to 52: 52 + 14 = 66
+FINAL: 66
+",66,True,False,47
+validation_0177,49 + 6 * 8,N + N * N,97,"First, do the multiplication inside the parentheses: 6 * 8 = 48
+Then, add the result to 49: 49 + 48 = 97
+FINAL: 97
+",97,True,False,47
+validation_0178,17 + 5 * 8,N + N * N,57,"First, do the multiplication inside the parentheses: 5 * 8 = 40
+Then, add the result to 17: 17 + 40 = 57
+FINAL: 57
+",57,True,False,47
+validation_0179,(25 - 19) * 6,(N - N) * N,36,"25 - 19 = 6
+6 * 6 = 36
+FINAL: 36",36,True,False,24
+validation_0180,73 - 28,N - N,45,"73 - 28 = 45
+FINAL: 45",45,True,False,16
+validation_0181,65 - 41,N - N,24,"65 - 41 = 24
+FINAL: 24",24,True,False,16
+validation_0182,61 - 18,N - N,43,"61 - 18 = 43
+FINAL: 43",43,True,False,16
+validation_0183,57 + 4 * 8,N + N * N,89,"First, do the multiplication inside the parentheses: 4 * 8 = 32
+Then, add the result to the first number: 57 + 32 = 89
+FINAL: 89
+",89,True,False,47
+validation_0184,43 + 78,N + N,121,"43 + 78 = 121
+FINAL: 121",121,True,False,18
+validation_0185,48 - 16,N - N,32,"48 - 16 = 32
+FINAL: 32",32,True,False,16
+validation_0186,(79 - 42) * 6,(N - N) * N,222,"79 - 42 = 37
+37 * 6 = 222
+FINAL: 222",222,True,False,28
+validation_0187,32 + 7 * 8,N + N * N,88,"First, do the multiplication inside the parentheses: 7 * 8 = 56
+Then, add the result to 32: 32 + 56 = 88
+FINAL: 88
+",88,True,False,47
+validation_0188,78 * 88 - 27,N * N - N,6837,"78 * 88 = 7024
+7024 - 27 = 7007
+FINAL: 7007",7007,False,False,35
+validation_0189,76 - 73,N - N,3,"76 - 73 = 3
+FINAL: 3",3,True,False,14
+validation_0190,17 * 5,N * N,85,"17 * 5 = 85
+FINAL: 85",85,True,False,15
+validation_0191,56 * 9,N * N,504,"56 * 9 = 504
+FINAL: 504
+",504,True,False,18
+validation_0192,10 + 33,N + N,43,"10 + 33 = 43
+FINAL: 43",43,True,False,16
+validation_0193,(62 - 36) * 2,(N - N) * N,52,"62 - 36 = 26
+26 * 2 = 52
+FINAL: 52",52,True,False,26
+validation_0194,36 + 2 * 8,N + N * N,52,"First, do the multiplication inside the parentheses: 2 * 8 = 16
+Then, add the result to the first number: 36 + 16 = 52
+FINAL: 52
+",52,True,False,47
+validation_0195,79 * 97 - 43,N * N - N,7620,"79 * 97 = 7653
+43 - 7653 = -7610
+FINAL: -7610
+",-7610,False,False,36
+validation_0196,(86 - 86) * 6,(N - N) * N,0,"86 - 86 = 0
+0 * 6 = 0
+FINAL: 0",0,True,False,22
+validation_0197,31 + 6 * 9,N + N * N,85,"First, do the multiplication inside the parentheses: 6 * 9 = 54
+Then, add the result to 31: 31 + 54 = 85
+FINAL: 85
+",85,True,False,47
+validation_0198,(66 - 30) * 7,(N - N) * N,252,"66 - 30 = 36
+36 * 7 = 252
+FINAL: 252",252,True,False,28
+validation_0199,37 * 3,N * N,111,"37 * 3 = 111
+FINAL: 111
+",111,True,False,18
+validation_0200,75 - 67,N - N,8,"75 - 67 = 8
+FINAL: 8
+",8,True,False,15
+validation_0201,(51 - 50) * 7,(N - N) * N,7,"First, perform the subtraction inside the parentheses: 51 - 50 = 1
+Then, multiply the result by 7: 1 * 7 = 7
+FINAL: 7
+",7,True,False,43
+validation_0202,14 * 4,N * N,56,"14 * 4 = 56
+FINAL: 56
+",56,True,False,16
+validation_0203,79 - 32,N - N,47,"79 - 32 = 47
+FINAL: 47",47,True,False,16
+validation_0204,(52 - 25) * 7,(N - N) * N,189,"52 - 25 = 27
+27 * 7 = 189
+FINAL: 189",189,True,False,28
+validation_0205,81 * 3,N * N,243,"81 * 3 = 243
+FINAL: 243",243,True,False,17
+validation_0206,69 - 50,N - N,19,"69 - 50 = 19
+FINAL: 19
+",19,True,False,17
+validation_0207,(56 - 26) * 5,(N - N) * N,150,"56 - 26 = 30
+30 * 5 = 150
+FINAL: 150",150,True,False,28
+validation_0208,42 * 66 - 35,N * N - N,2737,"42 * 66 = 2852
+2852 - 35 = 2817
+FINAL: 2817",2817,False,False,35
+validation_0209,18 * 25 - 60,N * N - N,390,"18 * 25 = 450
+450 - 60 = 390
+FINAL: 390",390,True,False,31
+validation_0210,64 - 44,N - N,20,"64 - 44 = 20
+FINAL: 20",20,True,False,16
+validation_0211,48 * 64 - 67,N * N - N,3005,"48 * 64 = 3072
+3072 - 67 = 3005
+FINAL: 3005",3005,True,False,35
+validation_0212,47 * 70 - 90,N * N - N,3200,"47 * 70 = 3290
+3290 - 90 = 3100
+FINAL: 3100",3100,False,True,35
+validation_0213,61 - 31,N - N,30,"61 - 31 = 30
+FINAL: 30",30,True,False,16
+validation_0214,59 - 54,N - N,5,"59 - 54 = 5
+FINAL: 5
+",5,True,False,15
+validation_0215,(44 - 17) * 9,(N - N) * N,243,"44 - 17 = 27
+27 * 9 = 243
+FINAL: 243",243,True,False,28
+validation_0216,(38 - 23) * 6,(N - N) * N,90,"38 - 23 = 15
+15 * 6 = 90
+FINAL: 90",90,True,False,26
+validation_0217,(21 - 11) * 5,(N - N) * N,50,"First, perform the subtraction inside the parentheses: 21 - 11 = 10
+Then, multiply the result by 5: 10 * 5 = 50
+FINAL: 50
+",50,True,False,47
+validation_0218,55 + 5 * 6,N + N * N,85,"First, do the multiplication inside the parentheses: 5 * 6 = 30
+Then, add the result to 55: 55 + 30 = 85
+FINAL: 85
+",85,True,False,47
+validation_0219,82 + 4 * 7,N + N * N,110,"First, do the multiplication inside the parentheses: 4 * 7 = 28
+Then, add the result to 82: 82 + 28 = 110
+FINAL: 110
+",110,True,False,49
+validation_0220,29 - 15,N - N,14,"29 - 15 = 14
+FINAL: 14
+",14,True,False,17
+validation_0221,28 * 76 - 76,N * N - N,2052,"28 * 76 = 2128
+2128 - 76 = 2052
+FINAL: 2052",2052,True,False,35
+validation_0222,21 + 5 * 6,N + N * N,51,"First, do the multiplication inside the parentheses: 5 * 6 = 30
+Then, add the result to 21: 21 + 30 = 51
+FINAL: 51
+",51,True,False,47
+validation_0223,92 - 45,N - N,47,"92 - 45 = 47
+FINAL: 47",47,True,False,16
+validation_0224,56 + 5 * 9,N + N * N,101,"First, do the multiplication inside the parentheses: 5 * 9 = 45
+Then, add the result to the addition outside the parentheses: 56 + 45 = 101
+FINAL: 101
+",101,True,False,51
+validation_0225,88 - 85,N - N,3,"88 - 85 = 3
+FINAL: 3
+",3,True,False,15
+validation_0226,(79 - 39) * 6,(N - N) * N,240,"79 - 39 = 40
+40 * 6 = 240
+FINAL: 240",240,True,False,28
+validation_0227,17 * 74 - 81,N * N - N,1177,"17 * 74 = 1258
+1258 - 81 = 1177
+FINAL: 1177",1177,True,False,35
+validation_0228,(53 - 13) * 9,(N - N) * N,360,"53 - 13 = 40
+40 * 9 = 360
+FINAL: 360",360,True,False,28
+validation_0229,96 - 91,N - N,5,"96 - 91 = 5
+FINAL: 5
+",5,True,False,15
+validation_0230,12 + 58,N + N,70,"12 + 58 = 70
+FINAL: 70
+",70,True,False,17
+validation_0231,(84 - 50) * 4,(N - N) * N,136,"84 - 50 = 34
+34 * 4 = 136
+FINAL: 136",136,True,False,28
+validation_0232,14 + 33,N + N,47,"14 + 33 = 47
+FINAL: 47",47,True,False,16
+validation_0233,(81 - 45) * 9,(N - N) * N,324,"81 - 45 = 36
+36 * 9 = 324
+FINAL: 324",324,True,False,28
+validation_0234,15 * 15 - 63,N * N - N,162,"15 * 15 = 225
+225 - 63 = 162
+FINAL: 162",162,True,False,31
+validation_0235,26 * 86 - 69,N * N - N,2167,"26 * 86 = 2216
+2216 - 69 = 2147
+FINAL: 2147",2147,False,False,35
+validation_0236,45 - 40,N - N,5,"45 - 40 = 5
+FINAL: 5
+",5,True,False,15
+validation_0237,15 + 68,N + N,83,"15 + 68 = 83
+FINAL: 83
+",83,True,False,17
+validation_0238,29 * 52 - 43,N * N - N,1465,"29 * 52 = 1508
+1508 - 43 = 1465
+FINAL: 1465",1465,True,False,35
+validation_0239,26 * 4,N * N,104,"26 * 4 = 104
+FINAL: 104
+",104,True,False,18
+validation_0240,27 + 65,N + N,92,"27 + 65 = 92
+FINAL: 92
+",92,True,False,17
+validation_0241,(81 - 62) * 2,(N - N) * N,38,"81 - 62 = 19
+19 * 2 = 38
+FINAL: 38",38,True,False,26
+validation_0242,47 * 3,N * N,141,"47 * 3 = 141
+FINAL: 141",141,True,False,17
+validation_0243,40 + 71,N + N,111,"40 + 71 = 111
+FINAL: 111",111,True,False,18
+validation_0244,28 * 46 - 56,N * N - N,1232,"28 * 46 = 1288
+1288 - 56 = 1232
+FINAL: 1232",1232,True,False,35
+validation_0245,26 + 81,N + N,107,"26 + 81 = 107
+FINAL: 107",107,True,False,18
+validation_0246,65 - 49,N - N,16,"65 - 49 = 16
+FINAL: 16
+",16,True,False,17
+validation_0247,10 * 85 - 92,N * N - N,758,"10 * 85 = 850
+850 - 92 = 758
+FINAL: 758",758,True,False,31
+validation_0248,70 * 87 - 34,N * N - N,6056,"70 * 87 = 6090
+6090 - 34 = 6056
+FINAL: 6056",6056,True,False,35
+validation_0249,(72 - 41) * 5,(N - N) * N,155,"72 - 41 = 31
+31 * 5 = 155
+FINAL: 155",155,True,False,28
+validation_0250,28 - 16,N - N,12,"28 - 16 = 12
+FINAL: 12",12,True,False,16
+validation_0251,60 - 40,N - N,20,"60 - 40 = 20
+FINAL: 20",20,True,False,16
+validation_0252,90 - 80,N - N,10,"90 - 80 = 10
+FINAL: 10
+",10,True,False,17
+validation_0253,32 + 4 * 7,N + N * N,60,"First, do the multiplication inside the parentheses: 4 * 7 = 28
+Then, add the result to the first number: 32 + 28 = 60
+FINAL: 60
+",60,True,False,47
+validation_0254,24 - 17,N - N,7,"24 - 17 = 7
+FINAL: 7
+",7,True,False,15
+validation_0255,17 - 10,N - N,7,"17 - 10 = 7
+FINAL: 7",7,True,False,14
+validation_0256,36 * 8,N * N,288,"36 * 8 = 288
+FINAL: 288
+",288,True,False,18
+validation_0257,29 + 49,N + N,78,"29 + 49 = 78
+FINAL: 78",78,True,False,16
+validation_0258,49 + 96,N + N,145,"49 + 96 = 145
+FINAL: 145
+",145,True,False,19
+validation_0259,(73 - 30) * 7,(N - N) * N,301,"73 - 30 = 43
+43 * 7 = 301
+FINAL: 301",301,True,False,28
+validation_0260,56 * 6,N * N,336,"56 * 6 = 336
+FINAL: 336
+",336,True,False,18
+validation_0261,35 + 4 * 9,N + N * N,71,"First, do the multiplication inside the parentheses: 4 * 9 = 36
+Then, add the result to the first number: 35 + 36 = 71
+FINAL: 71
+",71,True,False,47
+validation_0262,37 - 29,N - N,8,"37 - 29 = 8
+FINAL: 8
+",8,True,False,15
+validation_0263,40 * 93 - 15,N * N - N,3705,"40 * 93 = 3720
+3720 - 15 = 3705
+FINAL: 3705
+",3705,True,False,36
+validation_0264,83 + 3 * 9,N + N * N,110,"First, do the multiplication inside the parentheses: 3 * 9 = 27
+Then, add the result to 83: 83 + 27 = 110
+FINAL: 110
+",110,True,False,49
+validation_0265,(41 - 19) * 5,(N - N) * N,110,"41 - 19 = 22
+22 * 5 = 110
+FINAL: 110",110,True,False,28
+validation_0266,27 * 7,N * N,189,"27 * 7 = 189
+FINAL: 189",189,True,False,17
+validation_0267,84 - 61,N - N,23,"84 - 61 = 23
+FINAL: 23",23,True,False,16
+validation_0268,27 * 71 - 58,N * N - N,1859,"27 * 71 = 1917
+1917 - 58 = 1859
+FINAL: 1859",1859,True,False,35
+validation_0269,(68 - 15) * 5,(N - N) * N,265,"68 - 15 = 53
+53 * 5 = 265
+FINAL: 265",265,True,False,28
+validation_0270,29 + 56,N + N,85,"29 + 56 = 85
+FINAL: 85
+",85,True,False,17
+validation_0271,31 + 86,N + N,117,"31 + 86 = 117
+FINAL: 117",117,True,False,18
+validation_0272,(66 - 26) * 8,(N - N) * N,320,"66 - 26 = 40
+40 * 8 = 320
+FINAL: 320
+",320,True,False,29
+validation_0273,25 + 3 * 4,N + N * N,37,"First, do the multiplication inside the parentheses: 3 * 4 = 12
+Then, add the result to the first number: 25 + 12 = 37
+FINAL: 37
+",37,True,False,47
+validation_0274,11 + 88,N + N,99,"11 + 88 = 99
+FINAL: 99",99,True,False,16
+validation_0275,53 + 3 * 4,N + N * N,65,"First, do the multiplication inside the parentheses: 3 * 4 = 12
+Then, add the result to 53: 53 + 12 = 65
+FINAL: 65
+",65,True,False,47
+validation_0276,10 * 4,N * N,40,"10 * 4 = 40
+FINAL: 40
+",40,True,False,16
+validation_0277,(67 - 57) * 8,(N - N) * N,80,"67 - 57 = 10
+10 * 8 = 80
+FINAL: 80
+",80,True,False,27
+validation_0278,61 + 3 * 4,N + N * N,73,"First, do the multiplication inside the parentheses: 3 * 4 = 12
+Then, add the result to 61: 61 + 12 = 73
+FINAL: 73
+",73,True,False,47
+validation_0279,59 * 72 - 55,N * N - N,4193,"59 * 72 = 4288
+4288 - 55 = 4233
+FINAL: 4233",4233,False,False,35
+validation_0280,57 + 3 * 3,N + N * N,66,"First, do the multiplication inside the parentheses: 3 * 3 = 9
+Then, add the result to 57: 57 + 9 = 66
+FINAL: 66
+",66,True,False,45
+validation_0281,44 - 31,N - N,13,"44 - 31 = 13
+FINAL: 13",13,True,False,16
+validation_0282,90 - 19,N - N,71,"90 - 19 = 71
+FINAL: 71
+",71,True,False,17
+validation_0283,52 + 86,N + N,138,"52 + 86 = 138
+FINAL: 138",138,True,False,18
+validation_0284,44 + 3 * 8,N + N * N,68,"First, do the multiplication inside the parentheses: 3 * 8 = 24
+Then, add the result to 44: 44 + 24 = 68
+FINAL: 68
+",68,True,False,47
+validation_0285,21 + 93,N + N,114,"21 + 93 = 114
+FINAL: 114",114,True,False,18
+validation_0286,65 * 85 - 10,N * N - N,5515,"65 * 85 = 5575
+5575 - 10 = 5565
+FINAL: 5565",5565,False,False,35
+validation_0287,42 * 4,N * N,168,"42 * 4 = 168
+FINAL: 168",168,True,False,17
+validation_0288,83 * 2,N * N,166,"83 * 2 = 166
+FINAL: 166",166,True,False,17
+validation_0289,16 * 6,N * N,96,"16 * 6 = 96
+FINAL: 96
+",96,True,False,16
+validation_0290,87 + 4 * 5,N + N * N,107,"First, do the multiplication inside the parentheses: 4 * 5 = 20
+Then, add the result to 87: 87 + 20 = 107
+FINAL: 107
+",107,True,False,49
+validation_0291,36 * 4,N * N,144,"36 * 4 = 144
+FINAL: 144",144,True,False,17
+validation_0292,73 - 61,N - N,12,"73 - 61 = 12
+FINAL: 12
+",12,True,False,17
+validation_0293,53 * 2,N * N,106,"53 * 2 = 106
+FINAL: 106
+",106,True,False,18
+validation_0294,11 + 35,N + N,46,"11 + 35 = 46
+FINAL: 46
+",46,True,False,17
+validation_0295,94 * 2,N * N,188,"94 * 2 = 188
+FINAL: 188
+",188,True,False,18
+validation_0296,58 - 13,N - N,45,"58 - 13 = 45
+FINAL: 45",45,True,False,16
+validation_0297,83 - 65,N - N,18,"83 - 65 = 18
+FINAL: 18
+",18,True,False,17
+validation_0298,72 * 6,N * N,432,"72 * 6 = 432
+FINAL: 432",432,True,False,17
+validation_0299,69 + 75,N + N,144,"69 + 75 = 144
+FINAL: 144",144,True,False,18

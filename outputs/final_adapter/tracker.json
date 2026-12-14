@@ -1,0 +1,1 @@
+{"best": 0.96, "step": 150, "run": "final_phase1", "res": {"overall": 0.96, "easy": 1.0, "hard": 0.88, "medium": 1.0, "by_template": {"(N - N) * N": 1.0, "N * N": 1.0, "N * N - N": 0.76, "N + N": 1.0, "N + N * N": 1.0, "N - N": 1.0}, "parsed_rate": 1.0, "strict_format_rate": 1.0, "mean_tokens": 30.206666666666667, "hit_128_tokens": 0.0}}

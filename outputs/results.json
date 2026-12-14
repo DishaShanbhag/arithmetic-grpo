@@ -1,0 +1,316 @@
+{
+ "base": {
+  "overall": 0.39,
+  "easy": 0.26,
+  "hard": 0.82,
+  "medium": 0.09,
+  "by_template": {
+   "(N - N) * N": 1.0,
+   "N * N": 0.0,
+   "N * N - N": 0.64,
+   "N + N": 0.22,
+   "N + N * N": 0.18,
+   "N - N": 0.3
+  },
+  "parsed_rate": 0.4533333333333333,
+  "strict_format_rate": 0.44666666666666666,
+  "mean_tokens": 19.2,
+  "hit_128_tokens": 0.0
+ },
+ "baseline": {
+  "best_val": {
+   "overall": 0.96,
+   "easy": 1.0,
+   "hard": 0.88,
+   "medium": 1.0,
+   "by_template": {
+    "(N - N) * N": 1.0,
+    "N * N": 1.0,
+    "N * N - N": 0.76,
+    "N + N": 1.0,
+    "N + N * N": 1.0,
+    "N - N": 1.0
+   },
+   "parsed_rate": 1.0,
+   "strict_format_rate": 1.0,
+   "mean_tokens": 25.44,
+   "hit_128_tokens": 0.0
+  },
+  "best_step": 100,
+  "params": 540672,
+  "train_minutes": 19.883540161450703,
+  "config": {
+   "lora_preset": "starter_qv_r8",
+   "num_generations": 4,
+   "max_completion_length": 64,
+   "beta": 0.04,
+   "loss_type": "grpo",
+   "scale_rewards": "group",
+   "lr": 5e-05,
+   "epochs": 2,
+   "prompts_per_step": 16
+  }
+ },
+ "final_phase1": {
+  "end_val": {
+   "step": 224,
+   "overall": 0.93,
+   "easy": 0.99,
+   "medium": 0.98,
+   "hard": 0.82,
+   "strict_format_rate": 1.0,
+   "mean_tokens": 30.213333333333335
+  },
+  "steps": 224,
+  "params": 549888,
+  "train_minutes": 45.65748860438665,
+  "warm_start": "none"
+ },
+ "final_tracker": {
+  "best": 0.96,
+  "step": 150,
+  "run": "final_phase1",
+  "res": {
+   "overall": 0.96,
+   "easy": 1.0,
+   "hard": 0.88,
+   "medium": 1.0,
+   "by_template": {
+    "(N - N) * N": 1.0,
+    "N * N": 1.0,
+    "N * N - N": 0.76,
+    "N + N": 1.0,
+    "N + N * N": 1.0,
+    "N - N": 1.0
+   },
+   "parsed_rate": 1.0,
+   "strict_format_rate": 1.0,
+   "mean_tokens": 30.206666666666667,
+   "hit_128_tokens": 0.0
+  }
+ },
+ "final_phase2": {
+  "end_val": {
+   "step": 278,
+   "overall": 0.9333333333333333,
+   "easy": 0.99,
+   "medium": 1.0,
+   "hard": 0.81,
+   "strict_format_rate": 1.0,
+   "mean_tokens": 26.993333333333332
+  },
+  "steps": 54,
+  "n_questions": 436,
+  "train_minutes": 11.082533192634582
+ },
+ "ablation_placement": {
+  "qv_r8_a32": {
+   "val_curve": [
+    {
+     "step": 25,
+     "overall": 0.9433333333333334,
+     "easy": 0.99,
+     "medium": 0.99,
+     "hard": 0.85,
+     "strict_format_rate": 1.0,
+     "mean_tokens": 25.636666666666667
+    },
+    {
+     "step": 50,
+     "overall": 0.9366666666666666,
+     "easy": 1.0,
+     "medium": 1.0,
+     "hard": 0.81,
+     "strict_format_rate": 1.0,
+     "mean_tokens": 25.9
+    },
+    {
+     "step": 75,
+     "overall": 0.9533333333333334,
+     "easy": 0.99,
+     "medium": 1.0,
+     "hard": 0.87,
+     "strict_format_rate": 1.0,
+     "mean_tokens": 28.273333333333333
+    },
+    {
+     "step": 100,
+     "overall": 0.9433333333333334,
+     "easy": 0.99,
+     "medium": 1.0,
+     "hard": 0.84,
+     "strict_format_rate": 1.0,
+     "mean_tokens": 26.656666666666666
+    },
+    {
+     "step": 125,
+     "overall": 0.9366666666666666,
+     "easy": 0.99,
+     "medium": 1.0,
+     "hard": 0.82,
+     "strict_format_rate": 1.0,
+     "mean_tokens": 24.89
+    },
+    {
+     "step": 150,
+     "overall": 0.9333333333333333,
+     "easy": 0.99,
+     "medium": 1.0,
+     "hard": 0.81,
+     "strict_format_rate": 1.0,
+     "mean_tokens": 24.673333333333332
+    },
+    {
+     "step": 175,
+     "overall": 0.9333333333333333,
+     "easy": 0.99,
+     "medium": 1.0,
+     "hard": 0.81,
+     "strict_format_rate": 1.0,
+     "mean_tokens": 24.47
+    },
+    {
+     "step": 200,
+     "overall": 0.9366666666666666,
+     "easy": 0.99,
+     "medium": 1.0,
+     "hard": 0.82,
+     "strict_format_rate": 1.0,
+     "mean_tokens": 25.46
+    },
+    {
+     "step": 224,
+     "overall": 0.9366666666666666,
+     "easy": 0.99,
+     "medium": 1.0,
+     "hard": 0.82,
+     "strict_format_rate": 1.0,
+     "mean_tokens": 25.54
+    }
+   ],
+   "params": 540672
+  },
+  "all_linear_r1": {
+   "val_curve": [
+    {
+     "step": 25,
+     "overall": 0.8533333333333334,
+     "easy": 0.95,
+     "medium": 0.95,
+     "hard": 0.66,
+     "strict_format_rate": 1.0,
+     "mean_tokens": 24.94333333333333
+    },
+    {
+     "step": 50,
+     "overall": 0.9233333333333333,
+     "easy": 1.0,
+     "medium": 1.0,
+     "hard": 0.77,
+     "strict_format_rate": 1.0,
+     "mean_tokens": 26.04
+    },
+    {
+     "step": 75,
+     "overall": 0.8966666666666666,
+     "easy": 1.0,
+     "medium": 0.97,
+     "hard": 0.72,
+     "strict_format_rate": 1.0,
+     "mean_tokens": 26.473333333333333
+    },
+    {
+     "step": 100,
+     "overall": 0.9366666666666666,
+     "easy": 0.99,
+     "medium": 1.0,
+     "hard": 0.82,
+     "strict_format_rate": 1.0,
+     "mean_tokens": 29.81
+    },
+    {
+     "step": 125,
+     "overall": 0.9366666666666666,
+     "easy": 0.99,
+     "medium": 1.0,
+     "hard": 0.82,
+     "strict_format_rate": 1.0,
+     "mean_tokens": 30.206666666666667
+    },
+    {
+     "step": 150,
+     "overall": 0.96,
+     "easy": 1.0,
+     "medium": 1.0,
+     "hard": 0.88,
+     "strict_format_rate": 1.0,
+     "mean_tokens": 30.206666666666667
+    },
+    {
+     "step": 175,
+     "overall": 0.9466666666666667,
+     "easy": 1.0,
+     "medium": 1.0,
+     "hard": 0.84,
+     "strict_format_rate": 1.0,
+     "mean_tokens": 31.046666666666667
+    },
+    {
+     "step": 200,
+     "overall": 0.94,
+     "easy": 1.0,
+     "medium": 0.98,
+     "hard": 0.84,
+     "strict_format_rate": 1.0,
+     "mean_tokens": 30.206666666666667
+    },
+    {
+     "step": 224,
+     "overall": 0.93,
+     "easy": 0.99,
+     "medium": 0.98,
+     "hard": 0.82,
+     "strict_format_rate": 1.0,
+     "mean_tokens": 30.213333333333335
+    }
+   ],
+   "params": 549888
+  }
+ },
+ "final_val_fp32": {
+  "overall": 0.9566666666666667,
+  "easy": 1.0,
+  "hard": 0.87,
+  "medium": 1.0,
+  "by_template": {
+   "(N - N) * N": 1.0,
+   "N * N": 1.0,
+   "N * N - N": 0.74,
+   "N + N": 1.0,
+   "N + N * N": 1.0,
+   "N - N": 1.0
+  }
+ },
+ "final_adapter": {
+  "path": "/content/drive/MyDrive/project 2/outputs/final_adapter",
+  "params": 549888,
+  "lora": {
+   "r": 1,
+   "lora_alpha": 32,
+   "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+   ]
+  },
+  "selected": {
+   "run": "final_phase1",
+   "step": 150
+  },
+  "gpu": "NVIDIA L4"
+ }
+}

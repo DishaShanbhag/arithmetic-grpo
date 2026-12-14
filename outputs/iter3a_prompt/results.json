@@ -1,0 +1,34 @@
+{
+ "screen": {
+  "3a": {
+   "lines": 2000,
+   "wrong": 200,
+   "over_borrow": 20,
+   "under_borrow": 0,
+   "other": 180
+  },
+  "examples": {
+   "lines": 2000,
+   "wrong": 239,
+   "over_borrow": 12,
+   "under_borrow": 0,
+   "other": 227
+  },
+  "rule": {
+   "lines": 2000,
+   "wrong": 204,
+   "over_borrow": 19,
+   "under_borrow": 0,
+   "other": 185
+  },
+  "rule+examples": {
+   "lines": 2000,
+   "wrong": 247,
+   "over_borrow": 12,
+   "under_borrow": 0,
+   "other": 235
+  }
+ },
+ "best": "rule",
+ "stage2": null
+}

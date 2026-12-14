@@ -1,0 +1,77 @@
+{
+ "data": {
+  "n": 1462,
+  "covered": {
+   "(N - N) * N": 247,
+   "N * N": 250,
+   "N * N - N": 215,
+   "N + N": 250,
+   "N + N * N": 250,
+   "N - N": 250
+  },
+  "by_source": {
+   "3a_other": 1247,
+   "new": 163,
+   "new_hint": 52
+  }
+ },
+ "sft_minutes": 5.769128505388895,
+ "trainable_params": 999168,
+ "sft_epochs": {
+  "1": {
+   "n_wrong": 62,
+   "n": 600,
+   "hit_128": 0,
+   "max_tokens": 123,
+   "by_template": {
+    "(N - N) * N": 0.99,
+    "N * N": 0.98,
+    "N * N - N": 0.46,
+    "N + N": 0.97,
+    "N + N * N": 0.98,
+    "N - N": 1.0
+   },
+   "wrong_by_split": {
+    "dev": 30,
+    "val": 32
+   }
+  },
+  "2": {
+   "n_wrong": 27,
+   "n": 600,
+   "hit_128": 0,
+   "max_tokens": 123,
+   "by_template": {
+    "(N - N) * N": 1.0,
+    "N * N": 1.0,
+    "N * N - N": 0.73,
+    "N + N": 1.0,
+    "N + N * N": 1.0,
+    "N - N": 1.0
+   },
+   "wrong_by_split": {
+    "dev": 13,
+    "val": 14
+   }
+  },
+  "3": {
+   "n_wrong": 23,
+   "n": 600,
+   "hit_128": 0,
+   "max_tokens": 123,
+   "by_template": {
+    "(N - N) * N": 1.0,
+    "N * N": 1.0,
+    "N * N - N": 0.77,
+    "N + N": 1.0,
+    "N + N * N": 1.0,
+    "N - N": 1.0
+   },
+   "wrong_by_split": {
+    "dev": 12,
+    "val": 11
+   }
+  }
+ },
+ "sft_best_epoch": 3
+}

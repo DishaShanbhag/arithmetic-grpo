@@ -1,0 +1,53 @@
+{
+ "base|split_example": {
+  "samples": 1976,
+  "split": 415,
+  "acc_split": 0.25542168674698795,
+  "acc_nosplit": 0.23894939141575913,
+  "first_wrong": {
+   "none": 126,
+   "a*b in one step": 102,
+   "x * tens part (append 0)": 30,
+   "subtract c": 21,
+   "add partial products": 13,
+   "other subtraction": 7,
+   "other multiplication": 7,
+   "x * tens digit": 2,
+   "x * single digit (other)": 1
+  }
+ },
+ "final_adapter|split_example": {
+  "samples": 1976,
+  "split": 159,
+  "acc_split": 0.15723270440251572,
+  "acc_nosplit": 0.5189873417721519,
+  "first_wrong": {
+   "a*b in one step": 79,
+   "none": 43,
+   "x * tens part (append 0)": 7,
+   "add partial products": 2,
+   "other subtraction": 1,
+   "x * tens digit": 1,
+   "subtract c": 1
+  }
+ },
+ "direct_train_final_adapter": {
+  "n": 2391,
+  "acc": 0.6541196152237557,
+  "positions": {
+   "tens": 733,
+   "hundreds": 483,
+   "thousands": 46,
+   "ones": 16,
+   "length differs": 11
+  }
+ },
+ "direct_val_final_adapter": {
+  "n": 50,
+  "acc": 0.74,
+  "positions": {
+   "tens": 13,
+   "hundreds": 4
+  }
+ }
+}

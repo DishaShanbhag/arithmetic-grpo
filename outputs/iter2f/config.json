@@ -1,0 +1,14 @@
+{
+ "seed": 42,
+ "k_samples": 4,
+ "k_hint": 8,
+ "gen_temperature": 1.0,
+ "max_per_question": 2,
+ "max_tokens_kept": 122,
+ "n_keep_other": 150,
+ "sft_lr": 0.0001,
+ "sft_epochs": 2,
+ "sft_bs": 16,
+ "sft_micro_bs": 4,
+ "eval_sample_k": 4
+}

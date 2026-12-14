@@ -1,0 +1,6315 @@
+id,split,strict,correct,completion
+train_0000,True,True,True,"33 * 50 = 1650
+1650 - 83 = 1567
+FINAL: 1567"
+train_0000,True,True,True,"33 * 50 = 1650
+1650 - 83 = 1567
+FINAL: 1567"
+train_0000,True,True,True,"33 * 50 = 1650
+1650 - 83 = 1567
+FINAL: 1567"
+train_0000,True,True,True,"33 * 50 = 1650
+1650 - 83 = 1567
+FINAL: 1567"
+train_0000,True,True,True,"33 * 50 = 1650
+1650 - 83 = 1567
+FINAL: 1567"
+train_0000,False,True,False,FINAL: 1551
+train_0000,True,True,True,"33 * 50 = 1650
+1650 - 83 = 1567
+FINAL: 1567"
+train_0000,True,True,True,"33 * 50 = 1650
+1650 - 83 = 1567
+FINAL: 1567"
+train_0005,False,True,False,"76 * 92 = 6912
+6912 - 36 = 6876
+FINAL: 6876"
+train_0005,False,False,False,76 * 92 - 36 = 7052 - 36 = 6916
+train_0005,False,True,False,"76 * 92 = 6972
+6972 - 36 = 6936
+FINAL: 6936"
+train_0005,False,False,False,"76 * 92 = 6912
+6912 - 36 = 6876"
+train_0005,False,True,False,"76 - 36 = 40
+40 * 92 = 3680
+FINAL: 3680"
+train_0005,False,True,False,"76 * 92 = 6912
+6912 - 36 = 6876
+FINAL: 6876"
+train_0005,False,False,False,"76 * 92 = 6ubber 140тонik resting 668
+
+36 - 668 = 612"
+train_0005,False,True,False,"76 - 36 = 40
+40 * 92 = 3680
+FINAL: 3680"
+train_0023,False,False,False,15 * 66 - 81 = 990 - 81 = 909
+train_0023,False,True,True,"15 * 66 = 990
+990 - 81 = 909
+FINAL: 909"
+train_0023,False,True,True,"15 * 66 = 990
+990 - 81 = 909
+FINAL: 909"
+train_0023,False,True,True,"15 * 66 = 990
+990 - 81 = 909
+FINAL: 909"
+train_0023,False,True,True,"15 * 66 = 990
+990 - 81 = 909
+FINAL: 909"
+train_0023,False,True,True,"15 * 66 = 990
+990 - 81 = 909
+FINAL: 909"
+train_0023,False,True,False,"15 * 66 = 1015
+1015 - 81 = 934
+FINAL: 934"
+train_0023,False,False,False,15 * 66 - 81 = 1011
+train_0033,False,False,False,43 * 73 - 39 = 3169 - 39 = 3130
+train_0033,False,True,False,"37 < 43 - 73 < 39
+FINAL: 37"
+train_0033,False,True,False,"43 * 73 = 3179
+3179 - 39 = 3140
+FINAL: 3140"
+train_0033,False,True,False,"73 - 39 = 34
+43 * 34 = 1462
+FINAL: 1462"
+train_0033,False,False,False,3507
+train_0033,False,True,False,"43 * 73 = 3179
+156 - 39 = 117
+FINAL: 117"
+train_0033,False,True,True,"43 * 73 = 3139
+3139 - 39 = 3100
+FINAL: 3100"
+train_0033,False,False,False,"First, let's solve the multiplication:
+Final: 2821"
+train_0036,False,True,True,"11 * 41 = 451
+451 - 50 = 401
+FINAL: 401"
+train_0036,False,True,False,FINAL: 603
+train_0036,False,True,True,"11 * 41 = 451
+451 - 50 = 401
+FINAL: 401"
+train_0036,False,False,False,"11 * 41 = 451
+FINAL: 451 - 50 = 401"
+train_0036,False,True,True,"11 * 41 = 451
+451 - 50 = 401
+FINAL: 401"
+train_0036,False,False,False,"11 * 41 = 451
+FINAL: 451 - 50 = 401"
+train_0036,False,True,False,"11 - 50 = -39
+FINAL: -39"
+train_0036,False,True,True,"11 * 41 = 451
+451 - 50 = 401
+FINAL: 401"
+train_0047,False,False,False,______ * 19 = 1156
+train_0047,False,True,True,"14 * 19 = 266
+266 - 79 = 187
+FINAL: 187"
+train_0047,False,True,True,"14 * 19 = 266
+266 - 79 = 187
+FINAL: 187"
+train_0047,False,True,True,"14 * 19 = 266
+266 - 79 = 187
+FINAL: 187"
+train_0047,False,True,True,"14 * 19 = 266
+266 - 79 = 187
+FINAL: 187"
+train_0047,False,False,False,Final answer: 58
+train_0047,False,True,True,"14 * 19 = 266
+266 - 79 = 187
+FINAL: 187"
+train_0047,False,True,True,"14 * 19 = 266
+266 - 79 = 187
+FINAL: 187"
+train_0053,False,True,True,"11 * 89 = 979
+979 - 65 = 914
+FINAL: 914"
+train_0053,False,True,True,"11 * 89 = 979
+979 - 65 = 914
+FINAL: 914"
+train_0053,False,False,False,11 * 89 - 65 = 954 - 65 = 909
+train_0053,False,True,True,"11 * 89 = 979
+979 - 65 = 914
+FINAL: 914"
+train_0053,False,True,True,"11 * 89 = 979
+979 - 65 = 914
+FINAL: 914"
+train_0053,False,True,True,"11 * 89 = 979
+THEN
+979 - 65 = 914
+FINAL: 914"
+train_0053,False,True,True,"11 * 89 = 979
+979 - 65 = 914
+FINAL: 914"
+train_0053,False,True,True,"11 * 89 = 979
+979 - 65 = 914
+FINAL: 914"
+train_0055,False,False,False,"26 * 86 = 2296
+FINAL: 2296 - 32 = 2264"
+train_0055,False,True,False,"26 * 86 = 2216
+2216 - 32 = 2184
+FINAL: 2184"
+train_0055,False,True,False,"26 * 86 = 2196
+2196 - 32 = 2164
+FINAL: 2164"
+train_0055,False,True,False,"26 * 86 = 2216
+2216 - 32 = 2184
+FINAL: 2184"
+train_0055,False,True,False,"26 * 86 = 2136
+2136 - 32 = 2104
+FINAL: 2104"
+train_0055,False,True,False,"26 * 86 = 2296
+2296 - 32 = 2264
+FINAL: 2264"
+train_0055,False,True,False,"26 * 86 - 32 = 2276 - 32 = 2244
+FINAL: 2244"
+train_0055,False,False,False,"26 * 86 = 2296
+Final Solution: 2296 - 32 = 2264"
+train_0084,True,True,True,"24 * 60 = 1440
+1440 - 91 = 1349
+FINAL: 1349"
+train_0084,True,True,True,"24 * 60 = 1440
+1440 - 91 = 1349
+FINAL: 1349"
+train_0084,True,True,True,"24 * 60 = 1440
+1440 - 91 = 1349
+FINAL: 1349"
+train_0084,True,True,True,"24 * 60 = 1440
+1440 - 91 = 1349
+FINAL: 1349"
+train_0084,True,True,True,"24 * 60 = 1440
+1440 - 91 = 1349
+FINAL: 1349"
+train_0084,True,True,True,"24 * 60 = 1440
+1440 - 91 = 1349
+FINAL: 1349"
+train_0084,True,True,True,"24 * 60 = 1440
+1440 - 91 = 1349
+FINAL: 1349"
+train_0084,True,True,True,"24 * 60 = 1440
+1440 - 91 = 1349
+FINAL: 1349"
+train_0086,False,False,False,1208
+train_0086,False,True,False,"44 * 66 - 77
+First, calculate (44 - 1) * 66:
+43 * 66 - 77
+Next, calculate:
+43 * 66 = 2878
+2878 - 77 = 2801
+FINAL: 2801"
+train_0086,False,False,False,"44 - 77 = -33
+-33 * 66 = HIGH, 22H, 11210, which is F74
+FINAL: F74"
+train_0086,False,True,False,FINAL: 119
+train_0086,False,True,False,"884 - 77 = 807
+FINAL: 807"
+train_0086,False,True,False,"44 * 66 = 2844
+2844 - 77 = 2767
+FINAL: 2767"
+train_0086,False,False,False,44 * 66 - 77 = 2918 - 77 = 2841
+train_0086,False,True,True,"44 * 66 = 2904
+2904 - 77 = 2827
+FINAL: 2827"
+train_0112,False,True,False,"34 * 73 = 2442
+2442 - 22 = 2420
+FINAL: 2420"
+train_0112,False,True,False,"34 - 22 = 12
+12 * 73 = 876
+FINAL: 876"
+train_0112,False,True,False,"34 - 22 = 12
+12 * 73 = 876
+FINAL: 876"
+train_0112,False,False,False,"34 * 73 = 2462
+FINAL: 2462 - 22 = 2440"
+train_0112,False,False,False,34 * 73 - 22 = 2432 - 22 = 2410
+train_0112,False,True,False,"34 * 73 = 2562
+2562 - 22 = 2540
+FINAL: 2540"
+train_0112,False,True,False,"34 - 22 = 12
+12 * 73 = 876
+FINAL: 876"
+train_0112,False,True,False,"34 * 73 = 2402
+2402 - 22 = 2380
+FINAL: 2380"
+train_0114,False,False,False,"21 * 27 = 567
+FINAL: 567 - 73 = 594"
+train_0114,False,True,True,"21 * 27 = 567
+567 - 73 = 494
+FINAL: 494"
+train_0114,False,False,False,21 * 27 = 567 - 73 = 504
+train_0114,False,True,True,"21 * 27 = 567
+567 - 73 = 494
+FINAL: 494"
+train_0114,False,True,True,"21 * 27 = 567
+567 - 73 = 494
+FINAL: 494"
+train_0114,False,True,True,"21 * 27 = 567
+567 - 73 = 494
+FINAL: 494"
+train_0114,False,True,False,FINAL: 100
+train_0114,False,True,True,"21 * 27 = 567
+567 - 73 = 494
+FINAL: 494"
+train_0118,False,True,True,"11 * 44 = 484
+484 - 92 = 392
+FINAL: 392"
+train_0118,False,True,True,"11 * 44 = 484
+484 - 92 = 392
+FINAL: 392"
+train_0118,False,True,True,"11 * 44 = 484
+484 - 92 = 392
+FINAL: 392"
+train_0118,False,False,False,FINAL: 11 * 44 - 92 = 368 - 92 = 276
+train_0118,False,True,True,"11 * 44 = 484
+484 - 92 = 392
+FINAL: 392"
+train_0118,False,True,True,"11 * 44 = 484
+484 - 92 = 392
+FINAL: 392"
+train_0118,False,True,True,"11 * 44 = 484
+484 - 92 = 392
+FINAL: 392"
+train_0118,False,True,True,"11 * 44 = 484
+484 - 92 = 392
+FINAL: 392"
+train_0130,True,True,True,"55 * 60 = 3300
+3300 - 58 = 3242
+FINAL: 3242"
+train_0130,True,True,True,"55 * 60 = 3300
+3300 - 58 = 3242
+FINAL: 3242"
+train_0130,True,True,True,"55 * 60 = 3300
+3300 - 58 = 3242
+FINAL: 3242"
+train_0130,True,True,True,"55 * 60 = 3300
+3300 - 58 = 3242
+FINAL: 3242"
+train_0130,True,True,True,"55 * 60 = 3300
+3300 - 58 = 3242
+FINAL: 3242"
+train_0130,True,True,False,"55 * 60 = 3300
+58 - 3300 = -3242
+FINAL: -3242"
+train_0130,True,True,True,"55 * 60 = 3300
+3300 - 58 = 3242
+FINAL: 3242"
+train_0130,True,True,True,"55 * 60 = 3300
+3300 - 58 = 3242
+FINAL: 3242"
+train_0131,False,True,False,"24 - 14 = 10
+10 * 83 = 830
+FINAL: 830"
+train_0131,False,True,False,"24 * 83 = 1952
+1952 - 14 = 1938
+FINAL: 1938"
+train_0131,False,True,False,"24 * 83 = 1972
+1972 - 14 = 1958
+FINAL: 1958"
+train_0131,False,True,False,"24 * 83 = 1972
+1972 - 14 = 1958
+FINAL: 1958"
+train_0131,False,True,False,"24 * 83 = 1972
+1972 - 14 = 1958
+FINAL: 1958"
+train_0131,False,True,False,"24 * 83 = 1952
+1952 - 14 = 1938
+FINAL: 1938"
+train_0131,False,True,False,"24 * 83 = 1952
+1952 - 14 = 1938
+FINAL: 1938"
+train_0131,False,False,False,"24 * 83 = 1972
+Final answer: 1972"
+train_0142,False,False,False,"59 * 63 = 3,717
+3,717 - 54 = 3,663
+FINAL: 3,663"
+train_0142,False,True,False,"957 - 54 = 903
+FINAL: 903"
+train_0142,False,False,False,"59 - 1 = 58
+58 * 63 = 36,64
+36,64 - 54 = 31,20
+FINAL: 31,20"
+train_0142,False,False,False,"59 * 63 = 3,817
+3,817 - 54 = 3,763
+FINAL: 3,763"
+train_0142,False,False,False,"59 * 63 = 3 907
+3 907 - 54 = 3 853
+FINAL: 3 853"
+train_0142,False,True,False,"59 * 63 = 3767
+3767 - 54 = 3713
+FINAL: 3713"
+train_0142,False,False,False,"59 - 54 = 5
+FINAL: 5 * 63 = 315"
+train_0142,False,True,True,"59 * 63 = 3717
+3717 - 54 = 3663
+FINAL: 3663"
+train_0146,False,True,False,"17 * 73 = 1231
+1231 - 73 = 1158
+FINAL: 1158"
+train_0146,False,True,False,"17 * 73 = 1241
+FINAL: 1241"
+train_0146,False,False,False,"BEGIN: FACTORIZATION: 17 - 17 = 0
+
+FINAL: 0 * 73 = 0"
+train_0146,False,True,False,"73 * 73 - 73 = 7358 - 73 = 7285
+FINAL: 7285"
+train_0146,False,True,False,FINAL: 134
+train_0146,False,False,False,"17 * 73 - 73
+
+The last line is correct as it shows the final result, which is 1088."
+train_0146,False,False,False,17 * 73 - 73 = 1211 - 73 = 1138
+train_0146,False,False,False,"73 * 73 = 5329
+FINAL: 5329 - 73 = 5256"
+train_0147,False,True,True,"85 * 85 = 7225
+7225 - 63 = 7162
+FINAL: 7162"
+train_0147,False,True,True,"85 * 85 = 7225
+7225 - 63 = 7162
+FINAL: 7162"
+train_0147,False,True,True,"85 * 85 = 7225
+7225 - 63 = 7162
+FINAL: 7162"
+train_0147,False,True,True,"85 * 85 = 7225
+63 = 63
+7225 - 63 = 7162
+FINAL: 7162"
+train_0147,False,True,True,"85 * 85 = 7225
+7225 - 63 = 7162
+FINAL: 7162"
+train_0147,False,True,True,"85 * 85 = 7225
+7225 - 63 = 7162
+FINAL: 7162"
+train_0147,False,True,True,"85 * 85 = 7225
+7225 - 63 = 7162
+FINAL: 7162"
+train_0147,False,True,True,"85 * 85 = 7225
+7225 - 63 = 7162
+FINAL: 7162"
+train_0161,False,False,False,1540
+train_0161,True,True,True,"28 * 90 = 2520
+2520 - 50 = 2470
+FINAL: 2470"
+train_0161,True,True,True,"28 * 90 = 2520
+2520 - 50 = 2470
+FINAL: 2470"
+train_0161,True,True,True,"28 * 90 = 2520
+2520 - 50 = 2470
+FINAL: 2470"
+train_0161,True,False,False,"28 * 90 = 2520
+Final answer: 2520 - 50 = 2470"
+train_0161,True,True,True,"28 * 90 = 2520
+2520 - 50 = 2470
+FINAL: 2470"
+train_0161,False,True,False,"90 * 2 = 180
+180 - 50 = 130
+FINAL: 130"
+train_0161,False,False,False,824
+train_0175,True,False,False,40 * 80 - 22 = 3240 - 22 = 3218
+train_0175,True,True,True,"40 * 80 = 3200
+3200 - 22 = 3178
+FINAL: 3178"
+train_0175,True,True,True,"40 * 80 = 3200
+3200 - 22 = 3178
+FINAL: 3178"
+train_0175,True,True,True,"40 * 80 - 22 = 3200 - 22 = 3178
+FINAL: 3178"
+train_0175,True,True,True,"40 * 80 = 3200
+3200 - 22 = 3178
+FINAL: 3178"
+train_0175,True,True,True,"40 * 80 = 3200
+3200 - 22 = 3178
+FINAL: 3178"
+train_0175,True,True,False,"40 * 80 = 3200
+3200 - 22 = 3198
+FINAL: 3198"
+train_0175,True,True,True,"40 * 80 = 3200
+3200 - 22 = 3178
+FINAL: 3178"
+train_0176,False,True,False,"1890 - 33 = 1857
+FINAL: 1857"
+train_0176,True,True,True,"31 * 60 = 1860
+1860 - 33 = 1827
+FINAL: 1827"
+train_0176,True,True,True,"31 * 60 = 1860
+1860 - 33 = 1827
+FINAL: 1827"
+train_0176,True,True,True,"31 * 60 = 1860
+1860 - 33 = 1827
+FINAL: 1827"
+train_0176,True,True,True,"31 * 60 = 1860
+1860 - 33 = 1827
+FINAL: 1827"
+train_0176,True,True,False,"31 * 60 = 1860
+33 - 1860 = -1847
+FINAL: -1847"
+train_0176,True,False,False,31 * 60 - 33 = 1863
+train_0176,True,True,False,"31 * 60 = 1860
+33 = 10 + 6
+1860 - 10 - 6 = 1844
+FINAL: 1844"
+train_0177,False,True,False,"1200 - 79 = 1121
+FINAL: 1121"
+train_0177,False,True,True,"30 * 96 = 2880
+2880 - 79 = 2801
+FINAL: 2801"
+train_0177,False,True,False,"30 * 96 = 2880
+2880 - 79 = 2701
+FINAL: 2701"
+train_0177,False,True,False,"30 * 96 - 79 = 2872
+FINAL: 2872"
+train_0177,False,False,False,"30 * 96 - 79
+= 2880 - 79
+= 2801"
+train_0177,False,True,True,"30 * 96 = 2880
+2880 - 79 = 2801
+FINAL: 2801"
+train_0177,False,True,True,"30 * 96 = 2880
+2880 - 79 = 2801
+FINAL: 2801"
+train_0177,False,False,False,30 * 96 - 79 = 2880 - 79 = 2701
+train_0179,False,True,True,"16 * 64 = 1024
+1024 - 38 = 986
+FINAL: 986"
+train_0179,False,True,True,"16 * 64 - 38 = 1024 - 38 = 986
+FINAL: 986"
+train_0179,False,True,True,"16 * 64 = 1024
+1024 - 38 = 986
+FINAL: 986"
+train_0179,False,True,True,"16 * 64 = 1024
+1024 - 38 = 986
+FINAL: 986"
+train_0179,False,True,False,"16 * 64 = 1024
+38 - 1024 = -992
+FINAL: -992"
+train_0179,False,True,False,"16 * 64 = 1024
+1024 - 38 = 1086
+FINAL: 1086"
+train_0179,False,True,False,"64 - 38 = 26
+16 * 26 = 416
+FINAL: 416"
+train_0179,False,False,False,"16 * 64 = 1024
+FINAL: 1024 - 38 = 1086"
+train_0181,False,True,False,"36 * 53 = 1848
+1848 - 69 = 1779
+FINAL: 1779"
+train_0181,False,False,False,"To solve this, we need to perform the multiplication first, then perform the subtraction.
+36 * 53 = 1908
+Final answer is 1908"
+train_0181,False,True,False,"36 * 53 = 1928
+1928 - 69 = 1859
+FINAL: 1859"
+train_0181,False,True,False,"36 * 53 = 1908
+1908 - 69 = 1849
+FINAL: 1849"
+train_0181,False,False,False,"36 * 53 = 1 cleen elsif 69 does not have a digit 0 in it: 69 - 0 = 69
+FINAL: 1 cleen 69"
+train_0181,False,False,False,"53 * 6 = 318
+36 * 53 - 69 = 318 - 69 = 249"
+train_0181,False,True,False,"36 * 53 = 1948
+1948 - 69 = 1939
+FINAL: 1939"
+train_0181,False,True,False,"36 * 53 = 1948
+1948 - 69 = 1879
+FINAL: 1879"
+train_0197,False,False,False,"15 * 72 = 1080
+376
+FINAL: 1080 - 74 = 1006"
+train_0197,False,True,False,"810 - 74 = 736
+FINAL: 736"
+train_0197,False,True,False,FINAL: -14
+train_0197,False,True,False,"15 * 72 = 1080
+1580 - 74 = 1406
+FINAL: 1406"
+train_0197,False,False,False,"15 * 72 = 1080
+Final answer: 1080 - 74 = 1006"
+train_0197,False,False,False,"First, do the multiplication:
+
+15 * 72 = 1080
+
+Now subtract 74:
+
+1080 - 74 = 1006
+
+Final answer: 1006"
+train_0197,False,True,True,"15 * 72 = 1080
+1080 - 74 = 1006
+FINAL: 1006"
+train_0197,False,True,False,"15 * 72 = 1080
+1580 - 74 = 1406
+FINAL: 1406"
+train_0200,False,True,False,"32 * 95 - 53 = 3048 - 53 = 2995
+FINAL: 2995"
+train_0200,False,True,False,"32 * 95 = 3040
+3040 - 53 = 3087
+FINAL: 3087"
+train_0200,False,True,False,FINAL: 293
+train_0200,False,True,False,"32 * 95 = 3040
+3040 - 53 = 3087
+FINAL: 3087"
+train_0200,False,True,False,"2170 - 53 = 2117
+FINAL: 2117"
+train_0200,False,False,False,1112 - 53 = 1059
+train_0200,False,False,False,32 * 95 - 53 = 3100 - 53 = 3047
+train_0200,False,True,False,"32 * 95 = 3080
+3080 - 53 = 3027
+FINAL: 3027"
+train_0204,False,False,False,49 * 66 - 88 = 3222 - 88 = 3134
+train_0204,False,False,False,49 * 66 - 88 = 3258 - 88 = 3170
+train_0204,False,True,True,"49 * 66 = 3234
+3234 - 88 = 3146
+FINAL: 3146"
+train_0204,False,True,False,"49 * 66 = 3274
+3274 - 88 = 3186
+FINAL: 3186"
+train_0204,False,False,False,49 * 66 - 88 = 3298
+train_0204,False,False,False,5834 - 88 = 5746
+train_0204,False,True,True,"49 * 66 = 3234
+3234 - 88 = 3146
+FINAL: 3146"
+train_0204,False,True,False,FINAL: -4934
+train_0205,False,False,False,"15 * 43 = 645
+645 - 20 = 625"
+train_0205,False,True,True,"15 * 43 = 645
+645 - 20 = 625
+FINAL: 625"
+train_0205,False,True,True,"15 * 43 = 645
+645 - 20 = 625
+FINAL: 625"
+train_0205,False,True,True,"15 * 43 = 645
+645 - 20 = 625
+FINAL: 625"
+train_0205,False,True,True,"15 * 43 = 645
+645 - 20 = 625
+FINAL: 625"
+train_0205,False,True,False,"235 - 20 = 215
+FINAL: 215"
+train_0205,False,False,False,"15 * 43 = 645
+FINAL: 645 - 20 = 625"
+train_0205,False,True,True,"15 * 43 = 645
+645 - 20 = 625
+FINAL: 625"
+train_0207,False,False,False,55 * 88 - 93 = 4920 - 93 = 4827
+train_0207,False,True,True,"55 * 88 = 4840
+4840 - 93 = 4747
+FINAL: 4747"
+train_0207,False,True,False,"55 * 88 - 93 = 4840
+FINAL: 4840"
+train_0207,False,True,True,"55 * 88 = 4840
+4840 - 93 = 4747
+FINAL: 4747"
+train_0207,False,True,False,"55 * 88 - 93
+55 * (88 + 1)
+55 * 89
+FINAL: 4875"
+train_0207,False,False,False,55 * 88 - 93 = 4940 - 93 = 4847
+train_0207,False,True,True,"55 * 88 = 4840
+4840 - 93 = 4747
+FINAL: 4747"
+train_0207,False,True,False,"55 * 88 = 4740
+4740 - 93 = 4647
+FINAL: 4647"
+train_0211,False,True,False,"52 * 94 = 4968
+4968 - 95 = 4873
+FINAL: 4873"
+train_0211,False,True,False,"52 * 94 = 4828
+4828 - 95 = 4733
+FINAL: 4733"
+train_0211,False,True,False,"6238 - 95 = 6143
+FINAL: 6143"
+train_0211,False,False,False,"52 * 94 = 49,68
+49,68 - 95 = 40,73
+FINAL: 40,73"
+train_0211,False,True,False,"52 * 94 = 4928
+4928 - 95 = 4833
+FINAL: 4833"
+train_0211,False,True,False,"3592 - 95 = 3597
+FINAL: 3597"
+train_0211,False,True,False,"52 * 94 = 4848
+4848 - 95 = 4753
+FINAL: 4753"
+train_0211,False,False,False,"52 * 94 = 4808
+Final: 4808 - 95 = 4713"
+train_0219,False,True,True,"21 * 34 = 714
+714 - 67 = 647
+FINAL: 647"
+train_0219,False,True,False,"34-67 = -33
+FINAL: -33"
+train_0219,False,True,True,"21 * 34 = 714
+714 - 67 = 647
+FINAL: 647"
+train_0219,False,True,True,"21 * 34 = 714
+714 - 67 = 647
+FINAL: 647"
+train_0219,False,True,True,"21 * 34 = 714
+714 - 67 = 647
+FINAL: 647"
+train_0219,False,True,True,"21 * 34 = 714
+714 - 67 = 647
+FINAL: 647"
+train_0219,False,False,False,"21 * 34 = 714
+FINAL: 714 - 67 = 647"
+train_0219,False,True,True,"21 * 34 = 714
+714 - 67 = 647
+FINAL: 647"
+train_0224,False,False,False,68 * 78 - 82 = 5005 - 82 = 4923
+train_0224,False,False,False,"68 - 82 = -14
+68 * 78 = -1094
+FINAL: -1094 - 82 = -1176"
+train_0224,False,True,False,"68 - 10 = 58
+58 * 7 = 406
+FINAL: 406"
+train_0224,False,True,False,"68 * 78 = 5164
+5164 - 82 = 5082
+FINAL: 5082"
+train_0224,False,True,True,"68 * 78 = 5304
+5304 - 82 = 5222
+FINAL: 5222"
+train_0224,False,False,False,"68 - 82 = -14
+68 * -14 = -952"
+train_0224,False,True,False,"68 * 78 = 5284
+5284 - 82 = 5202
+FINAL: 5202"
+train_0224,False,False,False,8314 FINAL: 8314
+train_0227,False,False,False,"29 * 48 = 1392
+FINAL: 1392 - 53 = 1339"
+train_0227,False,True,False,"29 * 48 = 1392
+1392 - 53 = 1340
+FINAL: 1340"
+train_0227,False,True,True,"29 * 48 = 1392 
+1392 - 53 = 1339
+FINAL: 1339"
+train_0227,False,True,False,FINAL: 1203
+train_0227,False,False,False,29 * 48 - 53 = 1434
+train_0227,False,True,True,"29 * 48 = 1392
+1392 - 53 = 1339
+FINAL: 1339"
+train_0227,False,True,True,"29 * 48 = 1392
+1392 - 53 = 1339
+FINAL: 1339"
+train_0227,False,True,True,"29 * 48 = 1392
+1392 - 53 = 1339
+FINAL: 1339"
+train_0232,False,True,False,"5833 - 56 = 5777
+FINAL: 5777"
+train_0232,False,True,False,"63 * 71 = 4423
+4423 - 56 = 4367
+FINAL: 4367"
+train_0232,False,True,False,"63 * 71 = 4423
+4423 - 56 = 4367
+FINAL: 4367"
+train_0232,False,True,False,"63 * 71 = 4583
+4583 - 56 = 4527
+FINAL: 4527"
+train_0232,False,True,False,"63 * 71 = 4483
+4483 - 56 = 4427
+FINAL: 4427"
+train_0232,False,False,False,"63 * 71 - 56
+= 4403 - 56
+= 4347"
+train_0232,False,True,False,"63 * 71 = 4443
+4443 - 56 = 4387
+FINAL: 4387"
+train_0232,False,True,False,"63 - 56 = 7
+7 * 71 = 497
+FINAL: 497"
+train_0233,False,True,False,"77 * 86 = 6532
+6532 - 61 = 6471
+FINAL: 6471"
+train_0233,False,True,False,"77 - 61 = 16
+16 * 86 = 1376
+FINAL: 1376"
+train_0233,False,True,False,"77 - 86 = -9
+-9 - 61 = -70
+FINAL: -70"
+train_0233,False,True,False,"77 * 86 = 6542
+6542 - 61 = 6481
+FINAL: 6481"
+train_0233,False,True,False,"77 * 86 = 6722
+6722 - 61 = 6661
+FINAL: 6661"
+train_0233,False,False,False,77 * 86 - 61 = FINAL: 6592
+train_0233,False,False,False,0
+train_0233,False,False,False,"77 * 86 = 6562
+FINAL: 6562 - 61 = 6501"
+train_0234,False,True,True,"60 * 87 = 5220
+5220 - 51 = 5169
+FINAL: 5169"
+train_0234,False,True,True,"60 * 87 = 5220
+5220 - 51 = 5169
+FINAL: 5169"
+train_0234,False,True,True,"60 * 87 = 5220
+5220 - 51 = 5169
+FINAL: 5169"
+train_0234,False,True,True,"60 * 87 = 5220
+5220 - 51 = 5169
+FINAL: 5169"
+train_0234,False,True,True,"60 * 87 = 5220
+5220 - 51 = 5169
+FINAL: 5169"
+train_0234,False,True,True,"60 * 87 = 5220
+5220 - 51 = 5169
+FINAL: 5169"
+train_0234,False,True,False,"60 * 87 - 51 = 5234
+FINAL: 5234"
+train_0234,False,True,False,"60 * 87 = 5220
+5220 - 51 = 5179
+FINAL: 5179"
+train_0238,False,True,True,"27 * 41 = 1107
+1107 - 98 = 1009
+FINAL: 1009"
+train_0238,False,True,False,"477 - 98 = 379
+FINAL: 379"
+train_0238,False,True,False,"961 - 98 = 863
+FINAL: 863"
+train_0238,False,False,False,27 * 41 - 98 = 1107
+train_0238,False,True,True,"27 * 41 = 1107
+1107 - 98 = 1009
+FINAL: 1009"
+train_0238,False,False,False,1139
+train_0238,False,True,False,"477 - 98 = 379
+FINAL: 379"
+train_0238,False,True,True,"27 * 41 = 1107
+1107 - 98 = 1009
+FINAL: 1009"
+train_0239,False,True,False,"3620 - 31 = 3629
+FINAL: 3629"
+train_0239,False,False,False,16 * 39 - 31 = 624 - 31 = 593
+train_0239,False,True,True,"16 * 39 = 624
+624 - 31 = 593
+FINAL: 593"
+train_0239,False,True,False,"16 * 39 = 604
+604 - 31 = 573
+FINAL: 573"
+train_0239,False,True,False,"16 * 39 = 624
+624 - 31 = 693
+FINAL: 693"
+train_0239,False,False,False,"16 * 39 = 624
+FINAL: 624 - 31 = 603"
+train_0239,False,True,False,"16 * 39 = 624
+8 * 31 = 248
+624 - 248 = 376
+FINAL: 376"
+train_0239,False,True,True,"16 * 39 = 624
+624 - 31 = 593
+FINAL: 593"
+train_0241,False,True,True,"25 * 66 - 87
+
+25 * 66 = 1650
+
+1650 - 87 = 1563
+
+FINAL: 1563"
+train_0241,False,True,True,"25 * 66 = 1650
+1650 - 87 = 1563
+FINAL: 1563"
+train_0241,False,True,True,"1650 - 87 = 1563
+FINAL: 1563"
+train_0241,False,True,True,"25 * 66 = 1650
+1650 - 87 = 1563
+FINAL: 1563"
+train_0241,False,False,False,25 * 66 - 87 = 1650 - 87 = 1563
+train_0241,False,True,True,"25 * 66 - 87 = 1650 - 87 = 1563
+FINAL: 1563"
+train_0241,False,False,False,25 * 66 - 87 = 1650 - 87 = 1563
+train_0241,False,False,False,1650
+train_0253,False,False,False,"26 * 47 = 1222
+FINAL: 1222 - 30 = 1212"
+train_0253,False,True,False,"26 * 47 = 1222
+1222 - 30 = 1212
+FINAL: 1212"
+train_0253,False,False,False,"26 * 47 = 1222
+FINAL: 1222 - 30 = 1292"
+train_0253,False,False,False,"26 * 47 = 1222
+1222 - 30 = 1202"
+train_0253,False,False,False,"26 * 47 = 1222
+FINAL: 1222 - 30 = 1292"
+train_0253,False,False,False,"26 * 47 = 1222
+FINAL: 1222 - 30 = 1212"
+train_0253,False,True,False,"4642 - 30 = 4612
+FINAL: 4612"
+train_0253,False,True,False,"26 * 47 = 1222
+1222 - 30 = 1212
+FINAL: 1212"
+train_0262,True,True,False,"34 * 60 = 1940
+1940 - 28 = 1932
+FINAL: 1932"
+train_0262,True,False,False,"34 * 60 = 2040
+FINAL: 2040 - 28 = 2012"
+train_0262,True,True,True,"34 * 60 = 2040
+2040 - 28 = 2012
+FINAL: 2012"
+train_0262,True,True,False,"34 * 60 - 28 = 1948
+FINAL: 1948"
+train_0262,True,True,True,"34 * 60 = 2040
+2040 - 28 = 2012
+FINAL: 2012"
+train_0262,True,False,False,"34 * 60 = 1940
+1940 - 28 = 1932"
+train_0262,False,True,False,"840 - 28 = 812
+FINAL: 812"
+train_0262,True,True,False,"34 - 28 = 6
+6 * 60 = 360
+FINAL: 360"
+train_0270,False,True,False,"59 * 62 = 3638
+3638 - 12 = 3626
+FINAL: 3626"
+train_0270,False,True,False,"59 * 62 = 3758
+3758 - 12 = 3746
+FINAL: 3746"
+train_0270,False,True,False,"59 * 62 = 3698
+3698 - 12 = 3686
+FINAL: 3686"
+train_0270,False,True,False,"1528 - 12 = 1516
+FINAL: 1516"
+train_0270,False,True,False,"59 * 62 = 3686
+3686 - 12 = 3674
+FINAL: 3674"
+train_0270,False,False,False,"59 * 62 = 3644
+3644 - 12 = 3632"
+train_0270,False,True,False,"59 * 62 = 3668
+12 - 3668 = -3656
+FINAL: -3656"
+train_0270,False,True,False,"59 - 12 = 47
+47 * 62 = 3064
+FINAL: 3064"
+train_0273,False,True,False,"78 * 81 = 6486
+6486 - 49 = 6437
+FINAL: 6437"
+train_0273,False,True,False,"78 * 81 = 6238
+6238 - 49 = 6201
+FINAL: 6201"
+train_0273,False,False,False,78 - 49 = 29
+train_0273,False,True,False,"78 - 49 = 29
+29 * 81 = 2349
+FINAL: 2349"
+train_0273,False,False,False,"78 * 81 = 6298
+FINAL: 6298 - 49 = 6249"
+train_0273,False,False,False,"78 * 81 = 6378
+FINAL: 6378 - 49 = 6329"
+train_0273,False,True,False,"78 * 81 = 6438
+6438 - 49 = 6389
+FINAL: 6389"
+train_0273,False,True,False,"78 * 81 = 6238
+6238 - 49 = 6299
+FINAL: 6299"
+train_0276,False,False,False,"15 * 25 = 375
+FINAL: 375 - 43
+
+```python
+15 * 25 - 43
+```"
+train_0276,False,True,True,"15 * 25 = 375
+375 - 43 = 332
+FINAL: 332"
+train_0276,False,True,True,"15 * 25 = 375
+375 - 43 = 332
+FINAL: 332"
+train_0276,False,True,True,"15 * 25 = 375
+375 - 43 = 332
+FINAL: 332"
+train_0276,False,False,False,"15 * 25 = 375
+FINAL: 375 - 43 = 332"
+train_0276,False,False,False,"15 * 25 = 375
+FINAL: 375 - 43 = 332"
+train_0276,False,True,True,"15 * 25 = 375
+375 - 43 = 332
+FINAL: 332"
+train_0276,False,True,True,"15 * 25 = 375
+375 - 43 = 332
+FINAL: 332"
+train_0286,False,True,False,"38 - 89 = -51
+-51 * 88 = -4448
+FINAL: -4448"
+train_0286,False,True,False,"38 * 88 - 89 = 3584 - 89 = 3495
+FINAL: 3495"
+train_0286,False,False,False,"88 * 8 = 704
+38 * 704 - 89
+22992 - 89
+22903"
+train_0286,False,True,False,FINAL: -79
+train_0286,False,False,False,38 * 88 - 89 = 3312 - 89 = 3223
+train_0286,False,False,False,"38 * 88 - 89
+38 * 88 - (80 + 8)
+= 3104 - 88
+= 3016"
+train_0286,False,True,False,"5480 - 89 = 5391
+FINAL: 5391"
+train_0286,False,False,False,38 * 88 - 89 = 3386 - 89 = 3297
+train_0299,False,False,False,"95 * 76 - 73
+95 = 2640
+FINAL: 2640 - 73
+FINAL: 2567"
+train_0299,False,False,False,76 * 95 - 73 = 7160 - 73 = 7087
+train_0299,False,False,False,"76 * 95 = 7, 460
+7, 460 - 73 = 7, 460 - 73 = 7, 453
+FINAL: 7, 453"
+train_0299,False,True,False,"76 * 95 = 7180
+7180 - 73 = 7107
+FINAL: 7107"
+train_0299,False,True,True,"76 * 95 = 7220
+7220 - 73 = 7147
+FINAL: 7147"
+train_0299,False,False,False,"76 * 95 = 7,220
+7,220 - 73 = 7,207
+FINAL: 7,207"
+train_0299,False,True,True,"76 * 95 = 7220
+7220 - 73 = 7147
+FINAL: 7147"
+train_0299,False,True,False,"2826 - 73 = 2753
+FINAL: 2753"
+train_0300,False,True,True,"28 * 48 = 1344
+1344 - 99 = 1245
+FINAL: 1245"
+train_0300,False,True,True,"28 * 48 = 1344
+1344 - 99 = 1245
+FINAL: 1245"
+train_0300,False,True,True,"28 * 48 = 1344
+1344 - 99 = 1245
+FINAL: 1245"
+train_0300,False,True,True,"28 * 48 = 1344
+1344 - 99 = 1245
+FINAL: 1245"
+train_0300,False,True,True,"28 * 48 = 1344
+1344 - 99 = 1245
+FINAL: 1245"
+train_0300,False,True,True,"28 * 48 = 1344
+1344 - 99 = 1245
+FINAL: 1245"
+train_0300,False,True,True,"28 * 48 - 99
+= 1344 - 99
+= 1245
+FINAL: 1245"
+train_0300,False,True,True,"28 * 48 = 1344
+1344 - 99 = 1245
+FINAL: 1245"
+train_0302,False,True,False,"45 * 65 - 57 = 2935 - 57 = 2878
+FINAL: 2878"
+train_0302,False,True,True,"45 * 65 = 2925
+2925 - 57 = 2868
+
+FINAL: 2868"
+train_0302,False,True,False,"To solve this, follow the order of operations:
+45 - 5 = **30**
+30 * 65 = 1950
+1950 - 57 = 1893
+FINAL: 1893"
+train_0302,False,True,False,"45 - 57 = -12
+57 * -12 = -684
+FINAL: -684"
+train_0302,False,True,True,"45 * 65 = 2925
+2925 - 57 = 2868
+FINAL: 2868"
+train_0302,False,True,True,"45 * 65 - 57 = 2925 - 57 = 2868
+FINAL: 2868"
+train_0302,False,True,False,"45 * 65 = 2925
+57 - 2925 = -2908
+FINAL: -2908"
+train_0302,False,True,False,"45 * 65 = 2925
+57 - 2925 = -2908
+FINAL: -2908"
+train_0313,False,False,False,58 * 89 - 53 = 5002 - 53 = 4949
+train_0313,False,False,False,"53 * 89 = 4757
+FINAL: 4757 - 53 = 4704"
+train_0313,False,True,False,"58 * 89 = 5822
+5822 - 53 = 5769
+FINAL: 5769"
+train_0313,False,True,False,"89 - 53 = 36
+58 * 36 = 2148
+FINAL: 2148"
+train_0313,False,False,False,"58 * 89 = 5072
+FINAL: 5072 - 53 = 5019"
+train_0313,False,True,False,"58 * 89 = 5012
+5012 - 53 = 5059
+FINAL: 5059"
+train_0313,False,False,False,"58 * 89 = 5032 grams
+5032 - 53 = 4980
+FINAL: 4980 grams"
+train_0313,True,False,False,"58 * 89 - 53 
+= (50 + 8) * 89 - 53 
+= 50 * 89 + 8 * 89 - 53 
+= 4,450 + 712 - 53  
+= 4,162"
+train_0316,False,True,False,"25 * 77 = 1925
+FINAL: 1925"
+train_0316,False,False,False,25 * 77 - 25 = 1925 - 25 = 1890
+train_0316,False,False,False,"25 * 77 = 1925
+Final: 1925 - 25 = 1900"
+train_0316,False,True,True,"25 * 77 = 1925
+1925 - 25 = 1900
+FINAL: 1900"
+train_0316,False,False,False,25 * 77 - 25 = 1925 - 25 = 1900
+train_0316,False,True,False,FINAL: 175
+train_0316,False,True,False,"25 * 77 = 1925
+FINAL: 1925"
+train_0316,False,True,False,"25 * 77 = 1925
+FINAL: 1925"
+train_0319,True,True,True,"36 * 50 = 1800
+1800 - 41 = 1759
+FINAL: 1759"
+train_0319,True,True,True,"36 * 50 = 1800
+1800 - 41 = 1759
+FINAL: 1759"
+train_0319,True,True,True,"36 * 50 = 1800
+1800 - 41 = 1759
+FINAL: 1759"
+train_0319,True,True,True,"36 * 50 = 1800
+1800 - 41 = 1759
+FINAL: 1759"
+train_0319,False,True,False,FINAL: 1559
+train_0319,True,True,True,"36 * 50 = 1800
+1800 - 41 = 1759
+FINAL: 1759"
+train_0319,True,True,True,"36 * 50 = 1800
+1800 - 41 = 1759
+FINAL: 1759"
+train_0319,False,True,False,"630 - 41 = 689
+FINAL: 689"
+train_0324,True,False,False,"13 * 80 = 1040
+FINAL: 1040 - 75 = 965"
+train_0324,True,True,True,"13 * 80 = 1040
+1040 - 75 = 965
+FINAL: 965"
+train_0324,False,True,False,FINAL: -105
+train_0324,True,False,False,13 * 80 - 75 = 1040 - 75 = 965
+train_0324,True,False,False,"13 * 80 = 1040
+Final Calculation: 1040 - 75 = 965"
+train_0324,True,True,True,"13 * 80 = 1040
+1040 - 75 = 965
+FINAL: 965"
+train_0324,False,True,False,"440 - 75 = 365
+FINAL: 365"
+train_0324,True,True,True,"13 * 80 = 1040
+1040 - 75 = 965
+FINAL: 965"
+train_0328,False,False,False,42 * 73 - 50 = 3046 - 50 = 3096
+train_0328,True,False,False,"42 is split into 40 and 2, and 73 into 70 and 3, so we have: 40 * 70 - 50. This equals:
+2800 - 50 = 2750"
+train_0328,False,True,False,"42 * 73 = 3026
+3026 - 50 = 3076
+FINAL: 3076"
+train_0328,False,True,True,"42 * 73 = 3066
+3066 - 50 = 3016
+FINAL: 3016"
+train_0328,False,False,False,5090
+train_0328,False,True,False,FINAL: 2700
+train_0328,False,True,False,"42 * 73 = 3006
+3006 - 50 = 2956
+FINAL: 2956"
+train_0328,False,True,False,"42 * 73 = 3026
+3026 - 50 = 3076
+FINAL: 3076"
+train_0337,False,True,True,"22 * 31 = 682
+682 - 87 = 595
+FINAL: 595"
+train_0337,False,False,False,"22 * 31 = 682
+FINAL: 682 - 87 = 595"
+train_0337,False,True,True,"22 * 31 = 682
+682 - 87 = 595
+FINAL: 595"
+train_0337,False,True,False,"84 - 87 = -3
+FINAL: -3"
+train_0337,False,False,False,"22 * 31 = 682
+FINAL: 682 - 87 = 595"
+train_0337,False,True,False,"894 - 87 = 807
+FINAL: 807"
+train_0337,False,False,False,"22 * 31 = 682
+FINAL: 682 - 87 = 695"
+train_0337,False,True,True,"22 * 31 = 682
+682 - 87 = 595
+FINAL: 595"
+train_0351,False,True,False,"45 * 82 = 3770
+3770 - 70 = 3700
+FINAL: 3700"
+train_0351,False,False,False,"45 * 82 - 70 is incorrect.
+
+For this problem, I'll work through it step by step in the order of operations (P.M.A.St.):
+
+1. **Multiplication of 45 and 82:**
+   \( 45 \times 82 = 3630 \) (because \( 45 \times 8 = 360 \), and subtracting the 60 gives 360, so multiplying 360 by 8 gives 360 times 8 - 60 fits).
+
+2. **Result from"
+train_0351,False,True,True,"45 * 82 = 3690
+3690 - 70 = 3620
+FINAL: 3620"
+train_0351,False,True,True,"45 * 82 = 3690
+3690 - 70 = 3620
+FINAL: 3620"
+train_0351,False,True,False,"45 - 70 = -25
+(-25) * 82 = -2050
+FINAL: -2050"
+train_0351,False,True,True,"45 * 82 = 3690
+3690 - 70 = 3620
+FINAL: 3620"
+train_0351,False,True,True,"45 * 82 = 3690
+3690 - 70 = 3620
+FINAL: 3620"
+train_0351,False,True,False,"820 - 70 = 750
+FINAL: 750"
+train_0353,False,True,True,"10 * 74 = 740
+740 - 46 = 694
+FINAL: 694"
+train_0353,False,True,False,"10 * 74 = 740
+740 - 46 = 794
+FINAL: 794"
+train_0353,False,True,True,"10 * 74 = 740
+740 - 46 = 694
+FINAL: 694"
+train_0353,False,True,False,"10 * 74 = 740
+740 - 46 = 734
+FINAL: 734"
+train_0353,False,True,False,FINAL: 74
+train_0353,False,True,False,"10 * 74 = 740
+740 - 46 = 734
+FINAL: 734"
+train_0353,False,True,True,"10 * 74 = 740
+740 - 46 = 694
+FINAL: 694"
+train_0353,False,True,True,"10 * 74 = 740
+740 - 46 = 694
+FINAL: 694"
+train_0356,False,True,False,"49 * 94 = 4706
+4706 - 79 = 4627
+FINAL: 4627"
+train_0356,False,True,False,"49 * 94 = 4706
+79 - 4706 = -4637
+FINAL: -4637"
+train_0356,False,False,False,"49 * 94 = 4706
+FINAL: 4706 - 79 = 4627"
+train_0356,False,False,False,49 * 94 - 79 = 4666 - 79 = 4587
+train_0356,False,False,False,3476 - 79 = 3397
+train_0356,False,True,False,"7456 - 79 = 7377
+FINAL: 7377"
+train_0356,False,True,False,"49 * 94 - 79 = 4666 - 79 = 4587
+
+FINAL: 4587"
+train_0356,False,True,False,"49 - 79 = -30
+49 * -30 = -1470
+FINAL: -1470"
+train_0364,False,True,True,"14 * 36 = 504
+504 - 29 = 475
+FINAL: 475"
+train_0364,False,False,False,"14 * 36 = 464
+FINAL: 464 - 29 = 435"
+train_0364,False,True,False,"14 * 36 = 464
+464 - 29 = 435
+FINAL: 435"
+train_0364,False,True,False,"14 * 36 - 29
+1440 - 29
+1411
+FINAL: 1411"
+train_0364,False,True,False,"14 - 29 = -15
+14 * -15 = -210
+FINAL: -210"
+train_0364,False,True,False,"14 - 29 = -15
+-15 * 36 = -540
+FINAL: -540"
+train_0364,False,True,True,"14 * 36 = 4 dificult = 504
+504 - 29 = 475
+FINAL: 475"
+train_0364,False,True,False,"14 * 36 - 29 = 484 - 29 = 455
+FINAL: 455"
+train_0381,False,True,True,"12 * 72 = 864
+864 - 93 = 771
+FINAL: 771"
+train_0381,False,True,True,"12 * 72 = 864
+864 - 93 = 771
+FINAL: 771"
+train_0381,False,True,True,"12 * 72 = 864
+864 - 93 = 771
+FINAL: 771"
+train_0381,False,True,True,"12 * 72 = 864
+864 - 93 = 771
+FINAL: 771"
+train_0381,False,True,True,"12 * 72 = 864
+864 - 93 = 771
+FINAL: 771"
+train_0381,False,True,True,"12 * 72 = 864
+864 - 93 = 771
+FINAL: 771"
+train_0381,False,True,True,"12 * 72 = 864
+864 - 93 = 771
+FINAL: 771"
+train_0381,False,True,True,"12 * 72 - 93 = 864 - 93 = 771
+FINAL: 771"
+train_0382,False,True,True,"48 * 54 = 2592
+2592 - 31 = 2561
+FINAL: 2561"
+train_0382,False,True,True,"48 * 54 = 2592
+2592 - 31 = 2561
+FINAL: 2561"
+train_0382,False,True,False,"54 - 31 = 23
+48 * 23 = 1104
+FINAL: 1104"
+train_0382,False,True,False,FINAL: 2476
+train_0382,False,True,False,"48 - 31 = 17
+17 * 54 = 918
+FINAL: 918"
+train_0382,False,True,True,"48 * 54 = 2592
+2592 - 31 = 2561
+FINAL: 2561"
+train_0382,False,True,False,"48 * 54 = 2676
+2676 - 31 = 2645
+FINAL: 2645"
+train_0382,False,False,False,"48 * 54 = 2592
+Final answer: 2592"
+train_0384,False,True,False,"52 * 59 = 3048
+3048 - 93 = 3055
+FINAL: 3055"
+train_0384,False,True,False,"52 * 59 = 3048
+3048 - 93 = 3055
+FINAL: 3055"
+train_0384,False,True,False,"52 * 59 = 3048
+3048 - 93 = 2955
+FINAL: 2955"
+train_0384,False,True,False,"52 * 59 = 3048
+3048 - 93 = 3055
+FINAL: 3055"
+train_0384,False,True,False,"52 * 59 = 3008
+3008 - 93 = 2915
+FINAL: 2915"
+train_0384,False,True,False,"52 * 59 = 3068
+3068 - 93 = 3075
+FINAL: 3075"
+train_0384,False,True,False,"52 - 93 = -41
+-41 * 59 = -2429
+FINAL: -2429"
+train_0384,False,True,False,"52 * 59 = 3088
+3088 - 93 = 3095
+FINAL: 3095"
+train_0385,False,True,True,"19 * 82 = 1558
+1558 - 76 = 1482
+FINAL: 1482"
+train_0385,False,True,True,"19 * 82 = 1558
+1558 - 76 = 1482
+FINAL: 1482"
+train_0385,False,True,True,"19 * 82 = 1558
+1558 - 76 = 1482
+FINAL: 1482"
+train_0385,False,True,True,"19 * 82 = 1558
+1558 - 76 = 1482
+FINAL: 1482"
+train_0385,False,True,False,FINAL: -168
+train_0385,False,True,True,"19 * 82 = 1558
+1558 - 76 = 1482
+FINAL: 1482"
+train_0385,False,True,False,"19 * 82 - 76 = 1564 - 76 = 1488
+FINAL: 1488"
+train_0385,False,True,True,"19 * 82 = 1558
+1558 - 76 = 1482
+FINAL: 1482"
+train_0387,False,False,False,8056
+train_0387,False,True,False,"52 * 69 = 3528
+3528 - 84 = 3444
+FINAL: 3444"
+train_0387,False,True,False,"52 * 69 = 3548
+3548 - 84 = 3464
+FINAL: 3464"
+train_0387,False,True,False,"52 * 69 = 3548
+3548 - 84 = 3464
+FINAL: 3464"
+train_0387,False,False,False,"52 * 69 = 3,648
+3,648 - 84 = 3,564
+FINAL: 3,564"
+train_0387,False,False,False,"52 - 84 = -32
+-32 * 69 = -2208"
+train_0387,False,False,False,52 * 69 - 84 = 3588 - 84 = 3504
+train_0387,False,True,False,"52 * 69 = 3548
+3548 - 84 = 3464
+FINAL: 3464"
+train_0388,False,True,False,"13 * 68 - 54 = 
+
+1544 - 54 = 
+FINAL: 1490"
+train_0388,False,True,True,"13 * 68 = 884
+884 - 54 = 830
+FINAL: 830"
+train_0388,False,True,True,"13 * 68 = 884
+884 - 54 = 830
+FINAL: 830"
+train_0388,False,False,False,"13 * 68 = 884
+FINAL: 884 - 54 = 830"
+train_0388,False,True,True,"13 * 68 = 884
+884 - 54 = 830
+FINAL: 830"
+train_0388,False,True,True,"13 * 68 = 884
+884 - 54 = 830
+FINAL: 830"
+train_0388,False,True,True,"13 * 68 = 884
+884 - 54 = 830
+FINAL: 830"
+train_0388,False,False,False,13 * 68 - 54 = 898 - 54 = 844
+train_0393,False,True,False,"53 * 81 = 4287
+4287 - 64 = 4223
+FINAL: 4223"
+train_0393,False,True,False,"53 * 81 = 4383
+4383 - 64 = 4319
+FINAL: 4319"
+train_0393,False,False,False,6903
+train_0393,False,True,False,"53 * 81 = 4287
+4287 - 64 = 4223
+FINAL: 4223"
+train_0393,False,True,False,"53 * 81 = 4383
+4383 - 64 = 4319
+FINAL: 4319"
+train_0393,False,True,False,"53 * 81 = 4287
+4287 - 64 = 4223
+FINAL: 4223"
+train_0393,False,True,False,"53 * 81 = 4333
+4333 - 64 = 4269
+FINAL: 4269"
+train_0393,False,True,False,"53 - 64 = -11
+-11 * 81 = -891
+FINAL: -891"
+train_0396,False,False,False,"90 * 94 = 8560
+FINAL: 8560 - 60 = 8500"
+train_0396,False,True,True,"90 * 94 = 8460
+8460 - 60 = 8400
+FINAL: 8400"
+train_0396,False,False,False,"90 * 94 = 8460
+FINAL: 8460 - 60 = 8400"
+train_0396,False,True,True,"90 * 94 = 8460
+8460 - 60 = 8400
+FINAL: 8400"
+train_0396,False,True,False,"16860 - 60 = 16800
+FINAL: 16800"
+train_0396,False,True,True,"90 * 94 = 8460
+8460 - 60 = 8400
+FINAL: 8400"
+train_0396,False,True,True,"90 * 94 = 8460
+8460 - 60 = 8400
+FINAL: 8400"
+train_0396,False,False,False,90 * 94 - 60 = 8880 - 60 = 8820
+train_0403,False,True,True,"34 * 96 = 3264
+3264 - 70 = 3194
+FINAL: 3194"
+train_0403,False,True,False,"34 * 96 = 3264
+70 - 3264 = -3194
+FINAL: -3194"
+train_0403,False,True,False,"34 * 96 = 3264
+3264 - 70 = 3294
+FINAL: 3294"
+train_0403,False,True,True,"34 * 96 = 3264
+3264 - 70 = 3194
+FINAL: 3194"
+train_0403,False,True,False,"34 - 70 = -36
+-36 * 96 = -3456
+FINAL: -3456"
+train_0403,False,True,False,"34 * 96 = 3264
+3264 - 70 = 3294
+FINAL: 3294"
+train_0403,False,True,False,"34 * 96 = 3264
+3264 - 70 = 3294
+FINAL: 3294"
+train_0403,False,True,True,"34 * 96 = 3264
+3264 - 70 = 3194
+FINAL: 3194"
+train_0404,False,True,True,"14 * 84 = 1176
+1176 - 94 = 1082
+FINAL: 1082"
+train_0404,False,True,True,"14 * 84 = 1176
+1176 - 94 = 1082
+FINAL: 1082"
+train_0404,False,True,True,"14 * 84 = 1176
+1176 - 94 = 1082
+FINAL: 1082"
+train_0404,False,True,False,"14 * 84 = 1176
+94 - 1176 = -1182
+FINAL: -1182"
+train_0404,False,False,False,"14 * 84 = 1,176
+FINAL: 1,176 - 94 = 1,182"
+train_0404,False,True,True,"14 * 84 = 1176
+1176 - 94 = 1082
+FINAL: 1082"
+train_0404,False,False,False,"14 * 84 = 1176
+
+Therefore, the final answer is 1176"
+train_0404,False,True,True,"14 * 84 = 1176
+1176 - 94 = 1082
+FINAL: 1082"
+train_0406,False,True,False,"87 * 88 = 7696
+7696 - 38 = 7668
+FINAL: 7668"
+train_0406,False,True,False,"7974 - 38 = 7936
+FINAL: 7936"
+train_0406,False,True,False,"87 * 88 = 7576
+7576 - 38 = 7548
+FINAL: 7548"
+train_0406,False,True,False,"87 * 88 - 38 = 7794
+FINAL: 7794"
+train_0406,False,True,False,"87 * 88 - 38
+First, multiply 88 by 87:
+88 * 87 = 7576
+
+Then subtract 38:
+7576 - 38 = 7538
+
+FINAL: 7538"
+train_0406,False,False,False,87 * 88 - 38 = 7688 - 38 = 7650
+train_0406,False,False,False,87 * 88 - 38 = 7668 - 38 = 7630
+train_0406,False,True,False,"87 - 15 = 72
+72 - 38 = 34
+FINAL: 34"
+train_0407,False,False,False,41 * 79 - 71 = 3269 - 71 = 3208
+train_0407,False,True,False,"41 * 79 = 32,39
+32,39 - 71 = 252
+
+FINAL: 252"
+train_0407,False,True,False,"41 * 79 = 3359
+3359 - 71 = 3288
+FINAL: 3288"
+train_0407,False,False,False,"71 - 71 = 0
+FINAL: 41 * 79 = 3,399"
+train_0407,False,True,False,FINAL: 1805
+train_0407,False,False,False,"41 * 79 = 3,349
+3,349 - 71 = 3,342
+FINAL: 3,342"
+train_0407,False,True,False,"41 * 79 = 3159
+3159 - 71 = 3088
+FINAL: 3088"
+train_0407,False,False,False,FINAL: 2836 - 71 = 2765
+train_0408,True,False,False,"22 is already a two-digit number, and 80 is a two-digit number. We can use the standard multiplication method:
+22 * 80 = 1760
+Final result: FINAL: 1760"
+train_0408,False,False,False,948
+train_0408,False,True,False,"336 - 29 = 307
+FINAL: 307"
+train_0408,True,True,True,"22 * 80 = 1760
+1760 - 29 = 1731
+FINAL: 1731"
+train_0408,True,True,False,"22 * 80 = 1760
+29 - 1760 = -1731
+FINAL: -1731"
+train_0408,False,True,False,"22 - 29 = -7
+FINAL: -7"
+train_0408,True,False,False,"22 * 80 = 1760
+FINAL: 1760 - 29 = 1731"
+train_0408,True,True,True,"22 * 80 = 1760
+1760 - 29 = 1731
+FINAL: 1731"
+train_0411,False,True,True,"16 * 35 = 560
+560 - 83 = 477
+FINAL: 477"
+train_0411,False,True,False,"**a op b = c**
+
+86 - 83 = 3
+
+FINAL: 3"
+train_0411,False,True,True,"16 * 35 = 560
+560 - 83 = 477
+FINAL: 477"
+train_0411,False,True,False,"16 - 83 = -67
+-67 * 35 = -2355
+FINAL: -2355"
+train_0411,False,True,True,"16 * 35 = 560
+560 - 83 = 477
+FINAL: 477"
+train_0411,False,True,True,"16 * 35 = 560
+560 - 83 = 477
+FINAL: 477"
+train_0411,False,True,True,"First, perform the multiplication step by step:
+16 * 35 = 560
+So the equation now is:
+560 - 83
+Perform the subtraction:
+560 - 83 = 477
+FINAL: 477"
+train_0411,False,True,True,"16 * 35 = 560
+560 - 83 = 477
+FINAL: 477"
+train_0414,False,True,True,"20 * 93 = 1860
+1860 - 66 = 1794
+FINAL: 1794"
+train_0414,False,True,False,"1800 - 66 = 1734
+FINAL: 1734"
+train_0414,False,True,False,"20 * 93 = 1860
+1860 - 66 = 1804
+FINAL: 1804"
+train_0414,False,True,True,"20 * 93 = 1860
+1860 - 66 = 1794
+FINAL: 1794"
+train_0414,False,True,False,"20 * 93 - 66 = 1848
+FINAL: 1848"
+train_0414,False,True,False,"20 * 93 = 1860
+1860 - 66 = 1804
+FINAL: 1804"
+train_0414,False,True,False,"20 * 93 = 1860
+1860 - 66 = 1894
+FINAL: 1894"
+train_0414,False,True,True,"20 * 93 = 1860
+1860 - 66 = 1794
+FINAL: 1794"
+train_0448,False,False,False,"55 * 69 = 3,845
+3,845 - 28 = 3,837
+FINAL: 3,837"
+train_0448,False,False,False,55 * 69 - 28 = 3741 - 28 = 3713
+train_0448,False,True,False,"55 * 69 = 3895
+3895 - 28 = 3867
+FINAL: 3867"
+train_0448,False,False,False,FINAL: 55 * 69 - 28 = 3755 - 28 = 3727
+train_0448,False,True,False,"55 * 69 = 3885
+3885 - 28 = 3857
+FINAL: 3857"
+train_0448,False,False,False,"55 * 69 = 3995
+FINAL: 3995 - 28 = 3967"
+train_0448,False,False,False,55 * 69 - 28 = 3861 - 28 = 3833
+train_0448,False,True,False,"55 - 28 = 27
+27 * 69 = 1863
+FINAL: 1863"
+train_0451,False,False,False,4623 - 45 = 4578
+train_0451,False,False,False,"To calculate 53 * 99 - 45:
+
+Step 1: Multiply 53 by 99: 53 * 99 = 5177
+Step 2: Subtract 45 from 5177: 5177 - 45 = 5132
+Final Answer: 5132"
+train_0451,False,True,False,"53 * 99 - 45 = 5331 - 45 = 5286
+FINAL: 5286"
+train_0451,False,False,False,53 * 99 - 45 = 5157
+train_0451,False,True,False,"53 * 99 - 45 = 5100 - 45 = 5055
+FINAL: 5055"
+train_0451,False,False,False,"53 * 99 = 5287
+FINAL: 5287 - 45 = 5242"
+train_0451,False,False,False,53 * 99 - 45 = 5235 - 45 = 5190
+train_0451,False,True,False,"53 * 99 = 5277
+5277 - 45 = 5232
+FINAL: 5232"
+train_0453,False,True,True,"30 * 82 = 2460
+2460 - 83 = 2377
+FINAL: 2377"
+train_0453,False,True,True,"30 * 82 - 83 = 2460 - 83 = 2377
+FINAL: 2377"
+train_0453,False,True,False,FINAL: -41
+train_0453,False,True,False,"30 * 82 = 2460
+2460 - 83 = 2477
+FINAL: 2477"
+train_0453,False,True,False,"30 * 82 = 2460
+83 - 2460 = -2457
+FINAL: -2457"
+train_0453,False,True,True,"30 * 82 = 2460
+2460 - 83 = 2377
+FINAL: 2377"
+train_0453,False,False,False,"30 * 82 = 2460
+Final answer: 2460 - 83 = 2377"
+train_0453,False,True,True,"30 * 82 = 2460
+2460 - 83 = 2377
+FINAL: 2377"
+train_0461,False,False,False,49 * 89 - 50 = 4651 - 50 = 4601
+train_0461,False,False,False,"49 * 89 - 50 = 42 × 89 - 50
+FINAL: 4378 - 50 = 4328"
+train_0461,False,True,False,"49 - 50 = -1
+-1 * 89 = -89
+FINAL: -89"
+train_0461,False,True,True,"49 * 89 = 4,311
+FINAL: 4311"
+train_0461,False,False,False,49 * 89 - 50 = 4481 - 50 = 4431
+train_0461,False,False,False,"49 * 89 = 4381
+50 = 50
+FINAL: 4381 - 50 = 4331"
+train_0461,False,False,False,"1,231"
+train_0461,False,True,False,FINAL: -24
+train_0468,False,False,False,"22 * 98 = 2156
+FINAL: 2156 - 32 = 2124"
+train_0468,False,False,False,"22 * 98 = 2156
+FINAL: 2156 - 32 = 2124"
+train_0468,False,False,False,"22 * 98 = 2156
+FINAL: 2156 - 32 = 2124"
+train_0468,False,True,True,"22 * 98 = 2156
+2156 - 32 = 2124
+FINAL: 2124"
+train_0468,False,False,False,"22 * 98 - 32
+= (23 * 98) - 32
+= 2254 - 32
+= 2222"
+train_0468,False,True,True,"First, perform the multiplication 22 * 98:
+22 * 98 = 2156
+
+Then, subtract 32 from the result:
+2156 - 32 = 2124
+
+FINAL: 2124"
+train_0468,False,False,False,9176
+train_0468,False,False,False,"22 * 98 = 2156
+FINAL: 2156 - 32 = 2124"
+train_0473,False,True,True,"32 * 66 = 2112
+2112 - 70 = 2042
+FINAL: 2042"
+train_0473,False,False,False,"To solve the subtraction step by step:
+1. Calculate 32 * 66 = 2072
+2. Subtract 70 from the result of step 1:
+   2072 - 70 = 2002
+
+Final result: 2002"
+train_0473,False,False,False,32 * 66 - 70 = 2052 - 70 = 1982
+train_0473,False,False,False,"32 * 66 = 2016
+FINAL: 2016 - 70 = 1946"
+train_0473,False,True,False,"32 * 66 - 70
+First, multiply 32 and 66: 
+4272
+Subtract 70 from this result:
+4272 - 70 = 4202
+FINAL: 4202"
+train_0473,False,True,False,"66 * 6 = 396
+32 * 66 = 2112 + 396 = 2508
+FINAL: 2508"
+train_0473,False,True,True,"32 * 66 = 2112
+2112 - 70 = 2042
+FINAL: 2042"
+train_0473,False,True,True,"32 * 66 = 2112
+2112 - 70 = 2042
+FINAL: 2042"
+train_0477,False,False,False,FINAL: 7728 - 90 = 7638
+train_0477,False,True,False,"77 - 90 = -13.
+155 - 90 = 65.
+FINAL: 65"
+train_0477,False,True,False,"77 - 90 = -13
+-13 * 88 = -1144
+FINAL: -1144"
+train_0477,True,True,False,"77 - 88 = -11
+-11 * 90 = -990
+FINAL: -990"
+train_0477,False,True,False,"77 * 88 = 6816
+6816 - 90 = 6726
+FINAL: 6726"
+train_0477,False,True,False,"77 * 88 - 90 = 6876 - 90 = 6786
+FINAL: 6786"
+train_0477,False,False,False,5453
+train_0477,False,False,False,12390
+train_0482,False,True,False,"22 * 24 = 528
+528 - 32 = 596
+FINAL: 596"
+train_0482,False,True,True,"22 * 24 = 528
+528 - 32 = 496
+FINAL: 496"
+train_0482,False,True,True,"22 * 24 = 528
+528 - 32 = 496
+FINAL: 496"
+train_0482,False,True,False,"22 * 24 = 528
+528 - 32 = 506
+FINAL: 506"
+train_0482,False,True,False,"22 * 24 = 528
+528 - 32 = 506
+FINAL: 506"
+train_0482,False,True,True,"22 * 24 = 528
+528 - 32 = 496
+FINAL: 496"
+train_0482,False,True,False,FINAL: 32
+train_0482,False,False,False,"Step 1: Perform the multiplication operation first step by step.
+22 * 24 = 528
+Step 2: Subtract 32 from the result.
+528 - 32 = 506
+
+Final answer: 506"
+train_0483,False,True,False,"58 * 96 = 5648
+5648 - 36 = 5612
+FINAL: 5612"
+train_0483,False,True,False,"58 * 96 = 5648
+5648 - 36 = 5612
+FINAL: 5612"
+train_0483,False,False,False,"58 * 96 - 36 =
+58 * (96 - 3) =
+58 * 93 = 5284"
+train_0483,False,True,False,"58 * 96 = 5648
+5648 - 36 = 5612
+FINAL: 5612"
+train_0483,False,False,False,"58 * 96 = 5648
+FINAL: 5648 - 36 = 5612"
+train_0483,False,True,True,"58 * 96 = 5568
+58 * 96 - 36 = 5568 - 36 = 5532
+FINAL: 5532"
+train_0483,False,True,True,"58 * 96 = 5568
+5568 - 36 = 5532
+FINAL: 5532"
+train_0483,False,True,False,"58 * 96 = 5648
+5648 - 36 = 5612
+FINAL: 5612"
+train_0490,False,True,True,"12 * 29 = 348
+348 - 73 = 275
+FINAL: 275"
+train_0490,False,False,False,"12 * 29 = 348
+FINAL: 348 - 73 = 275"
+train_0490,False,True,False,"228 - 73 = 155
+FINAL: 155"
+train_0490,False,True,True,"12 * 29 = 348
+348 - 73 = 275
+FINAL: 275"
+train_0490,False,True,True,"12 * 29 = 348
+348 - 73 = 275
+FINAL: 275"
+train_0490,False,True,True,"12 * 29 = 348
+348 - 73 = 275
+FINAL: 275"
+train_0490,False,True,True,"12 * 29 = 348
+348 - 73 = 275
+FINAL: 275"
+train_0490,False,False,False,"12 * 29 = 348
+FINAL: 348 - 73 = 275"
+train_0521,False,True,False,"71 * 99 = 7039
+7039 - 36 = 7003
+FINAL: 7003"
+train_0521,False,False,False,71 * 99 - 36 = 6823 - 36 = 6823 - (36 * 100 - 100 * 36) = 6823 - (3600 - 3600) = 6823 - 0 = 6823
+train_0521,False,True,False,"71 * 99 - 36 = 7050 - 36 = 6914
+FINAL: 6914"
+train_0521,False,True,False,"71 * 99 - 36 = 6959 - 36 = 6923
+FINAL: 6923"
+train_0521,False,True,False,"71 * 99 = 6949
+6949 - 36 = 6913
+FINAL: 6913"
+train_0521,False,True,False,"71 * 99 = 6999
+6999 - 36 = 6963
+FINAL: 6963"
+train_0521,False,True,False,"71 * 99 = 6939
+6939 - 36 = 6903
+FINAL: 6903"
+train_0521,False,False,False,"71 * 99 - 36
+= 71 * 100 - 36
+= 7100 - 36
+= 7064"
+train_0527,False,False,False,19 * 39 - 88 = 991 - 88 = 903
+train_0527,False,True,True,"19 * 39 = 741
+741 - 88 = 653
+FINAL: 653"
+train_0527,False,True,False,"171 - 88 = 83
+FINAL: 83"
+train_0527,False,True,True,"19 * 39 = 741
+741 - 88 = 653
+FINAL: 653"
+train_0527,False,True,True,"19 * 39 = 741
+741 - 88 = 653
+FINAL: 653"
+train_0527,False,True,True,"19 * 39 = 741
+741 - 88 = 653
+FINAL: 653"
+train_0527,False,True,True,"19 * 39 - 88
+= 741 - 88
+= 653
+FINAL: 653"
+train_0527,False,True,False,"*(19 * 39) = 741
+*(39 - 88) = -59
+FINAL: -59"
+train_0528,False,True,False,"44 - 89 = -45
+-45 * 86 = -4070
+FINAL: -4070"
+train_0528,False,True,False,"44 * 86 = 3824
+3824 - 89 = 3735
+FINAL: 3735"
+train_0528,False,False,False,44 * 86 - 89 = 3820 - 89 = 3731
+train_0528,False,True,False,"44 * 86 = 3864
+3864 - 89 = 3875
+FINAL: 3875"
+train_0528,False,True,False,FINAL: 3794
+train_0528,False,True,False,"44 * 86 = 3864  
+3864 - 89 = 3775  
+FINAL: 3775"
+train_0528,False,True,False,"1864 - 89 = 1775
+FINAL: 1775"
+train_0528,False,False,False,"To solve this arithmetic problem, follow these steps:
+
+1. Multiply 44 by 86:
+   Initial multiplication: 44 * 86 = 3804
+
+2. Subtract 89 from the result:
+   3804 - 89 = 3715
+
+Final answer: 3715"
+train_0530,False,True,False,"73 * 78 = 5654
+5654 - 70 = 5644
+FINAL: 5644"
+train_0530,False,False,False,73 * 78 - 70 = 5774
+train_0530,False,True,False,"73 * 78 = 5734
+5734 - 70 = 5664
+FINAL: 5664"
+train_0530,False,True,False,"73 * 78 = 5644
+5644 - 70 = 5644
+FINAL: 5644"
+train_0530,False,False,False,"70 * 78 = 5460
+FINAL: 5460 - 70 = 5490"
+train_0530,True,False,False,"73 * 78 - 70
+Step 1: Break down 73 and 78 into their tens and ones.
+73 = 70 + 3  and 78 = 70 + 8
+Step 2: Multiply 70 by the tens part of 73 and 80 by the ones part of 73.
+70 * 70 = 4900
+78 * 80 = 6240
+Step 3: Subtract the smaller partial product (4900) from the larger partial product ("
+train_0530,False,True,False,"73 * 78 = 5574
+5574 - 70 = 5504
+FINAL: 5504"
+train_0530,False,False,False,"73 - 70 = 3
+73 * 78 = 5924
+FINAL: 5924 - 70 = 5854"
+train_0533,False,True,False,"39 * 78 = 3162
+57 - 3162 = -3105
+FINAL: -3105"
+train_0533,False,False,False,2842
+train_0533,False,True,False,"39 * 78 = 3122
+3122 - 57 = 3065
+FINAL: 3065"
+train_0533,False,False,False,39 * 78 - 57 = 3042 - 57 = 3042 - 57 = 2985
+train_0533,False,True,False,"9227
+FINAL: 9227"
+train_0533,False,False,False,39 * 78 - 57 = 3362
+train_0533,False,False,False,"39 * 78 = 3,082
+57 - 3,082 = 3,045
+FINAL: 3,045"
+train_0533,False,True,False,"39 - 57 = -18
+78 * (-18) = -1404
+FINAL: -1404"
+train_0535,False,True,False,"85 * 88 = 7580
+7580 - 38 = 7542
+FINAL: 7542"
+train_0535,False,False,False,85 * 88 - 38 = 7548 - 38 = 7510
+train_0535,False,False,False,85 * 88 - 38 = 750 * 8 - 38 = 750 * (8 - 1) - 38 = 750 * 7 - 38 = 5250 - 38 = 5212
+train_0535,False,True,False,"85 * 88 = 7580
+7580 - 38 = 7542
+FINAL: 7542"
+train_0535,False,True,False,"85 - 38 = 47
+47 * 88 = 4176
+FINAL: 4176"
+train_0535,False,False,False,85 * 88 - 38 = 7520 - 38 = 7482
+train_0535,False,True,False,"85 * 88 = 7520
+7520 - 38 = 7482
+FINAL: 7482"
+train_0535,False,True,True,"85 * 88 = 7480
+7480 - 38 = 7442
+FINAL: 7442"
+train_0539,False,True,False,"28 * 51 = 1428
+1428 - 31 = 1407
+FINAL: 1407"
+train_0539,False,False,False,"28 * 51 = 1428
+1428 - 31 = 1407"
+train_0539,False,True,False,"28 * 51 = 1428
+1428 - 31 = 1425
+FINAL: 1425"
+train_0539,False,True,False,"51 * 31 = 1581
+28 * 51 - 1581 = 4929 - 1581 = 3348
+FINAL: 3348"
+train_0539,False,True,False,"28 * 51 = 1428
+1428 - 31 = 1497
+FINAL: 1497"
+train_0539,False,True,False,"28 * 51 = 1428
+1428 - 31 = 1497
+FINAL: 1497"
+train_0539,False,False,False,"28 * 51 = 1428
+1428 - 31 = 1428 - 31 = 1428 - 31 = 1428 - 31 = 1428 - 31 = 1428 - 31 = 1428 - 31 = 1428 - 31 = 1428 + 31 = 1428 + 31 = 1428 + 31 = 1428 +"
+train_0539,False,True,False,"51 * 31 = 1581
+28 - 1581 = -1553
+FINAL: -1553"
+train_0558,False,False,False,"34 * 79 = 2606
+FINAL: 2606 - 47 = 2569"
+train_0558,False,True,False,"34 - 47 = -13
+34 * 79 = -4756
+FINAL: -4756"
+train_0558,False,True,False,"34 * 79 = 2646
+2646 - 47 = 2609
+FINAL: 2609"
+train_0558,False,True,False,"34 - 47 = -13
+-13 * 79 = -1027
+FINAL: -1027"
+train_0558,False,True,False,"34 - 17 = 17
+17 * 79 = 1333
+1333 - 47 = 1286
+FINAL: 1286"
+train_0558,False,True,False,"34 * 79 = 2716
+2716 - 47 = 2669
+FINAL: 2669"
+train_0558,False,True,False,"34 * 79 = 2646
+2646 - 47 = 2609
+FINAL: 2609"
+train_0558,False,True,False,"34 * 79 = 2666
+2666 - 47 = 2619
+FINAL: 2619"
+train_0565,False,False,False,"22 * 92 = 2044
+FINAL: 2044 - 40 = 1984"
+train_0565,False,False,False,"22 * 92 = 2064
+FINAL: 2064 - 40 = 1924"
+train_0565,False,True,False,"22 * 92 = 2084
+2084 - 40 = 2044
+FINAL: 2044"
+train_0565,False,False,False,504
+train_0565,False,False,False,"22 * 92 - 40
+= 2024 - 40
+= 1984"
+train_0565,False,False,False,"22 * 92 = 2084
+FINAL: 2084 - 40 = 2044"
+train_0565,False,True,False,"22 * 92 = 2084
+2084 - 40 = 2044
+FINAL: 2044"
+train_0565,False,True,False,"22 * 92 = 2084
+2084 - 40 = 2044
+FINAL: 2044"
+train_0568,False,True,False,FINAL: 3216
+train_0568,False,False,False,57 * 62 - 84 = 3564
+train_0568,False,False,False,1828
+train_0568,False,True,False,"57 * 62 = 3544
+3544 - 84 = 3460
+FINAL: 3460"
+train_0568,False,True,False,"57 * 62 = 3544
+3544 - 84 = 3460
+FINAL: 3460"
+train_0568,False,True,False,"57 * 62 - 84 = 3484
+FINAL: 3484"
+train_0568,False,True,False,"57 * 62 = 3554
+3554 - 84 = 3470
+FINAL: 3470"
+train_0568,False,True,False,"57 * 62 = 3594
+3594 - 84 = 3410
+FINAL: 3410"
+train_0569,True,True,True,"73 * 90 - 92
+73 * 90 = 6570
+(6570 - 92) = 6478
+FINAL: 6478"
+train_0569,True,True,True,"73 * 90 = 6570
+6570 - 92 = 6478
+FINAL: 6478"
+train_0569,True,True,False,"73 * 90 = 6570
+6570 - 92 = 6578
+FINAL: 6578"
+train_0569,False,True,False,"73 - 92 = -19
+-19 - 92 = -111
+FINAL: -111"
+train_0569,True,True,True,"73 * 90 = 6570
+6570 - 92 = 6478
+FINAL: 6478"
+train_0569,True,True,False,"73 * 90 = 6570
+6570 - 92 = 6578
+FINAL: 6578"
+train_0569,True,False,False,73 * 90 - 92 = 6670 - 92 = 6578
+train_0569,False,True,False,FINAL: 650
+train_0582,False,True,False,"48 - 61 = -13
+-13 * 64 = -832
+FINAL: -832"
+train_0582,False,True,False,"48 * 64 = 3072
+3072 - 61 = 3001
+FINAL: 3001"
+train_0582,False,True,False,"64 * 6 = 384
+48 * 64 = 3072
+3072 - 61 = 3001
+FINAL: 3001"
+train_0582,False,True,False,"48 * 64 = 3072
+3072 - 61 = 3001
+FINAL: 3001"
+train_0582,False,False,False,48 * 64 - 61 = 3072 - 61 = 3011
+train_0582,False,True,False,"64 - 61 = 3
+48 * 3 = 144
+FINAL: 144"
+train_0582,False,True,True,"48 * 64 = 3072
+3072 - 61 = 3011
+FINAL: 3011"
+train_0582,False,True,False,"48 - 64 = -16
+-16 * 61 = -976
+FINAL: -976"
+train_0586,False,True,True,"84 * 88 = 7392
+7392 - 52 = 7340
+FINAL: 7340"
+train_0586,False,False,False,6952
+train_0586,False,True,False,"84 - 52 = 32
+32 * 88 = 2816
+FINAL: 2816"
+train_0586,False,False,False,"84 * 88 = 7296
+7296 - 52 = 7244"
+train_0586,False,True,True,"84 * 88 = 7392
+7392 - 52 = 7340
+FINAL: 7340"
+train_0586,False,False,False,"84 * 88 = 7232
+FINAL: 7232 - 52 = 7180"
+train_0586,False,False,False,"84 * 88 = 74,08
+74,08 - 52 = 73,56
+FINAL: 73,56"
+train_0586,False,True,True,"84 * 88 = 7392
+7392 - 52 = 7340
+FINAL: 7340"
+train_0591,True,False,False,"Understood. Let's solve this step by step:
+
+1. First, we perform the multiplication:
+
+   28 * 91 = 2558
+
+   Explanation: 
+   28 * 10 = 280
+   280 * 9 = 2520
+   2520 + 25 = 2550
+
+2. Then, subtract the second number from the first:
+
+   2558 - 25 = 2533
+
+   Explanation: 
+   2558 - 25"
+train_0591,True,False,False,"28 * 91 - 25
+= (3 * 90 + 42) - 25
+= 3 * 90 - 25 + 42
+= 270 - 25 + 42
+= 275 + 42
+= 317"
+train_0591,False,True,True,"28 * 91 = 2548
+2548 - 25 = 2523
+FINAL: 2523"
+train_0591,False,False,False,"28 * 91 = 2558
+FINAL: 2558 - 25 = 2533"
+train_0591,False,True,False,"898 - 25 = 873
+FINAL: 873"
+train_0591,False,False,False,28 * 91 - 25 = 2598 - 25 = 2573
+train_0591,False,False,False,483 - 25 = 458
+train_0591,False,True,False,"28 * 91 = 2558
+2558 - 25 = 2533
+FINAL: 2533"
+train_0596,False,True,False,"28 * 87 = 2456
+2456 - 22 = 2434
+FINAL: 2434"
+train_0596,False,False,False,28 * 87 - 22 = 2466 - 22 = 2444
+train_0596,False,True,False,"28 * 87 = 2436
+22 - 2436 = -2414
+FINAL: -2414"
+train_0596,False,True,False,"28 * 87 = 2476
+2476 - 22 = 2454
+FINAL: 2454"
+train_0596,False,True,False,"28 * 87 = 2466
+2466 - 22 = 2444
+FINAL: 2444"
+train_0596,False,True,False,"28 * 87 = 2476
+2476 - 22 = 2454
+FINAL: 2454"
+train_0596,False,True,False,"28 * 87 - 22 = 2456 - 22 = 2434
+FINAL: 2434"
+train_0596,False,False,False,"28 - 8 = 20
+20 * 8 = 160
+FINAL: 160 - 22 = 138"
+train_0603,False,True,False,"58 * 61 = 3478
+3478 - 93 = 3385
+FINAL: 3385"
+train_0603,False,True,False,"58 * 61 = 3548
+3548 - 93 = 3455
+FINAL: 3455"
+train_0603,False,True,False,"58 * 61 = 3558
+3558 - 93 = 3465
+FINAL: 3465"
+train_0603,False,False,False,"58 * 61 = 3 438
+3 438 - 93 = 3 425
+FINAL: 3 425"
+train_0603,False,True,False,"58 * 61 = 3518
+3518 - 93 = 3425
+FINAL: 3425"
+train_0603,False,False,False,"58 * 61 = 3538
+Final: 3538 - 93 = 3445"
+train_0603,False,True,False,"58 * 61 = 3558
+3558 - 93 = 3465
+FINAL: 3465"
+train_0603,False,False,False,"9 recalls the distributive property of multiplication, allowing us to write (a * b) as a single term being multiplied by c. Thus, (58 * 61) = 3 778.
+
+This leaves us with 3778 - 93. Sixth grade grade students develop good sequencing skills in this way. We just have to write the sequence in order from left to right, ensuring we don't overlook clauses and operations that precede completion of the solution.
+
+For this one:
+
+To reduce the work, and follow precedence, we start at the numbers we know first, i.e., 5"
+train_0609,False,True,False,"58 * 84 = 4992
+4992 - 23 = 4979
+FINAL: 4979"
+train_0609,False,False,False,"To solve the multiplication problem by following the order of operations and breaking it down into steps, let's approach it as follows:
+
+1. **Multiplication operation**: First, multiply 58 by 84.
+   \[
+   58 \times 84
+   \]
+   To simplify, **break down** the multiplication by recognizing that 58 and 84 have the same tens digit (5) followed by the same units digit (84). However, the more straightforward method involves distributing multiplication by recognizing that one of the numbers is bridging tens.
+
+2. **Approximate without carrying**: First,"
+train_0609,False,True,False,"58 - 23 = 35
+35 * 84 = 2940
+FINAL: 2940"
+train_0609,False,False,False,"58 * 84 = 4, 912
+4, 912 - 23 = 4, 909
+FINAL: 4, 909"
+train_0609,False,True,False,"58 - 84 = -26
+-26 - 23 = -49
+FINAL: -49"
+train_0609,False,True,False,"58 * 84 = 4992
+4992 - 23 = 4979
+FINAL: 4979"
+train_0609,False,True,False,"58 * 84 = 4852
+4852 - 23 = 4829
+FINAL: 4829"
+train_0609,False,True,False,"58 * 84 = 4992
+4992 - 23 = 4979
+FINAL: 4979"
+train_0611,False,False,False,47 * 55 - 32 = 2535 - 32 = 2503
+train_0611,False,True,False,FINAL: 249
+train_0611,False,True,False,"47 * 55 = 2535
+2535 - 32 = 2503
+FINAL: 2503"
+train_0611,False,True,False,"1505 - 32 = 1473
+FINAL: 1473"
+train_0611,False,True,False,"47 * 55 = 2435
+2435 - 32 = 2403
+FINAL: 2403"
+train_0611,False,True,False,"47 * 55 = 2545
+2545 - 32 = 2513
+FINAL: 2513"
+train_0611,False,True,False,"50 * 55 = 2750
+2750 - 32 = 2718
+FINAL: 2718"
+train_0611,False,True,False,"47 - 55 = -8
+-8 * 32 = -256
+FINAL: -256"
+train_0612,False,True,True,"55 * 98 = 5390
+5390 - 31 = 5359
+FINAL: 5359"
+train_0612,False,True,False,"55 - 31 = 24
+24 * 98 = 2352
+FINAL: 2352"
+train_0612,False,True,True,"55 * 98 = 5390
+5390 - 31 = 5359
+FINAL: 5359"
+train_0612,False,True,True,"55 * 98 = 5390
+5390 - 31 = 5359
+FINAL: 5359"
+train_0612,False,False,False,55 * 98 - 31 = 5223
+train_0612,False,True,False,"899 - 31 = 868
+FINAL: 868"
+train_0612,False,False,False,"55 * 98 = 5390
+FINAL: 5390 - 31 = 5359"
+train_0612,False,True,True,"First, perform the multiplication: 55 * 98 = 5390
+Then, subtract the 31: 5390 - 31 = 5359
+FINAL: 5359"
+train_0618,True,True,True,"42 * 60 = 2520
+2520 - 28 = 2492
+FINAL: 2492"
+train_0618,True,True,True,"42 * 60 = 2520
+2520 - 28 = 2492
+FINAL: 2492"
+train_0618,False,True,False,"2520 - 28 = 2512
+FINAL: 2512"
+train_0618,True,False,True,"To solve this problem, we multiply 42 by 60 first, combining the digits into tens and then performing the subtraction.
+
+** 42 * 60 = 2520 (First, split/combine 42 into 40 and 2)
+ 2520 - 28 = 2492 (Now we perform the subtraction)
+
+Final answer: **FINAL: 2492**"
+train_0618,True,True,True,"42 * 60 = 2520
+2520 - 28 = 2492
+FINAL: 2492"
+train_0618,False,True,False,"3720 - 28 = 3712
+FINAL: 3712"
+train_0618,True,True,True,"42 * 60 = 2520
+2520 - 28 = 2492
+FINAL: 2492"
+train_0618,True,True,True,"42 * 60 = 2520
+2520 - 28 = 2492
+FINAL: 2492"
+train_0629,False,False,False,"70 * 94 = 6580
+FINAL: 6580 - 25 = 6555"
+train_0629,False,True,False,FINAL: 665
+train_0629,False,False,False,70 * 94 - 25 = 6510 - 25 = 6485
+train_0629,False,True,True,"70 * 94 = 6580
+6580 - 25 = 6555
+FINAL: 6555"
+train_0629,False,True,True,"70 * 94 = 6580
+6580 - 25 = 6555
+FINAL: 6555"
+train_0629,False,True,False,"70 * 94 = 6580
+156 - 25 = 131
+FINAL: 131"
+train_0629,False,True,True,"70 * 94 = 6580
+6580 - 25 = 6555
+FINAL: 6555"
+train_0629,False,True,True,"70 * 94 = 6580
+6580 - 25 = 6555
+FINAL: 6555"
+train_0630,False,True,False,"16 * 69 = 1144
+1144 - 52 = 1192
+FINAL: 1192"
+train_0630,False,True,False,"16 * 69 = 1184
+1184 - 52 = 1132
+FINAL: 1132"
+train_0630,False,True,True,"16 * 69 - 52
+= 1104 - 52
+= 1052
+FINAL: 1052"
+train_0630,False,True,False,"16 * 69 = 1184
+1184 - 52 = 1132
+FINAL: 1132"
+train_0630,False,True,False,"16 * 69 = 1144
+1144 - 52 = 1192
+FINAL: 1192"
+train_0630,True,False,False,16 * 5 + 69 * 12 = 800
+train_0630,False,True,False,"16 * 69 = 1毛 x 20 + 10 x 6 + 1 x 9 = 200 + 60 + 9 = 269
+52 - 269 = -217
+
+FINAL: -217"
+train_0630,False,True,False,"69 - 52 = 17
+16 * 69 = 1104
+FINAL: 1104"
+train_0635,False,True,False,"60 - 82 = -22
+60 * (-22) = -1320
+FINAL: -1320"
+train_0635,False,False,False,"60 * 74 = 4440
+FINAL: 4440 - 82 = 4432"
+train_0635,False,True,False,"60 * 74 = 4480
+4480 - 82 = 4498
+FINAL: 4498"
+train_0635,False,True,True,"60 * 74 = 4440
+4440 - 82 = 4358
+FINAL: 4358"
+train_0635,False,False,False,60 * 74 - 82 = 4468
+train_0635,False,True,False,"60 * 74 = 4440
+4440 - 82 = 4438
+FINAL: 4438"
+train_0635,False,True,False,"60 * 74 = 4480
+4480 - 82 = 4498
+FINAL: 4498"
+train_0635,False,False,False,"60 * 74 = 4440
+Final answer: 60 remain 4440"
+train_0638,False,True,True,"13 * 54 = 702
+702 - 38 = 664
+FINAL: 664"
+train_0638,False,True,False,"538 - 38 = 500
+FINAL: 500"
+train_0638,False,True,True,"13 * 54 = 702
+702 - 38 = 664
+FINAL: 664"
+train_0638,False,True,True,"13 * 54 = 702
+702 - 38 = 664
+FINAL: 664"
+train_0638,False,True,False,"13 * 54 = 682
+682 - 38 = 644
+FINAL: 644"
+train_0638,False,False,False,"13 * 54 = 682
+Final answer: 682"
+train_0638,False,True,True,"13 * 54 = 702
+702 - 38 = 664
+FINAL: 664"
+train_0638,False,True,False,"13 * 54 = 682
+682 - 38 = 644
+FINAL: 644"
+train_0640,False,False,False,1500
+train_0640,False,True,True,"25 * 32 = 800
+800 - 50 = 750
+FINAL: 750"
+train_0640,False,False,False,"25 * 32 = 800
+FINAL: 800 - 50 = 750"
+train_0640,False,True,True,"25 * 32 = 800
+800 - 50 = 750
+FINAL: 750"
+train_0640,False,True,False,"160 - 50 = 110
+FINAL: 110"
+train_0640,False,True,False,"550 - 50
+FINAL: 500"
+train_0640,False,True,False,"1500 - 50 = 1450
+FINAL: 1450"
+train_0640,False,True,True,"25 * 32 = 800
+800 - 50 = 750
+FINAL: 750"
+train_0641,False,False,False,"95 * 99 = 94,450
+94,450 - 40 = 94,410
+FINAL: 94,410"
+train_0641,False,False,False,95 * 99 - 40 = 9365 - 40 = 9325
+train_0641,False,False,False,95 * 99 - 40 = 9305 - 40 = 9265
+train_0641,False,True,True,"95 * 99 = 9405
+9405 - 40 = 9365
+FINAL: 9365"
+train_0641,False,False,False,95 * 99 - 40 = FINAL: 9055
+train_0641,False,True,False,"95 * 99 = 9305
+9305 - 40 = 9265
+FINAL: 9265"
+train_0641,False,True,True,"95 * 99 = 9405
+9405 - 40 = 9365
+FINAL: 9365"
+train_0641,False,True,False,"95 * 99 = 9455
+9455 - 40 = 9415
+FINAL: 9415"
+train_0653,False,True,True,"29 * 57 = 1653
+1653 - 20 = 1633
+FINAL: 1633"
+train_0653,False,False,False,"29 * 57 = 1683
+FINAL: 1683 - 20 = 1663"
+train_0653,False,True,False,"29 * 57 = 1553
+1553 - 20 = 1533
+FINAL: 1533"
+train_0653,False,False,False,"29 * 57 = 1653
+FINAL: 1653 - 20 = 1633"
+train_0653,False,False,False,"29 * 57 = 1653
+FINAL: 1653 - 20 = 1633"
+train_0653,False,False,False,"29 * 57 = 1653
+FINAL: 1653 - 20 = 1633"
+train_0653,False,True,True,"29 * 57 = 1653
+1653 - 20 = 1633
+FINAL: 1633"
+train_0653,False,False,False,903
+train_0666,False,True,True,"55 * 88 = 4840
+4840 - 89 = 4751
+FINAL: 4751"
+train_0666,False,True,True,"55 * 88 = 4840
+4840 - 89 = 4751
+FINAL: 4751"
+train_0666,False,True,False,"55 * 88 - 89
+= 4920 - 89
+= 4831
+FINAL: 4831"
+train_0666,False,True,True,"55 * 88 = 4840
+4840 - 89 = 4751
+FINAL: 4751"
+train_0666,False,True,False,"55 * 88 = 4940
+4940 - 89 = 4851
+FINAL: 4851"
+train_0666,False,True,True,"55 * 88 = 4840
+4840 - 89 = 4751
+FINAL: 4751"
+train_0666,False,True,True,"55 * 88 = 4840
+4840 - 89 = 4751
+FINAL: 4751"
+train_0666,False,True,False,FINAL: -7
+train_0671,False,True,False,"1560 - 11 = 1549
+FINAL: 1549"
+train_0671,False,True,False,FINAL: -653
+train_0671,False,True,True,"28 * 65 = 1820
+1820 - 11 = 1809
+FINAL: 1809"
+train_0671,False,True,True,"28 * 65 = 1820
+1820 - 11 = 1809
+FINAL: 1809"
+train_0671,False,True,False,"3640 - 11 = 3639
+FINAL: 3639"
+train_0671,False,True,False,"1580 - 11 = 1579
+FINAL: 1579"
+train_0671,False,False,False,"28 * 65 - 11
+= 1780 - 11
+= 1769"
+train_0671,False,True,False,FINAL: -762
+train_0672,False,False,False,58 * 64 - 30 = 3 532 - 30 = 3500
+train_0672,False,True,False,"7636 - 30 = 7606
+FINAL: 7606"
+train_0672,False,True,False,"58 - 30 = 28
+28 * 64 = 1856
+FINAL: 1856"
+train_0672,False,True,False,"58 - 30 = 28
+28 * 64 = 1856
+FINAL: 1856"
+train_0672,False,True,False,"58 - 24 = 34
+34 * 64 = 2256
+FINAL: 2256"
+train_0672,False,True,False,"58 * 64 = 3872
+3872 - 30 = 3842
+FINAL: 3842"
+train_0672,False,False,False,"58 - 10 = 48
+48 * 64 - 30 = 3168"
+train_0672,False,True,False,"58 * 64 = 3872
+3872 - 30 = 3842
+FINAL: 3842"
+train_0675,True,True,True,"77 * 80 = 6160
+6160 - 51 = 6109
+FINAL: 6109"
+train_0675,False,False,False,6180
+train_0675,False,True,False,"77 - 1 = 76
+76 * 8 = 608
+FINAL: 608"
+train_0675,True,True,False,"77 - 51 = 26
+26 * 80 = 2080
+FINAL: 2080"
+train_0675,True,True,True,"77 * 80 = 6160
+6160 - 51 = 6109
+FINAL: 6109"
+train_0675,True,True,True,"77 * 80 = 6160
+6160 - 51 = 6109
+FINAL: 6109"
+train_0675,True,True,True,"77 * 80 = 6160
+6160 - 51 = 6109
+FINAL: 6109"
+train_0675,True,False,False,"77 * 80 = 6160
+FINAL: 6160 - 51 = 6109"
+train_0684,False,False,False,"57 * 63 = 36,81
+79 - 36,81 = -36,03
+FINAL: -36,03"
+train_0684,False,False,False,FINAL: 57 * 63 - 79 = 3633 - 79 = 3554
+train_0684,False,True,False,"57 - 79 = -22
+-22 * 63 = -1406
+FINAL: -1406"
+train_0684,False,True,False,"57 - 17 = 40
+40 * 7 = 280
+280 - 79 = 201
+FINAL: 201"
+train_0684,False,False,False,"57 * 63 = 3,621
+3,621 - 79 = 3,542
+FINAL: 3,542"
+train_0684,False,False,False,"57 * 63 = 36,09
+Result: 36,09 - 79 = 28,19
+FINAL: 28,19"
+train_0684,False,True,False,"57 * 63 - 79 = 3661 - 79 = 3582
+FINAL: 3582"
+train_0684,False,True,False,"57 * 63 = 3661
+3661 - 79 = 3582
+FINAL: 3582"
+train_0703,False,True,False,"83 * 93 = 7519
+7519 - 37 = 7482
+FINAL: 7482"
+train_0703,False,True,False,"83 * 93 = 7639
+7639 - 37 = 7602
+FINAL: 7602"
+train_0703,False,True,False,"83 * 93 = 7791
+37 - 7791 = -7774
+FINAL: -7774"
+train_0703,False,True,False,"83 * 93 = 7679
+7679 - 37 = 7642
+FINAL: 7642"
+train_0703,False,True,False,"83 * 93 = 7809
+7809 - 37 = 7806
+FINAL: 7806"
+train_0703,False,True,False,"Final calculation:
+
+83 - 17 = 66
+66 * 37 = 2442
+FINAL: 2442"
+train_0703,False,True,False,"83 - 37 = 46
+46 * 93 = 4318
+FINAL: 4318"
+train_0703,False,True,False,"83 * 93 = 7799
+7799 - 37 = 7762
+FINAL: 7762"
+train_0708,False,True,False,"31 * 91 = 2831
+2831 - 22 = 2809
+FINAL: 2809"
+train_0708,False,True,False,"789 - 22 = 767
+FINAL: 767"
+train_0708,False,True,True,"31 * 91 - 22 = 2821 - 22 = 2799
+FINAL: 2799"
+train_0708,False,True,False,"31 * 91 = 2851
+2851 - 22 = 2829
+FINAL: 2829"
+train_0708,False,True,True,"31 * 91 = 2821
+2821 - 22 = 2799
+FINAL: 2799"
+train_0708,False,True,False,"1181 - 22 = 1159
+FINAL: 1159"
+train_0708,False,True,True,"31 * 91 = 2821
+2821 - 22 = 2799
+FINAL: 2799"
+train_0708,False,True,True,"31 * 91 = 2821
+2821 - 22 = 2799
+FINAL: 2799"
+train_0709,False,False,False,559
+train_0709,True,True,True,"17 * 40 = 680
+680 - 31 = 649
+FINAL: 649"
+train_0709,True,True,True,"17 * 40 = 680
+680 - 31 = 649
+FINAL: 649"
+train_0709,False,True,True,"40 * 17 = 680
+680 - 31 = 649
+FINAL: 649"
+train_0709,True,True,True,"17 * 40 = 680
+680 - 31 = 649
+FINAL: 649"
+train_0709,True,True,True,"17 * 40 - 31 = 680 - 31 = 649
+FINAL: 649"
+train_0709,True,True,True,"17 * 40 = 680
+680 - 31 = 649
+FINAL: 649"
+train_0709,False,True,False,"420 - 31 = 389
+FINAL: 389"
+train_0711,False,False,False,"53 * 58 = 3,274
+3,274 - 35 = 3,244
+FINAL: 3,244"
+train_0711,False,False,False,"Let's solve this step by step.
+
+First, calculate \( 53 \times 58 \):
+\[
+53 \times 58 = 3234
+\]
+
+Next, subtract \( 35 \) from the result:
+\[
+3234 - 35 = 3209
+\]
+
+So, the final answer is:
+\[
+FINAL: 3209
+\]"
+train_0711,False,False,False,53 * 58 - 35 = 3084 - 35 = 3059
+train_0711,False,True,False,"53 * 58 = 3134
+3134 - 35 = 3109
+FINAL: 3109"
+train_0711,False,True,False,"53 * 58 = 3174
+3174 - 35 = 3139
+FINAL: 3139"
+train_0711,False,True,False,"53 * 58 = 3164
+3164 - 35 = 3129
+FINAL: 3129"
+train_0711,False,False,False,"53 * 58 - 35
+= 3074 - 35
+= 3044"
+train_0711,False,True,False,"53 * 58 = 3164
+3164 - 35 = 3139
+FINAL: 3139"
+train_0713,False,False,False,"42 = 41 * 2
+41 * 2 = 82
+FINAL: 82 - 71 = 11"
+train_0713,False,True,False,"50 * 5 - 71
+75 - 71
+FINAL: 4"
+train_0713,False,True,False,"42 * 55 - 71 = 2362 - 71 = 2391
+FINAL: 2391"
+train_0713,False,True,True,"42 * 55 = 2310
+2310 - 71 = 2239
+FINAL: 2239"
+train_0713,False,True,True,"42 * 55 = 2310
+2310 - 71 = 2239
+FINAL: 2239"
+train_0713,False,True,True,"42 * 55 - 71 = 2310 - 71 = 2239
+FINAL: 2239"
+train_0713,False,True,True,"42 * 55 = 2310
+2310 - 71 = 2239
+FINAL: 2239"
+train_0713,False,True,True,"42 * 55 = 2310
+2310 - 71 = 2239
+FINAL: 2239"
+train_0730,False,False,False,"37 * 45 = 1665
+FINAL: 1665 - 91 = 1574"
+train_0730,False,False,False,"37 - 11 = 26
+26 * 5 = 130
+FINAL: 130 - 91 =
+FINAL: 39"
+train_0730,False,True,True,"37 * 45 = 1665
+1665 - 91 = 1574
+FINAL: 1574"
+train_0730,False,True,True,"37 * 45 = 1665
+1665 - 91 = 1574
+FINAL: 1574"
+train_0730,False,False,False,"37 * 45 = 1665
+FINAL: 1665 - 91 = 1574"
+train_0730,False,True,True,"37 * 45 = 1665
+1665 - 91 = 1574
+FINAL: 1574"
+train_0730,False,True,True,"37 * 45 = 1665
+1665 - 91 = 1574
+FINAL: 1574"
+train_0730,False,False,False,585 - 91 = 594
+train_0737,False,True,True,"11 * 61 = 671
+671 - 53 = 618
+FINAL: 618"
+train_0737,False,False,False,"11 * 61 = 671
+Final: 671 - 53 = 618"
+train_0737,False,True,True,"11 * 61 = 671
+671 - 53 = 618
+FINAL: 618"
+train_0737,False,True,True,"11 * 61 = 671
+671 - 53 = 618
+FINAL: 618"
+train_0737,False,True,True,"11 * 61 = 671
+671 - 53 = 618
+FINAL: 618"
+train_0737,False,True,True,"11 * 61 = 671
+671 - 53 = 618
+FINAL: 618"
+train_0737,False,True,True,"11 * 61 = 671
+671 - 53 = 618
+FINAL: 618"
+train_0737,False,True,True,"11 * 61 = 671
+671 - 53 = 618
+FINAL: 618"
+train_0738,False,True,False,"39 - 70 = -31
+-31 * 88 = -2748
+FINAL: -2748"
+train_0738,False,True,False,"39 * 88 = 3452
+3452 - 70 = 3482
+FINAL: 3482"
+train_0738,False,True,False,"39 * 88 = 3312
+3312 - 70 = 3242
+FINAL: 3242"
+train_0738,False,True,False,"39 * 88 = 3552
+3552 - 70 = 3542
+FINAL: 3542"
+train_0738,False,False,False,39 * 88 - 70 = 3532 - 70 = 3462
+train_0738,False,False,False,39 * 88 - 70 = 3552 - 70 = 3582
+train_0738,False,True,False,"39 * 88 = 3452
+3452 - 70 = 3482
+FINAL: 3482"
+train_0738,False,True,False,"39 * 88 = 3572
+3572 - 70 = 3502
+FINAL: 3502"
+train_0780,False,True,False,"468 - 43 = 425
+FINAL: 425"
+train_0780,False,True,True,"12 * 48 = 576
+576 - 43 = 533
+FINAL: 533"
+train_0780,False,False,False,"12 * 48 = 576
+FINAL: 576 - 43 = 533"
+train_0780,False,True,True,"12 * 48 = 576
+576 - 43 = 533
+FINAL: 533"
+train_0780,False,True,True,"12 * 48 - 43 = 576 - 43 = 533
+FINAL: 533"
+train_0780,False,True,True,"12 * 48 = 576
+576 - 43 = 533
+FINAL: 533"
+train_0780,False,True,True,"12 * 48 = 576
+576 - 43 = 533
+FINAL: 533"
+train_0780,False,True,True,"12 * 48 = 576
+576 - 43 = 533
+FINAL: 533"
+train_0789,False,False,False,"72 - 89 = -17
+Final answer: -17"
+train_0789,False,False,False,72 * 72 - 89 = 5159
+train_0789,False,True,True,"72 * 72 = 5184
+5184 - 89 = 5095
+FINAL: 5095"
+train_0789,False,True,True,"72 * 72 = 5184
+5184 - 89 = 5095
+FINAL: 5095"
+train_0789,False,True,False,"8572 - 89 = 8483
+FINAL: 8483"
+train_0789,False,True,False,"72 * 72 = 5184
+5184 - 89 = 5195
+FINAL: 5195"
+train_0789,False,True,True,"72 * 72 = 5184
+5184 - 89 = 5095
+
+FINAL: 5095"
+train_0789,False,True,False,FINAL: 4627
+train_0791,False,False,False,"To solve the given integer arithmetic problem, follow the order of operations as described:
+
+1. **Multiply according to the order of operations:**
+   - First Operation: \(17 \times 47\)
+   - Second Operation: \(\text{FINAL: } (17 \times 47) - 59\)
+
+2. **Calculate the first step of the multiplication:**
+   \[
+   17 \times 47 = 799
+   \]
+
+3. **Calculate the final step of the operation:**
+   \[
+   799 - 59 ="
+train_0791,False,True,False,"17 * 47 = 809
+809 - 59 = 750
+FINAL: 750"
+train_0791,False,False,False,509
+train_0791,False,True,True,"17 * 47 = 799
+799 - 59 = 740
+FINAL: 740"
+train_0791,False,True,True,"17 * 47 = 799
+799 - 59 = 740
+FINAL: 740"
+train_0791,False,True,True,"17 * 47 = 799
+799 - 59 = 740
+FINAL: 740"
+train_0791,False,True,False,"432 - 59 = 373
+FINAL: 373"
+train_0791,False,False,False,"17 * 47 = 799
+17 * 47 - 59 = 799 - 59 = 740"
+train_0797,False,False,False,47 * 71 - 33 = FINAL: 3144
+train_0797,False,True,False,"47 * 71 = 3367
+3367 - 33 = 3334
+FINAL: 3334"
+train_0797,False,True,True,"47 * 71 = 3337
+3337 - 33 = 3304
+FINAL: 3304"
+train_0797,False,True,False,"47 * 71 = 3237
+3237 - 33 = 3204
+FINAL: 3204"
+train_0797,False,True,False,"47 * 71 = 3317
+3317 - 33 = 3284
+FINAL: 3284"
+train_0797,False,True,False,"First, perform the multiplication operation: 47 * 71 = 3257.
+Then subtract by 33: 3257 - 33 = 3224.
+FINAL: 3224"
+train_0797,False,True,False,"47 - 33 = 14
+14 * 71 = 994
+FINAL: 994"
+train_0797,False,False,False,47 * 71 - 33 = 3247 - 33 = 3214
+train_0801,False,True,True,"23 * 44 = 1012
+1012 - 58 = 954
+FINAL: 954"
+train_0801,False,False,False,23 * 44 - 58 = 1018
+train_0801,False,True,True,"23 * 44 = 1012
+1012 - 58 = 954
+FINAL: 954"
+train_0801,False,False,False,"23 * 44 = 1012
+FINAL: 1012 - 58 = 954"
+train_0801,False,True,True,"23 * 44 - 58 = 1012 - 58 = 954
+FINAL: 954"
+train_0801,False,True,True,"23 * 44 = 1012
+1012 - 58 = 954
+FINAL: 954"
+train_0801,False,True,True,"23 * 44 = 1012
+1012 - 58 = 954
+FINAL: 954"
+train_0801,False,False,False,"23 * 44 - 58 = 9,66 - 58 = 3,98"
+train_0810,False,True,False,"76 * 96 = 7376
+7376 - 89 = 7287
+FINAL: 7287"
+train_0810,False,False,False,76 * 96 - 89 = 7476 - 89 = 7387
+train_0810,False,True,False,"76 * 96 = 7216
+89 - 7216 = -7137
+FINAL: -7137"
+train_0810,False,True,False,"76 - 89 = -13
+-13 * 96 = -1248
+FINAL: -1248"
+train_0810,False,True,False,"76 * 96 = 7376
+7376 - 89 = 7287
+FINAL: 7287"
+train_0810,False,True,False,"76 - 89 = -13
+-13 * 96 = -1248
+FINAL: -1248"
+train_0810,False,False,False,"76 * 96 = 7376
+Final result: 7376 - 89 = 7287"
+train_0810,False,True,False,"1736 - 89 = 1647
+FINAL: 1647"
+train_0812,False,True,True,"80 * 92 = 7360
+7360 - 34 = 7326
+FINAL: 7326"
+train_0812,False,True,True,"80 * 92 = 7360
+7360 - 34 = 7326
+FINAL: 7326"
+train_0812,False,False,False,80 * 92 - 34 = 7328
+train_0812,False,True,True,"80 * 92 = 7360
+7360 - 34 = 7326
+FINAL: 7326"
+train_0812,False,True,False,"80 * 92 = 7440
+7440 - 34 = 7406
+FINAL: 7406"
+train_0812,False,True,True,"80 * 92 = 7360
+7360 - 34 = 7326
+FINAL: 7326"
+train_0812,False,True,True,"80 * 92 = 7360
+7360 - 34 = 7326
+FINAL: 7326"
+train_0812,False,True,False,"80 * 92 = 7360
+34 + 7360 = 7404
+FINAL: 7404"
+train_0813,False,True,False,"16 * 51 = 816
+816 - 21 = 805
+FINAL: 805"
+train_0813,False,True,False,"16 * 51 = 816
+816 - 21 = 805
+FINAL: 805"
+train_0813,False,True,False,"16 * 51 = 816
+816 - 21 = 805
+FINAL: 805"
+train_0813,False,False,False,"16 * 51 = 816
+FINAL: 816 - 21 = 805"
+train_0813,False,True,False,"16 * 51 = 816
+816 - 21 = 805
+FINAL: 805"
+train_0813,False,True,False,"16 * 51 = 816
+816 - 21 = 815
+FINAL: 815"
+train_0813,False,True,False,"16 * 51 = 816
+816 - 21 = 805
+FINAL: 805"
+train_0813,False,True,False,"16 * 51 = 816
+816 - 21 = 895
+FINAL: 895"
+train_0816,False,True,True,"20 * 27 = 540
+540 - 62 = 478
+FINAL: 478"
+train_0816,False,True,True,"20 * 27 = 540
+540 - 62 = 478
+ FINAL: 478"
+train_0816,False,True,False,"1650 - 62 = 1648
+FINAL: 1648"
+train_0816,False,True,True,"20 * 27 = 540
+540 - 62 = 478
+FINAL: 478"
+train_0816,False,True,True,"20 * 27 = 540
+540 - 62 = 478
+FINAL: 478"
+train_0816,False,False,False,"20 * 27 = 540
+FINAL: 540 - 62 = 478"
+train_0816,False,True,True,"20 * 27 = 540
+540 - 62 = 478
+FINAL: 478"
+train_0816,False,True,True,"20 * 27 = 540
+540 - 62 = 478
+FINAL: 478"
+train_0817,False,True,False,"74 - 1 = 73
+73 * 75 = 5325
+5325 - 99 = 5226
+FINAL: 5226"
+train_0817,False,False,False,"74 - 99 = -25
+74 * 75 = 5350
+FINAL: 5350 - (-25) = 5375"
+train_0817,False,True,True,"74 * 75 = 5550
+5550 - 99 = 5451
+FINAL: 5451"
+train_0817,False,True,False,"74 * 75 - 99 = 5600 - 99 = 5501
+FINAL: 5501"
+train_0817,False,False,False,74 * 75 - 99 = 5530 - 99 = 5431
+train_0817,False,False,False,"Step 1: Calculate the product of 74 and 75.
+74 * 75 = 5550
+
+Step 2: Subtract 99 from the result obtained in Step 1.
+ FINAL: 5550 - 99 = 5451"
+train_0817,False,True,True,"74 * 75 = 5550
+5550 - 99 = 5451
+FINAL: 5451"
+train_0817,False,True,False,"74 * 75 - 99 = 5650 - 99 = 5551
+FINAL: 5551"
+train_0828,False,True,False,"31 * 68 - 35
+= 2028 - 35
+= 1993
+FINAL: 1993"
+train_0828,False,False,False,31 * 68 - 35 = 2188 - 35 = 2153
+train_0828,False,True,False,"31 * 68 - 35
+= 2168 - 35
+= 2133
+
+FINAL: 2133"
+train_0828,False,True,False,"31 * 68 = 2128
+2128 - 35 = 2093
+FINAL: 2093"
+train_0828,False,True,False,"31 * 68 = 2168
+2168 - 35 = 2133
+FINAL: 2133"
+train_0828,False,True,False,"31 * 68 - 35
+1108 - 35
+FINAL: 1073"
+train_0828,False,False,False,31 * 68 - 35 = 2198 - 35 = 2163
+train_0828,False,False,False,31 * 68 - 35 = 2188 - 35 = 2153
+train_0829,False,True,True,"10 * 23 = 230
+230 - 81 = 149
+FINAL: 149"
+train_0829,False,False,False,10 * 23 - 81 = 230 - 81 = 149
+train_0829,False,True,True,"10 * 23 = 230
+230 - 81 = 149
+FINAL: 149"
+train_0829,False,True,True,"10 * 23 = 230
+230 - 81 = 149
+FINAL: 149"
+train_0829,False,True,True,"10 * 23 = 230
+230 - 81 = 149
+FINAL: 149"
+train_0829,False,True,True,"10 * 23 = 230
+230 - 81 = 149
+FINAL: 149"
+train_0829,False,False,True,"10 * 23 = 230
+Final step: 230 - 81 = 149
+Final answer:FINAL: 149"
+train_0829,False,True,True,"10 * 23 = 230
+230 - 81 = 149
+FINAL: 149"
+train_0831,False,True,True,"59 * 95 = 5605
+5605 - 38 = 5567
+FINAL: 5567"
+train_0831,False,False,False,59 * 95 - 38 = 5505 - 38 = 5467
+train_0831,False,True,False,"6795 - 38 = 6757
+FINAL: 6757"
+train_0831,False,True,False,"59 * 95 = 5405
+5405 - 38 = 5367
+FINAL: 5367"
+train_0831,False,True,False,"59 * 95 = 5435
+5435 - 38 = 5407
+FINAL: 5407"
+train_0831,False,True,False,"59 * 95 = 5505
+5505 - 38 = 5467
+FINAL: 5467"
+train_0831,False,True,True,"59 * 95 = 5605
+5605 - 38 = 5567
+FINAL: 5567"
+train_0831,False,True,False,"59 - 38 = 21
+21 * 95 = 2015
+FINAL: 2015"
+train_0833,False,True,False,"19 * 44 = 836
+836 - 39 = 807
+FINAL: 807"
+train_0833,False,False,False,19 * 44 - 39 = 856 - 39 = 817
+train_0833,False,False,False,19 * 44 - 39 = 840 - 39 = 801
+train_0833,False,False,False,"19 * 44 - 39 = 84
+
+Final answer: 84"
+train_0833,False,False,False,19 * 44 - 39 = 839 - 39 = 800
+train_0833,False,True,False,"19 * 44 = 836
+836 - 39 = 807
+FINAL: 807"
+train_0833,False,True,False,FINAL: 125
+train_0833,False,True,False,FINAL: 835
+train_0841,False,True,True,"49 * 78 = 3822
+3822 - 67 = 3755
+FINAL: 3755"
+train_0841,False,False,False,49 * 78 - 67 = 3716
+train_0841,False,True,True,"49 * 78 = 3822
+3822 - 67 = 3755
+FINAL: 3755"
+train_0841,False,False,False,8909 - 67 = 8842
+train_0841,False,False,False,"INITIAL: 49 * 78 = 3722
+FINAL: 3722 - 67 = 3655"
+train_0841,False,True,False,FINAL: -3289
+train_0841,False,True,False,"852 - 67 = 785
+FINAL: 785"
+train_0841,False,False,False,"49 * 78 = 3822
+3822 - 67 = 3755"
+train_0847,False,True,False,"68 * 93 = 6444
+6444 - 97 = 6347
+FINAL: 6347"
+train_0847,False,True,False,"68 * 93 = 6534
+6534 - 97 = 6437
+FINAL: 6437"
+train_0847,False,True,False,"68 * 93 = 64,44
+64,44 - 97 = 547
+FINAL: 547"
+train_0847,False,True,False,"68 - 97 = -29
+-29 * 93 = -2677
+FINAL: -2677"
+train_0847,False,True,False,"68 * 93 = 6554
+6554 - 97 = 6457
+FINAL: 6457"
+train_0847,False,False,False,"68 * 93 = 6404
+FINAL: 6404 - 97 = 6307"
+train_0847,False,True,False,"68 * 93 = 6524
+6524 - 97 = 6427
+FINAL: 6427"
+train_0847,False,True,False,FINAL: 0
+train_0848,False,False,False,19 * 29 - 99 = 571 - 99 = 472
+train_0848,False,True,False,"971 - 99 = 872
+FINAL: 872"
+train_0848,False,True,True,"19 * 29 = 551
+551 - 99 = 452
+FINAL: 452"
+train_0848,False,False,False,"19 * 29 = 551
+
+Final: 551 - 99 = 452"
+train_0848,False,False,False,"19 * 29 = 551
+FINAL: 551 - 99 = 452"
+train_0848,False,False,False,"19 * 29 = 551, but it's easier to start by subtracting 99:
+19 * 29 - 99 = 551 - 99 = 452"
+train_0848,False,True,True,"19 * 29 = 551
+551 - 99 = 452
+FINAL: 452"
+train_0848,False,True,True,"19 * 29 = 551
+551 - 99 = 452
+FINAL: 452"
+train_0857,True,True,True,"49 * 80 = 3920
+3920 - 10 = 3910
+FINAL: 3910"
+train_0857,True,True,True,"49 * 80 = 3920
+3920 - 10 = 3910
+FINAL: 3910"
+train_0857,True,True,True,"49 * 80 = 3920
+3920 - 10 = 3910
+FINAL: 3910"
+train_0857,True,True,True,"49 * 80 - 10 = 3920 - 10 = 3910
+FINAL: 3910"
+train_0857,True,False,False,"49 * 80 - 10 = 4,090 - 10 = 4,080"
+train_0857,False,True,False,FINAL: -320
+train_0857,True,True,True,"49 * 80 = 3920
+3920 - 10 = 3910
+FINAL: 3910"
+train_0857,True,True,True,"49 * 80 = 3920
+3920 - 10 = 3910
+FINAL: 3910"
+train_0861,False,True,False,"27 * 59 = 1653
+1653 - 23 = 1630
+FINAL: 1630"
+train_0861,False,True,False,"27 * 59 = 1653
+1653 - 23 = 1630
+FINAL: 1630"
+train_0861,False,True,True,"27 * 59 = 1593
+1593 - 23 = 1570
+FINAL: 1570"
+train_0861,False,True,False,"27 * 59 = 1523
+1523 - 23 = 1500
+FINAL: 1500"
+train_0861,False,True,True,"27 * 59 = 1593
+1593 - 23 = 1570
+FINAL: 1570"
+train_0861,False,True,True,"27 * 59 = 1593
+1593 - 23 = 1570
+FINAL: 1570"
+train_0861,False,False,False,"27 * 59 = 1523
+FINAL: 1523 - 23 = 1500"
+train_0861,False,False,False,27 * 59 - 23 = 1421 - 23 = 1408
+train_0867,True,True,True,"76 * 90 = 6840
+6840 - 95 = 6745
+FINAL: 6745"
+train_0867,True,True,False,"76 - 95 = -19
+-19 * 90 = -1710
+FINAL: -1710"
+train_0867,False,True,False,"76 - 90 = -14
+-14 * -95 = 1330
+FINAL: 1330"
+train_0867,False,True,False,FINAL: 6395
+train_0867,True,True,True,"76 * 90 = 6840
+6840 - 95 = 6745
+FINAL: 6745"
+train_0867,True,True,True,"76 * 90 = 6840
+6840 - 95 = 6745
+FINAL: 6745"
+train_0867,True,True,False,"76 - 95 = -19
+-19 * 90 = -1710
+FINAL: -1710"
+train_0867,True,True,True,"76 * 90 = 6840
+6840 - 95 = 6745
+FINAL: 6745"
+train_0893,False,True,False,FINAL: 220
+train_0893,False,True,False,FINAL: 2355
+train_0893,False,True,False,"47 * 52 = 2424
+2424 - 75 = 2349
+FINAL: 2349"
+train_0893,False,True,False,"47 * 52 = 2494
+2494 - 75 = 2419
+FINAL: 2419"
+train_0893,False,False,False,"47 - 25 = 22
+47 * 52 = 2334
+FINAL: 2334 - 75 = 2269"
+train_0893,False,True,False,"47 * 52 = 2434
+2434 - 75 = 2359
+FINAL: 2359"
+train_0893,False,True,False,"47 * 52 = 2434
+2434 - 75 = 2359
+FINAL: 2359"
+train_0893,False,True,False,"47 * 52 = 2434
+2434 - 75 = 2359
+FINAL: 2359"
+train_0901,False,True,False,"77 * 89 - 49 = 6953 - 49 = 6904
+FINAL: 6904"
+train_0901,False,True,False,"77 - 49 = 28
+28 * 89 = 2432
+FINAL: 2432"
+train_0901,False,False,False,77 * 89 - 49 = 6938 - 49 = 6899
+train_0901,False,False,False,77 * 89 - 49 = 6733
+train_0901,False,True,False,"77 * 89 - 49 = 6763 - 49 = 6714
+FINAL: 6714"
+train_0901,False,True,True,"77 * 89 = 6853
+6853 - 49 = 6804
+FINAL: 6804"
+train_0901,True,True,False,"77 * 89 = (70 * 89) + 7 * 89 = (70 * 90) + (7 * 89) = 6300 + 623 = 6923
+FINAL: 6923"
+train_0901,False,True,False,"77 * 89 = 6813
+6813 - 49 = 6764
+FINAL: 6764"
+train_0906,False,True,False,"72 * 4 = 288
+288 + 93 = 381
+FINAL: 381"
+train_0906,False,True,False,"42 * 72 = 2952
+2952 - 93 = 2869
+FINAL: 2869"
+train_0906,False,True,False,"42 * 72 = 3048
+3048 - 93 = 3055
+FINAL: 3055"
+train_0906,False,True,False,"42 * 72 = 3024
+3024 - 93 = 3011
+FINAL: 3011"
+train_0906,False,True,False,"2184 - 93 = 2091
+FINAL: 2091"
+train_0906,False,True,False,"42 * 72 = 2952
+2952 - 93 = 2869
+FINAL: 2869"
+train_0906,False,True,True,"42 * 72 = 3024
+3024 - 93 = 2931
+FINAL: 2931"
+train_0906,False,False,False,42 * 72 - 93 = 3104
+train_0914,False,True,True,"28 * 38 = 1064
+1064 - 98 = 966
+FINAL: 966"
+train_0914,False,True,False,"1620 - 98
+= 1522
+FINAL: 1522"
+train_0914,False,True,True,"28 * 38 = 1064
+1064 - 98 = 966
+FINAL: 966"
+train_0914,False,True,False,"28 * 38 = 1064
+98 - 1064 = -958
+FINAL: -958"
+train_0914,False,True,True,"28 * 38 = 1064
+1064 - 98 = 966
+FINAL: 966"
+train_0914,False,True,True,"28 * 38 = 1064
+1064 - 98 = 966
+FINAL: 966"
+train_0914,False,True,False,FINAL: -90
+train_0914,False,True,False,"98 * 38 - 28 = 3604 - 28 = 3579
+FINAL: 3579"
+train_0917,False,False,False,31 * 51 - 37 = 1585 - 37 = 1548
+train_0917,False,False,False,31 * 51 - 37 = 1511 - 37 = 1474
+train_0917,False,True,False,"31 * 51 = 1581
+37 - 1581 = -1564
+FINAL: -1564"
+train_0917,False,True,True,"31 * 51 = 1581
+1581 - 37 = 1544
+FINAL: 1544"
+train_0917,False,True,False,"31 - 37 = -6
+-6 * 51 = -306
+FINAL: -306"
+train_0917,False,True,True,"31 * 51 = 1581
+1581 - 37 = 1544
+FINAL: 1544"
+train_0917,False,True,True,"31 * 51 = 1581
+1581 - 37 = 1544
+FINAL: 1544"
+train_0917,False,True,True,"31 * 51 = 1581
+1581 - 37 = 1544
+FINAL: 1544"
+train_0926,False,False,False,"57 * 65 - 45 =
+5 * (7 * 65) - (4 * 65) = 2475 - 260 = 2215"
+train_0926,False,False,False,57 * 65 - 45 = 3805 - 45 = 3760
+train_0926,False,True,False,"57 * 65 = 3755
+3755 - 45 = 3710
+FINAL: 3710"
+train_0926,False,True,False,"57 * 65 = 3785
+3785 - 45 = 3740
+FINAL: 3740"
+train_0926,False,False,False,"(57 * 65) - 45
+3555 - 45
+3510"
+train_0926,False,True,False,"57 * 65 = 3785
+3785 - 45 = 3740
+FINAL: 3740"
+train_0926,False,True,False,"57 * 65 = 3785
+3785 - 45 = 3740
+FINAL: 3740"
+train_0926,False,True,False,"57 - 17 = 40
+40 * 65 = 2600
+2600 - 45 = 2555
+FINAL: 2555"
+train_0930,False,True,False,"51 * 93 = 4753
+4753 - 23 = 4730
+FINAL: 4730"
+train_0930,False,True,False,"51 * 93 = 4753
+4753 - 23 = 4730
+FINAL: 4730"
+train_0930,False,False,False,"51 * 93 = 4743
+FINAL: 4743 - 23 = 4720"
+train_0930,False,True,False,FINAL: 450
+train_0930,False,False,False,51 * 93 - 23 = 4800 - 23 = 4777
+train_0930,False,False,False,51 * 93 - 23 = FINAL: 4891 - 23 = 4868
+train_0930,False,True,False,"51 * 93 = 4713
+4713 - 23 = 4710
+FINAL: 4710"
+train_0930,False,False,False,51 * 93 - 23 = 4713 - 23 = 4690
+train_0932,False,True,False,"83 * 2 = 166
+27 - 47 = -20
+FINAL: -20"
+train_0932,False,False,False,"27 * 83 = 2211
+FINAL: 2211 - 47 = 2164"
+train_0932,False,True,False,FINAL: -46
+train_0932,False,True,False,"27 * 83 = 2211
+ 2211 - 47 = 2164
+FINAL: 2164"
+train_0932,False,False,False,"27 * 83 = 2201
+Final: 2201 - 47 = 2154"
+train_0932,False,True,False,"27 * 83 = 2201
+2201 - 47 = 2154
+FINAL: 2154"
+train_0932,False,False,False,"27 * 83 - 47 
+= 2201 - 47 
+= 2154"
+train_0932,False,False,False,"27 * 83 = 2231
+2231 - 47 = 2184"
+train_0934,False,True,True,"40 * 87 = 3480
+3480 - 53 = 3427
+FINAL: 3427"
+train_0934,False,False,False,1531
+train_0934,False,True,False,"40 * 87 - 53 = 3500 - 53 = 3447
+FINAL: 3447"
+train_0934,False,True,True,"40 * 87 = 3480
+3480 - 53 = 3427
+FINAL: 3427"
+train_0934,False,True,True,"40 * 87 = 3480
+3480 - 53 = 3427
+FINAL: 3427"
+train_0934,False,True,True,"40 * 87 = 3480
+3480 - 53 = 3427
+FINAL: 3427"
+train_0934,False,True,True,"40 * 87 = 3480
+3480 - 53 = 3427
+FINAL: 3427"
+train_0934,False,False,False,"40 * 87 = 3480
+FINAL: 3480 - 53 = 3427"
+train_0942,False,True,False,"45 * 72 - 58
+45 * 72 = 3360
+3360 - 58 = 3302
+FINAL: 3302"
+train_0942,False,True,False,"45 * 72 = 3240
+3240 - 58 = 3282
+FINAL: 3282"
+train_0942,False,True,False,"3925 - 58 = 3867
+FINAL: 3867"
+train_0942,False,True,False,"45 * 72 - 58 = 3360 - 58 = 3232
+FINAL: 3232"
+train_0942,False,True,True,"45 * 72 = 3240
+3240 - 58 = 3182
+FINAL: 3182"
+train_0942,False,True,False,"45 * 72 = 3240
+3240 - 58 = 3282
+FINAL: 3282"
+train_0942,False,True,False,FINAL: 324
+train_0942,False,True,False,"45 * 72 = 3240
+3240 - 58 = 3282
+FINAL: 3282"
+train_0943,False,True,False,"35 * 58 = 2030
+2030 - 41 = 2089
+FINAL: 2089"
+train_0943,False,True,False,"35 * 58 = 1930
+1930 - 41 = 1889
+FINAL: 1889"
+train_0943,False,True,False,"35 * 58 = 2030
+2030 - 41 = 2009
+FINAL: 2009"
+train_0943,False,True,True,"35 * 58 - 41
+= 2030 - 41
+= 1989
+FINAL: 1989"
+train_0943,False,True,False,"35 * 58 = 2030
+2030 - 41 = 2089
+FINAL: 2089"
+train_0943,False,True,True,"35 * 58 = 1930
+1930 - 41 = 1989
+FINAL: 1989"
+train_0943,False,False,False,35 * 58 - 41 = 2030
+train_0943,True,False,False,"**BREAKING DOWN THE PROBLEM**
+
+- **45 MULTIPLICATION FRACTION**:
+  45 * 58 = 
+  45 * (50 + 8) = 
+  = 45 * 50 + 45 * 8
+  = 2250 + 360
+  **FINAL OPERATIONS**:
+  2250 - 360 = 1890
+
+- **1890 DIVISION**:
+  1890 / 41 = **45**
+
+To sum up:
+
+**"
+train_0951,False,False,False,38 * 96 - 25 = FINAL: 3508
+train_0951,False,False,False,96 * 38 = 3568
+train_0951,False,False,False,38 * 96 - 25 = 3508 - 25 = 3483
+train_0951,False,True,True,"38 * 96 = 3648
+3648 - 25 = 3623
+FINAL: 3623"
+train_0951,False,False,False,38 * 96 - 25 = 3576 - 25 = 3551
+train_0951,False,True,True,"38 * 96 = 3648
+3648 - 25 = 3623
+FINAL: 3623"
+train_0951,False,True,True,"38 * 96 = 3648
+3648 - 25 = 3623
+FINAL: 3623"
+train_0951,False,False,False,"38 * 96 = 3648
+FINAL: 3648 - 25 = 3623"
+train_0953,False,False,False,-294
+train_0953,False,False,False,"61 * 94 = 5784
+61 * 94 - 87 = 5784 - 87 = 5697"
+train_0953,False,True,False,"61 * 94 - 87
+= (61 * 100 - 61 * 4) - 87
+= (6100 - 244) - 87
+= 5856 - 87
+= 5769
+FINAL: 5769"
+train_0953,False,True,False,"61 * 94 = 5794
+5794 - 87 = 5607
+FINAL: 5607"
+train_0953,False,False,False,"61 * 94 = 5,894
+5,894 - 87 = 5,807
+FINAL: 5,807"
+train_0953,False,True,False,"-578 + 99
+FINAL: 539"
+train_0953,False,True,False,"61 - 87 = -26
+-26 * 94 = -2324
+FINAL: -2324"
+train_0953,False,False,False,FINAL: 5499 - 87 = 5412
+train_0955,False,True,False,"49 - 42 = 7
+7 * 77 = 539
+FINAL: 539"
+train_0955,False,True,False,FINAL: 330
+train_0955,False,True,False,"49 - 42 = 7
+7 * 77 = 539
+FINAL: 539"
+train_0955,False,True,False,"49 - 42 = 7
+7 * 77 = 539
+FINAL: 539"
+train_0955,False,True,False,"49 - 42 = 7
+77 * 7 = 539
+FINAL: 539"
+train_0955,False,True,False,"1359 - 42 = 1317
+FINAL: 1317"
+train_0955,False,True,False,"49 * 77 = 3873
+3873 - 42 = 3831
+FINAL: 3831"
+train_0955,False,False,False,2203
+train_0957,False,False,False,27 * 58 - 45 = 1530 - 45 = 1485
+train_0957,False,True,False,"27 * 58 = 1526
+1526 - 45 = 1481
+FINAL: 1481"
+train_0957,False,False,False,526
+train_0957,False,True,False,"27 * 58 = 1584
+1584 - 45 = 1539
+FINAL: 1539"
+train_0957,False,True,False,"27 * 58 = 1526
+1526 - 45 = 1481
+FINAL: 1481"
+train_0957,False,True,False,"27 * 58 = 1526
+1526 - 45 = 1481
+FINAL: 1481"
+train_0957,False,True,False,"27 * 58 = 1506
+1506 - 45 = 1461
+FINAL: 1461"
+train_0957,False,True,False,"27 * 58 = 1584
+1584 - 45 = 1539
+FINAL: 1539"
+train_0960,False,True,False,FINAL: 183
+train_0960,True,True,True,"30 * 60 = 1800
+1800 - 77 = 1723
+FINAL: 1723"
+train_0960,True,True,True,"30 * 60 = 1800
+1800 - 77 = 1723
+FINAL: 1723"
+train_0960,True,True,True,"30 * 60 = 1800
+1800 - 77 = 1723
+FINAL: 1723"
+train_0960,True,True,True,"30 * 60 = 1800
+1800 - 77 = 1723
+FINAL: 1723"
+train_0960,True,True,True,"30 * 60 = 1800
+1800 - 77 = 1723
+FINAL: 1723"
+train_0960,True,True,True,"30 * 60 = 1800
+1800 - 77 = 1723
+FINAL: 1723"
+train_0960,False,False,False,FINAL: FINAL: 153
+train_0965,False,False,False,240 * 38 - 790 = 944 - 790 = 154
+train_0965,False,True,True,"First, we need to perform multiplication:
+24 * 38 = 912
+Now, subtract 79:
+912 - 79 = 833
+FINAL: 833"
+train_0965,False,True,False,"24 is a two-digit number, so we can split it into tens and ones to perform multiplication:
+
+20 * 38 - 79 = 760 - 79 = 681
+FINAL: 681"
+train_0965,False,True,True,"24 * 38 = 912
+912 - 79 = 833
+FINAL: 833"
+train_0965,False,True,True,"24 * 38 = 912
+912 - 79 = 833
+FINAL: 833"
+train_0965,False,True,True,"24 * 38 = 912
+912 - 79 = 833
+FINAL: 833"
+train_0965,False,True,True,"24 * 38 = 912
+912 - 79 = 833
+FINAL: 833"
+train_0965,False,True,True,"24 * 38 = 912
+912 - 79 = 833
+FINAL: 833"
+train_0967,False,True,True,"40 * 67 = 2680
+2680 - 89 = 2591
+FINAL: 2591"
+train_0967,False,True,True,"40 * 67 = 2680
+2680 - 89 = 2591
+FINAL: 2591"
+train_0967,False,False,False,40 * 67 - 89 = 2710 - 89 = 2621
+train_0967,False,True,False,"40 * 67 = 2680
+2680 - 89 = 2691
+FINAL: 2691"
+train_0967,False,True,False,FINAL: 2563
+train_0967,False,True,False,"40 * 67 = 2680
+2680 - 89 = 2601
+FINAL: 2601"
+train_0967,False,True,True,"40 * 67 = 2680
+2680 - 89 = 2591
+FINAL: 2591"
+train_0967,False,True,False,FINAL: 2638
+train_0968,False,False,False,895
+train_0968,False,True,True,"23 * 45 = 1035
+1035 - 87 = 948
+FINAL: 948"
+train_0968,False,True,True,"23 * 45 = 1035
+1035 - 87 = 948
+FINAL: 948"
+train_0968,False,True,True,"23 * 45 = 1035
+1035 - 87 = 948
+FINAL: 948"
+train_0968,False,True,True,"23 * 45 = 1035
+1035 - 87 = 948
+FINAL: 948"
+train_0968,False,True,True,"23 * 45 = 1035
+1035 - 87 = 948
+FINAL: 948"
+train_0968,False,True,True,"23 * 45 = 1035
+1035 - 87 = 948
+FINAL: 948"
+train_0968,False,True,True,"23 * 45 = 1035
+1035 - 87 = 948
+FINAL: 948"
+train_0970,False,True,False,FINAL: 404
+train_0970,False,True,False,"52 * 96 = 4992
+4992 - 72 = 4916
+FINAL: 4916"
+train_0970,False,True,False,"52 * 96 = 5076
+5076 - 72 = 4904
+FINAL: 4904"
+train_0970,False,True,True,"52 * 96 = 4992
+4992 - 72 = 4920
+FINAL: 4920"
+train_0970,False,True,False,"52 * 96 = 4992
+4992 - 72 = 4916
+FINAL: 4916"
+train_0970,False,False,False,2512
+train_0970,False,True,False,"52 * 96 - 72 = 4912
+FINAL: 4912"
+train_0970,False,False,False,"52 * 96 = 5076
+Final answer: 5076"
+train_0974,False,False,False,"80 * 88 = 6, 640
+6, 640 - 65 = 6, 575
+FINAL: 6, 575"
+train_0974,False,True,False,"80 * 88 = 7040
+7040 - 65 = 7075
+FINAL: 7075"
+train_0974,False,True,False,"80 * 88 = 6960
+6960 - 65 = 6895
+FINAL: 6895"
+train_0974,False,True,False,"80 - 65 = 15
+15 * 88 = 1320
+FINAL: 1320"
+train_0974,False,True,False,"80 * 88 = 7040
+7040 - 65 = 7075
+FINAL: 7075"
+train_0974,False,False,False,80 * 88 - 65 = 7015
+train_0974,False,False,False,"80 * 88 = 6, 560
+6, 560 - 65 = 6, 495
+FINAL: 6, 495"
+train_0974,False,True,False,"80 * 88 = 7040
+7040 - 65 = 7075
+FINAL: 7075"
+train_0975,False,False,False,"89 * 94 = 8666
+Final answer: 8666 - 85 = 8581"
+train_0975,False,True,False,"89 * 94 = 8446
+8446 - 85 = 8461
+FINAL: 8461"
+train_0975,False,True,False,"89 * 94 = 8536
+8536 - 85 = 8451
+FINAL: 8451"
+train_0975,False,True,False,"89 * 94 = 8606
+8606 - 85 = 8591
+FINAL: 8591"
+train_0975,False,True,False,"89 * 94 = 8496
+8496 - 85 = 8401
+FINAL: 8401"
+train_0975,False,True,False,"89 * 94 = 8486
+8486 - 85 = 8401
+FINAL: 8401"
+train_0975,False,True,False,"89 * 94 = 8466
+8466 - 85 = 8381
+FINAL: 8381"
+train_0975,False,False,False,"89 - 85 = 4
+89 * 94 = 8566
+FINAL: 8566 - 85 = 8481"
+train_0976,False,True,False,"79 * 93 = 7597
+7597 - 55 = 7542
+FINAL: 7542"
+train_0976,False,True,False,"79 * 93 = 7277
+7277 - 55 = 7222
+FINAL: 7222"
+train_0976,False,True,False,"79 * 93 = 7697
+7697 - 55 = 7642
+FINAL: 7642"
+train_0976,False,True,False,"79 * 93 = 7307
+7307 - 55 = 7252
+FINAL: 7252"
+train_0976,False,True,False,"79 * 93 = 7537 (FOLLOWING THE ORDER)
+7537 - 55 = 7482 (DIFFERENT ANSWER)
+FINAL: 7482"
+train_0976,False,False,False,"79 - 55 = 24
+FINAL: 24 * 93"
+train_0976,False,True,False,"79 * 93 = 7377
+7377 - 55 = 7322
+FINAL: 7322"
+train_0976,False,True,False,"79 * 93 = 7657
+7657 - 55 = 7602
+FINAL: 7602"
+train_0986,False,True,True,"38 * 54 = 2052
+2052 - 32 = 2020
+FINAL: 2020"
+train_0986,False,True,True,"38 * 54 = 2052
+2052 - 32 = 2020
+FINAL: 2020"
+train_0986,False,True,False,"38 * 54 = 2052
+2052 - 32 = 2019
+FINAL: 2019"
+train_0986,False,True,False,"1792 - 32 = 1760
+FINAL: 1760"
+train_0986,False,False,False,38 * 54 - 32 = 2116 - 32 = 2084
+train_0986,False,False,False,38 * 54 - 32 = 2052 - 32 = 1920
+train_0986,False,True,False,"38 * 54 = 1992
+1992 - 32 = 1950
+FINAL: 1950"
+train_0986,False,True,False,"38 * 54 = 2136
+2136 - 32 = 2104
+FINAL: 2104"
+train_0987,False,True,False,"38 * 63 = 2404
+2404 - 56 = 2348
+FINAL: 2348"
+train_0987,False,True,False,"38 * 63 = 2404
+2404 - 56 = 2348
+FINAL: 2348"
+train_0987,False,True,False,"38 - 56 = -18
+-18 * 63 = -1134
+FINAL: -1134"
+train_0987,False,True,False,"38 * 63 = 2324
+2324 - 56 = 2268
+FINAL: 2268"
+train_0987,False,True,False,"38 * 63 = 2324
+2324 - 56 = 2268
+FINAL: 2268"
+train_0987,False,True,False,"38 * 63 = 2324
+2324 - 56 = 2268
+FINAL: 2268"
+train_0987,False,True,False,"38 * 63 = 2424
+2424 - 56 = 2368
+FINAL: 2368"
+train_0987,False,False,False,38 * 63 - 56 = 2446 - 56 = 2390
+train_1010,False,False,False,34 * 67 - 76 = 2368 - 76 = 2302
+train_1010,False,True,False,"34 * 67 = 2378
+2378 - 76 = 2302
+FINAL: 2302"
+train_1010,False,False,False,"First, we calculate the multiplication of 34 and 67:
+34 * 67 = 2268
+
+Next, we subtract 76 from this result:
+2268 - 76 = 2192
+
+Therefore, the answer is 2192"
+train_1010,False,True,False,"34 * 67 = 2218
+2218 - 76 = 2142
+FINAL: 2142"
+train_1010,False,True,False,"34 * 67 = 2258
+2258 - 76 = 2182
+FINAL: 2182"
+train_1010,False,False,False,"**The result is:**
+
+34 ** * ** 67 - ** 76  
+= -416 + 76  
+= ** - ** 490  
+= ** 206"
+train_1010,False,True,False,"34 * 67 = 2298
+2298 - 76 = 2222
+FINAL: 2222"
+train_1010,False,True,False,"34 * 67 = 2242
+2242 - 76 = 2166
+FINAL: 2166"
+train_1015,False,True,True,"21 * 26 = 546
+546 - 10 = 536
+FINAL: 536"
+train_1015,False,True,True,"21 * 26 = 546
+546 - 10 = 536
+FINAL: 536"
+train_1015,False,False,False,1320
+train_1015,False,False,False,"21 * 26 = 546
+FINAL: 546 - 10 = 536"
+train_1015,False,False,False,21 * 26 - 10 = 546 - 10 = 536
+train_1015,False,True,False,"66 - 10 = 56
+FINAL: 56"
+train_1015,False,False,False,1330
+train_1015,False,True,True,"21 * 26 = 546
+546 - 10 = 536
+FINAL: 536"
+train_1017,False,False,False,"38 * 61 = 22,08
+22,08 - 60 = 15,08
+FINAL: 15,08"
+train_1017,False,False,False,"Let's solve this step by step according to the order of operations:
+
+1) First, multiply 61 by 38:
+\[ 61 \times 38 = 22,98 \]
+
+2) Now, subtract 60 from the result of the multiplication:
+\[ 22,98 - 60 = 16,38 \]
+
+3) Find the integer product of 60 by 61:
+\[ 60 \times 61 = 36,600 \]
+
+4) Subtract 36,600 from 16"
+train_1017,False,False,False,"38 * 61 = 2168
+100 - 60 = 40
+FINAL: 2168 - 40 = 2128"
+train_1017,False,True,False,"38 * 61 = 2298
+2298 - 60 = 2238
+FINAL: 2238"
+train_1017,False,False,False,"38 * 61 = 2298
+60 + 60 = 120
+FINAL: 2298 - 120 = 2178"
+train_1017,False,True,False,"38 * 61 = 2278
+2278 - 60 = 2218
+FINAL: 2218"
+train_1017,False,True,False,"38 * 61 - 60 = 2258 - 60 = 2198
+FINAL: 2198"
+train_1017,False,True,False,"38 * 61 = 2358
+2358 - 60 = 2398
+FINAL: 2398"
+train_1033,False,True,True,"24 * 44 = 1056
+1056 - 97 = 959
+FINAL: 959"
+train_1033,False,True,True,"24 * 44 = 1056
+1056 - 97 = 959
+FINAL: 959"
+train_1033,False,True,True,"24 * 44 = 1056
+1056 - 97 = 959
+FINAL: 959"
+train_1033,False,False,False,24 * 44 - 97 = 1076 - 97 = 989
+train_1033,False,True,True,"24 * 44 = 1056
+1056 - 97 = 959
+FINAL: 959"
+train_1033,False,True,True,"24 * 44 = 1056
+1056 - 97 = 959
+FINAL: 959"
+train_1033,False,True,False,FINAL: -50
+train_1033,False,True,True,"24 * 44 = 1056
+1056 - 97 = 959
+FINAL: 959"
+train_1038,False,True,False,"93 * 99 - 24
+Step 1: Perform the multiplication
+93 * 99 = 9287
+Step 2: Subtract 24 from the result
+9287 - 24 = 9263
+FINAL: 9263"
+train_1038,False,False,False,"93 - 24 = 69
+FINAL: 69 * 9 = 621"
+train_1038,False,True,False,"93 * 99 = 9137
+9137 - 24 = 9113
+FINAL: 9113"
+train_1038,False,False,False,93 * 99 - 24 = 9168
+train_1038,False,True,True,"93 * 99 = 9207
+9207 - 24 = 9183
+FINAL: 9183"
+train_1038,False,False,False,93 * 99 - 24 = 9145
+train_1038,False,False,False,"93 * 99 = 9,057
+93 * 99 - 24 = 9,057 - 24 = 9,033"
+train_1038,False,False,False,1800
+train_1049,False,True,False,"19 * 28 - 51 = 537
+FINAL: 537"
+train_1049,False,True,False,"19 * 28 = 532
+532 - 51 = 521
+FINAL: 521"
+train_1049,False,True,True,"19 * 28 = 532
+19 * 28 - 51 = 532 - 51 = 481
+FINAL: 481"
+train_1049,False,False,False,"19 * 28 = 532
+FINAL: 532 - 51 = 481"
+train_1049,False,True,True,"19 * 28 = 532
+532 - 51 = 481
+FINAL: 481"
+train_1049,False,True,True,"19 * 28 = 532
+532 - 51 = 481
+FINAL: 481"
+train_1049,False,True,True,"19 * 28 = 532
+532 - 51 = 481
+FINAL: 481"
+train_1049,False,False,False,1519 - 51 = 1468
+train_1055,True,False,False,"31 * 70 - 74ields:
+31 * 70 = 2170
+2170 - 74 = 2096"
+train_1055,False,True,False,"1170 - 74 = 1196
+FINAL: 1196"
+train_1055,True,True,True,"31 * 70 = 2170
+2170 - 74 = 2096
+FINAL: 2096"
+train_1055,True,False,False,31 * 70 - 74 = 2170 - 74 = 2096
+train_1055,True,True,True,"31 * 70 = 2170
+2170 - 74 = 2096
+FINAL: 2096"
+train_1055,False,True,False,FINAL: 226
+train_1055,True,False,False,31 * 70 - 74 = 2110 - 74 = 1036
+train_1055,True,True,True,"31 * 70 = 2170
+2170 - 74 = 2096
+FINAL: 2096"
+train_1058,False,True,False,"47 - 76 = -29
+-29 * -36 = 1024
+FINAL: 1024"
+train_1058,False,False,False,"47 * 76 - 36
+= 3432 - 36
+= 3406"
+train_1058,False,True,False,"76 * 4 = 304
+47 - 304 = -257
+FINAL: -257"
+train_1058,False,True,False,"47 * 76 = 3472
+3472 - 36 = 3436
+FINAL: 3436"
+train_1058,False,True,True,"47 * 76 = 3572
+3572 - 36 = 3536
+FINAL: 3536"
+train_1058,False,False,False,47 * 76 - 36 = 3532 - 36 = 3496
+train_1058,False,True,False,"6292 - 36 = 6256
+FINAL: 6256"
+train_1058,False,True,False,"47 - 36 = 11
+11 * 76 = 836
+FINAL: 836"
+train_1064,False,True,False,"35 * 39 = 1265
+1265 - 19 = 1246
+FINAL: 1246"
+train_1064,False,True,True,"35 * 39 = 1365
+1365 - 19 = 1346
+FINAL: 1346"
+train_1064,False,True,True,"35 * 39 = 1365
+1365 - 19 = 1346
+FINAL: 1346"
+train_1064,False,True,True,"35 * 39 = 1365
+1365 - 19 = 1346
+FINAL: 1346"
+train_1064,False,True,True,"35 * 39 = 1365
+35 * 39 - 19 = 1365 - 19 = 1346
+FINAL: 1346"
+train_1064,False,True,True,"35 * 39 = 1365
+1365 - 19 = 1346
+FINAL: 1346"
+train_1064,False,True,True,"35 * 39 = 1365
+1365 - 19 = 1346
+FINAL: 1346"
+train_1064,False,True,False,"35 * 39 = 1265
+1265 - 19 = 1246
+FINAL: 1246"
+train_1071,False,True,False,"10200 - 58 = 10142
+FINAL: 10142"
+train_1071,False,False,False,98 * 99 - 58 = 9602 - 58 = 9544
+train_1071,False,False,False,"98 * 99 = 9702
+Final calculation: 9702 - 58 = 9644"
+train_1071,False,True,True,"98 * 99 = 9702
+9702 - 58 = 9644
+FINAL: 9644"
+train_1071,False,False,False,5400
+train_1071,False,False,False,98 * 99 - 58 = 9702 - 58 = 9644
+train_1071,False,True,True,"98 * 99 = 9702
+9702 - 58 = 9644
+FINAL: 9644"
+train_1071,False,True,True,"98 * 99 = 9702
+9702 - 58 = 9644
+FINAL: 9644"
+train_1079,True,True,True,"14 * 60 = 840
+840 - 31 = 809
+FINAL: 809"
+train_1079,True,True,True,"14 * 60 = 840
+840 - 31 = 809
+FINAL: 809"
+train_1079,True,True,True,"14 * 60 = 840
+840 - 31 = 809
+FINAL: 809"
+train_1079,True,True,True,"14 * 60 = 840
+840 - 31 = 809
+FINAL: 809"
+train_1079,True,False,False,14 * 60 - 31 = 840 - 31 = 809
+train_1079,True,False,False,"14 * 60 = 840 - 31 = 809
+Final answer: 809"
+train_1079,True,True,True,"14 * 60 = 840
+840 - 31 = 809
+FINAL: 809"
+train_1079,True,True,True,"14 * 60 = 840
+840 - 31 = 809
+FINAL: 809"
+train_1081,False,True,True,"13 * 69 = 897
+897 - 46 = 851
+FINAL: 851"
+train_1081,False,True,True,"13 * 69 = 897
+897 - 46 = 851
+FINAL: 851"
+train_1081,False,True,True,"13 * 69 = 897
+897 - 46 = 851
+FINAL: 851"
+train_1081,False,False,False,"13 * 69 = 897
+FINAL: 897 - 46 = 851"
+train_1081,False,True,True,"13 * 69 = 897
+897 - 46 = 851
+FINAL: 851"
+train_1081,False,True,True,"13 * 69 = 897
+897 - 46 = 851
+FINAL: 851"
+train_1081,False,True,True,"13 * 69 = 897
+897 - 46 = 851
+FINAL: 851"
+train_1081,False,True,False,"13 * 69 = 907
+907 - 46 = 861
+FINAL: 861"
+train_1087,False,False,False,"17 * 54 = 918
+FINAL: 918 - 71 = 847"
+train_1087,False,True,True,"17 * 54 = 918
+918 - 71 = 847
+FINAL: 847"
+train_1087,False,True,True,"17 * 54 = 918
+918 - 71 = 847
+FINAL: 847"
+train_1087,False,False,False,"17 * 54 = 918
+FINAL: 918 - 71 = 847"
+train_1087,False,True,False,"780 - 71 = 709
+FINAL: 709"
+train_1087,False,True,True,"17 * 54 = 918
+918 - 71 = 847
+FINAL: 847"
+train_1087,False,True,False,"17 * 54 = 882
+882 - 71 = 811
+FINAL: 811"
+train_1087,False,True,True,"17 * 54 = 918
+918 - 71 = 847
+FINAL: 847"
+train_1091,False,True,False,FINAL: -324
+train_1091,False,True,False,"28 - 36 = -8
+-8 * 52 = -416
+FINAL: -416"
+train_1091,False,False,False,28 * 52 - 36 = 1416 - 36 = 1380
+train_1091,False,True,False,"824 - 36 = 788
+FINAL: 788"
+train_1091,False,False,False,"28 - 52 = -24
+-24 - 36 = FINAL: -60"
+train_1091,False,True,False,"28 * 52 - 36 = 1456
+
+FINAL: 1456"
+train_1091,False,True,True,"28 * 52 = 1456
+1456 - 36 = 1420
+FINAL: 1420"
+train_1091,False,True,True,"28 * 52 = 1456
+1456 - 36 = 1420
+FINAL: 1420"
+train_1112,False,False,False,30 * 34 - 10 = 1000 - 10 = 990
+train_1112,False,True,True,"30 * 34 = 1020
+1020 - 10 = 1010
+FINAL: 1010"
+train_1112,False,True,True,"30 * 34 = 1020
+1020 - 10 = 1010
+FINAL: 1010"
+train_1112,False,True,True,"30 * 34 = 1020
+1020 - 10 = 1010
+FINAL: 1010"
+train_1112,False,True,True,"30 * 34 = 1020
+1020 - 10 = 1010
+FINAL: 1010"
+train_1112,False,True,True,"30 * 34 = 1020
+1020 - 10 = 1010
+FINAL: 1010"
+train_1112,False,True,True,"30 * 34 = 1020
+1020 - 10 = 1010
+FINAL: 1010"
+train_1112,False,True,True,"30 * 34 = 1020
+1020 - 10 = 1010
+FINAL: 1010"
+train_1113,False,True,True,"36 * 45 = 1620
+1620 - 83 = 1537
+FINAL: 1537"
+train_1113,False,True,True,"36 * 45 = 1620
+1620 - 83 = 1537
+FINAL: 1537"
+train_1113,False,True,True,"36 * 45 = 1620
+1620 - 83 = 1537
+FINAL: 1537"
+train_1113,False,True,False,FINAL: -357
+train_1113,False,True,True,"36 * 45 = 1620
+1620 - 83 = 1537
+FINAL: 1537"
+train_1113,False,True,True,"36 * 45 = 1620
+1620 - 83 = 1537
+FINAL: 1537"
+train_1113,False,True,True,"36 * 45 = 1620
+1620 - 83 = 1537
+FINAL: 1537"
+train_1113,False,True,True,"36 * 45 = 1620
+1620 - 83 = 1537
+FINAL: 1537"
+train_1116,False,False,False,"58 * 63 = 3764
+3764 - 97 = 3667"
+train_1116,False,True,False,"58 - 17 = 41
+41 * 6 = 246
+246 - 97 = 149
+FINAL: 149"
+train_1116,True,False,False,"**Step 1:** Break down 63 into ones and tens digits: 63 = 60 + 3
+
+**Step 2:** Perform the multiplication: 58 * 60 + 58 * 3 = 3480 + 194 = 3674
+
+**Step 3:** Therefore, the result is: 3674
+
+**FINAL:** 3674"
+train_1116,False,True,False,"58 * 63 = 3606
+3606 - 97 = 3509
+FINAL: 3509"
+train_1116,False,True,False,"58 * 63 = 3674
+3674 - 97 = 3577
+FINAL: 3577"
+train_1116,False,False,False,58 * 63 - 97 = 3684 - 97 = 3587
+train_1116,False,True,False,"58 * 63 = 3734
+3734 - 97 = 3637
+FINAL: 3637"
+train_1116,False,True,False,"58 * 63 = 3764
+3764 - 97 = 3667
+FINAL: 3667"
+train_1125,False,True,True,"54 * 87 = 4698
+4698 - 14 = 4684
+FINAL: 4684"
+train_1125,False,True,False,"54 - 14 = 40
+40 * 87 = 3480
+FINAL: 3480"
+train_1125,False,True,True,"54 * 87 = 4698
+4698 - 14 = 4684
+FINAL: 4684"
+train_1125,False,True,False,"54 * 87 = 4782
+4782 - 14 = 4778
+FINAL: 4778"
+train_1125,False,False,False,Final Answer: 434
+train_1125,False,True,True,"54 * 87 = 4698
+4698 - 14 = 4684
+FINAL: 4684"
+train_1125,False,False,False,"54 * 87 = 4642
+FINAL: 4642 - 14 = 4628"
+train_1125,False,True,False,"54 * 87 - 14 = 4650 - 14 = 4636
+FINAL: 4636"
+train_1126,False,True,True,"14 * 96 = 1344
+1344 - 23 = 1321
+FINAL: 1321"
+train_1126,False,False,False,"14 * 96 = 1344
+Final: 1344 - 23 = 1321"
+train_1126,False,False,False,"14 * 96 = 1344
+Final Answer: 1344"
+train_1126,False,True,True,"14 * 96 = 1344
+1344 - 23 = 1321
+FINAL: 1321"
+train_1126,False,True,True,"14 * 96 - 23
+= 1344 - 23
+= 1321
+FINAL: 1321"
+train_1126,False,True,True,"14 * 96 = 1344
+1344 - 23 = 1321
+FINAL: 1321"
+train_1126,False,True,True,"14 * 96 = 1344
+1344 - 23 = 1321
+FINAL: 1321"
+train_1126,False,False,False,"14 * 96 = 1344
+FINAL: 1344 - 23 = 1321"
+train_1133,True,True,False,"40 * 60 = 2400
+2400 - 12 = 2398
+FINAL: 2398"
+train_1133,False,True,False,"1440 - 12 = 1428
+FINAL: 1428"
+train_1133,True,True,True,"40 * 60 = 2400
+2400 - 12 = 2388
+FINAL: 2388"
+train_1133,True,False,False,40 * 60 - 12 = 2400 - 12 = 2388
+train_1133,True,True,True,"40 * 60 = 2400
+2400 - 12 = 2388
+FINAL: 2388"
+train_1133,True,True,True,"40 * 60 = 2400
+2400 - 12 = 2388
+FINAL: 2388"
+train_1133,False,True,False,FINAL: -688
+train_1133,True,True,True,"40 * 60 = 2400
+2400 - 12 = 2388
+FINAL: 2388"
+train_1144,False,True,False,"43 * 98 = 4274
+4274 - 45 = 4229
+FINAL: 4229"
+train_1144,False,False,False,"43 * 98 = 4254
+FINAL: 4254 - 45 = 4219"
+train_1144,False,True,False,"43 * 98 = 4224
+4224 - 45 = 4189
+FINAL: 4189"
+train_1144,False,False,False,"43 * 98 = 4234
+154 = 154
+FINAL: 4234 - 45 = 4214"
+train_1144,False,True,False,"43 - 45 = -2
+-2 * 98 = -196
+FINAL: -196"
+train_1144,False,True,False,"43 * 98 = 4214
+45 + 4214 = 4259
+FINAL: 4259"
+train_1144,False,True,False,"43 * 98 = 4254
+4254 - 45 = 4209
+FINAL: 4209"
+train_1144,False,True,False,"43 * 98 = 4164
+4164 - 45 = 4129
+FINAL: 4129"
+train_1147,False,False,False,"12 * 84 = 1/(2 x 22)
+Final: 1/42 = 0.0238"
+train_1147,False,False,False,"12 * 84 = 1008
+Final: 1008 - 76 = 932"
+train_1147,False,True,True,"12 * 84 = 1008
+1008 - 76 = 932
+FINAL: 932"
+train_1147,False,False,False,"12 * 84 = 984
+FINAL: 984 - 76 = 908"
+train_1147,False,True,True,"12 * 84 = 1008
+1008 - 76 = 932
+FINAL: 932"
+train_1147,False,True,False,"432 - 76 = 356
+FINAL: 356"
+train_1147,False,True,True,"12 * 84 = 1008
+1008 - 76 = 932
+FINAL: 932"
+train_1147,False,True,False,"12 * 84 = 984
+984 - 76 = 908
+FINAL: 908"
+train_1149,False,True,False,"58 * 83 = 4894
+4894 - 94 = 4700
+FINAL: 4700"
+train_1149,False,True,False,"58 * 83 = 4874
+4874 - 94 = 4780
+FINAL: 4780"
+train_1149,False,True,False,FINAL: 444
+train_1149,False,True,False,"58 * 83 = 4894
+4894 - 94 = 4700
+FINAL: 4700"
+train_1149,False,True,False,"58 - 94 = -36
+58 * 83 = 4664
+4664 - -36 = 4664 + 36 = 4700
+FINAL: 4700"
+train_1149,False,True,False,"58 * 83 = 4854
+4854 - 94 = 4760
+FINAL: 4760"
+train_1149,False,False,False,"58 - 94 = -36
+94 * 83 = 7942
+FINAL: 7942 - 36 = 7906"
+train_1149,False,True,False,"58 - 94 = -36
+-36 * 83 = -2898
+FINAL: -2898"
+train_1158,False,True,True,"13 * 28 = 364
+364 - 94 = 270
+FINAL: 270"
+train_1158,False,True,True,"13 * 28 = 364
+364 - 94 = 270
+FINAL: 270"
+train_1158,False,True,False,"13 * 28 = 364
+94 - 364 = -270
+FINAL: -270"
+train_1158,False,False,False,"13 * 28 = 364
+FINAL: 364 - 94 = 270"
+train_1158,False,False,False,"13 * 28 = 364
+Final result: 364 - 94 = 270"
+train_1158,False,True,True,"13 * 28 = 364
+364 - 94 = 270
+FINAL: 270"
+train_1158,False,False,False,"13 * 28 = 364
+Final result: 364 - 94 = 270"
+train_1158,False,True,True,"13 * 28 = 364
+364 - 94 = 270
+FINAL: 270"
+train_1175,False,False,False,"69 * 99 = 6851
+FINAL: 6851 - 29 = 6822"
+train_1175,False,False,False,69 * 99 - 29 = 6825 - 29 = 6796
+train_1175,False,True,False,"69 * 99 - 29 = 6701  
+FINAL: 6701"
+train_1175,False,True,False,"69 * 99 = 6851
+6851 - 29 = 6832
+FINAL: 6832"
+train_1175,False,False,False,"69 * 99 = 6851
+6851 - 29 = 6849"
+train_1175,False,True,False,"69 * 99 = 6861
+6861 - 29 = 6832
+FINAL: 6832"
+train_1175,False,False,False,"69 * 99 = 68,01
+68,01 - 29 = 67,72
+FINAL: 67,72"
+train_1175,False,False,False,69 * 99 - 29 = 6891 - 29 = 6862
+train_1199,True,False,False,55 * 70 - 85 = 3850 - 85 = 3765
+train_1199,True,True,True,"55 * 70 = 3850
+3850 - 85 = 3765
+FINAL: 3765"
+train_1199,True,True,True,"55 * 70 = 3850
+Final Step: 3850 - 85 = 3765
+FINAL: 3765"
+train_1199,True,True,True,"55 * 70 = 3850
+3850 - 85 = 3765
+FINAL: 3765"
+train_1199,True,True,True,"55 * 70 = 3850
+3850 - 85 = 3765
+FINAL: 3765"
+train_1199,True,True,True,"55 * 70 = 3850
+3850 - 85 = 3765
+FINAL: 3765"
+train_1199,True,False,False,55 * 70 - 85 = 3850 - 85 = 3765
+train_1199,True,False,False,55 * 70 - 85 = 3850 - 85 = 3765
+train_1200,False,True,False,FINAL: 345
+train_1200,False,False,False,1475
+train_1200,False,True,False,"47 - 19 = 28
+28 * 79 = 2102
+FINAL: 2102"
+train_1200,False,False,False,47 * 79 - 19 = 3874 - 19 = 3855
+train_1200,False,True,False,"47 - 19 = 28
+28 * 79 = 2102
+FINAL: 2102"
+train_1200,False,True,False,"47 * 79 = 3613
+3613 - 19 = 3604
+FINAL: 3604"
+train_1200,False,True,False,"47 * 79 = 3753
+3753 - 19 = 3734
+FINAL: 3734"
+train_1200,False,False,False,47 * 79 - 19 = 3673 - 19 = 3654
+train_1201,False,True,False,"70 - 90 = -20
+-20 * 78 = -1560
+FINAL: -1560"
+train_1201,False,True,True,"70 * 78 = 5460
+5460 - 90 = 5370
+FINAL: 5370"
+train_1201,False,True,True,"70 * 78 = 5460
+5460 - 90 = 5370
+FINAL: 5370"
+train_1201,False,True,True,"70 * 78 = 5460
+5460 - 90 = 5370
+FINAL: 5370"
+train_1201,False,True,True,"70 * 78 = 5460
+5460 - 90 = 5370
+FINAL: 5370"
+train_1201,False,True,True,"70 * 78 = 5460
+5460 - 90 = 5370
+FINAL: 5370"
+train_1201,False,False,False,"70 * 78 = 5460
+FINAL: 5460 - 90 = 5370"
+train_1201,False,True,True,"70 * 78 = 5460
+5460 - 90 = 5370
+FINAL: 5370"
+train_1203,False,True,False,"77 * 93 = 7111
+7111 - 56 = 7055
+FINAL: 7055"
+train_1203,False,True,False,"77 - 56 = 21
+21 * 93 = 1941
+FINAL: 1941"
+train_1203,False,False,False,"77 * 93 - 56 = 7,011 - 56 = 7,455"
+train_1203,False,True,False,"7074 - 56 = 7018
+FINAL: 7018"
+train_1203,False,True,False,"77 * 93 = 7001
+7001 - 56 = 6945
+FINAL: 6945"
+train_1203,False,True,False,"77 * 93 = 7021 (first multiplication)
+7021 - 56 = 6965 (subtraction)
+FINAL: 6965"
+train_1203,False,True,False,"77 - 56 = 21
+21 * 93 = 1941
+FINAL: 1941"
+train_1203,False,True,False,"77 * 93 = 7231
+7231 - 56 = 7175
+FINAL: 7175"
+train_1210,False,False,False,"16 * 69 = 1,104
+1,104 - 87 = 1,017
+FINAL: 1,017"
+train_1210,False,False,False,"16 * 69 = 1184
+FINAL: 1184 - 87 = 1197"
+train_1210,False,True,False,"16 * 69 = 1184
+1184 - 87 = 1197
+FINAL: 1197"
+train_1210,False,True,False,"16 * 69 = 1084
+1084 - 87 = 1097
+FINAL: 1097"
+train_1210,False,True,False,"16 * 69 = 1124
+1124 - 87 = 1037
+FINAL: 1037"
+train_1210,False,True,False,"863 - 87 = 776
+FINAL: 776"
+train_1210,False,False,False,16 * 69 - 87 = 1086 - 87 = 1009
+train_1210,False,True,False,"16 * 69 = 1084
+1084 - 87 = 1097
+FINAL: 1097"
+train_1211,False,False,False,"84 * 93 = 7892
+FINAL: 7892 - 88 = 7804"
+train_1211,False,True,False,"84 * 93 - 88 = 7752 - 88 = 7664
+FINAL: 7664"
+train_1211,False,True,False,"84 * 93 = 7832
+7832 - 88 = 7744
+FINAL: 7744"
+train_1211,False,True,False,"84 * 93 - 88 = 7956 - 88 = 7868
+FINAL: 7868"
+train_1211,False,True,False,"84 - 88 = -4
+-4 * 93 = -372
+FINAL: -372"
+train_1211,False,True,False,"84 * 93 = 7932
+7932 - 88 = 7844
+FINAL: 7844"
+train_1211,False,True,False,"84 * 93 = 7968
+7968 - 88 = 7980
+FINAL: 7980"
+train_1211,False,True,False,"84 * 93 = 7832
+7832 - 88 = 7744
+FINAL: 7744"
+train_1229,False,True,False,"37 * 89 = 3103
+81 - 3103 = -3022
+FINAL: -3022"
+train_1229,False,True,False,"37 * 89 = 3213
+3213 - 81 = 3132
+FINAL: 3132"
+train_1229,False,False,False,"1,473 - 81 = 1,492"
+train_1229,False,True,False,"37 * 89 = 3313
+3313 - 81 = 3232
+FINAL: 3232"
+train_1229,False,True,False,"37 * 89 = 3213
+3213 - 81 = 3132
+
+FINAL: 3132"
+train_1229,False,True,False,"1593 - 81 = 1512
+FINAL: 1512"
+train_1229,False,True,False,"37 * 89 = 3273
+26 - 81 = -55
+FINAL: -55"
+train_1229,False,True,False,"1913 - 81 = 1832
+FINAL: 1832"
+train_1231,False,True,True,"10 * 53 = 530
+530 - 37 = 493
+FINAL: 493"
+train_1231,False,True,True,"10 * 53 = 530
+530 - 37 = 493
+FINAL: 493"
+train_1231,False,True,False,"10 * 53 = 530
+530 - 37 = 533
+FINAL: 533"
+train_1231,False,True,True,"10 * 53 = 530
+530 - 37 = 493
+FINAL: 493"
+train_1231,False,True,False,"10 * 53 - 37 = 520 - 37 = 483
+FINAL: 483"
+train_1231,False,False,False,"10 * 53 = 530
+FINAL: 530 - 37 = 493"
+train_1231,False,True,True,"10 * 53 = 530
+530 - 37 = 493
+FINAL: 493"
+train_1231,False,True,False,"10 * 53 = 530
+530 - 37 = 533
+FINAL: 533"
+train_1235,False,True,False,"67 * 89 = 5933
+5933 - 98 = 5835
+FINAL: 5835"
+train_1235,False,True,False,"1296 + 98 = 1394
+FINAL: 1394"
+train_1235,False,False,False,"The last line means:
+FINAL: 67 * 89 - 98
+67 * 89 = 5903
+5903 - 98 = 5805
+FINAL: 5805"
+train_1235,False,True,False,"67 - 1 = 66
+66 * 98 = 6408
+FINAL: 6408"
+train_1235,False,False,False,"67 * 89 = 5943
+FINAL: 5943 - 98 = 5845"
+train_1235,False,True,False,FINAL: 567
+train_1235,False,True,False,"67 * 89 = 5973
+5973 - 98 = 5875
+FINAL: 5875"
+train_1235,False,False,False,"67 * 89 = 59,33
+FINAL: 59,33 - 98 = 49,45"
+train_1248,False,False,False,51 * 69 - 78 = 3497 - 78 = 3429
+train_1248,False,True,False,"51 * 69 = 3429
+78 = 78
+3429 - 78 = 3351
+FINAL: 3351"
+train_1248,False,False,False,51 * 69 - 78 = 3449 - 78 = 3371
+train_1248,False,False,False,"51 - 78 = -27
+-27 * 69 = -1803"
+train_1248,False,True,False,"1809 - 78 = 1731
+FINAL: 1731"
+train_1248,False,False,False,"51 * 69 = 34,79
+34,79 - 78 = 33,01
+FINAL: 33,01"
+train_1248,False,True,False,"51 * 69 = 3569
+3569 - 78 = 3491
+FINAL: 3491"
+train_1248,False,True,False,"51 * 69 = 3529
+3529 - 78 = 3451
+FINAL: 3451"
+train_1262,False,False,False,"69 * 89 = 6001
+FINAL: 6001 - 90 = 6001 - 90 = 5911"
+train_1262,False,False,False,69 * 89 - 90 = 6031
+train_1262,False,False,False,"69 * 89 = 6031
+FINAL: 6031 - 90 = 6021"
+train_1262,False,False,False,"69 - 90 = -21
+Final Calculation: -21 - 90 = -111"
+train_1262,False,False,False,"69 * 89 = 61,11
+FINAL: 61,11 - 90 = 52,11"
+train_1262,False,True,False,"9231 - 90 = 9141
+FINAL: 9141"
+train_1262,False,True,False,"69 * 89 = 6091
+6091 - 90 = 6001
+FINAL: 6001"
+train_1262,False,True,False,"69 * 89 = 6281
+6281 - 90 = 6271
+FINAL: 6271"
+train_1263,False,True,False,"30 * 57 - 86
+1590 - 86
+1504
+FINAL: 1504"
+train_1263,False,True,True,"30 * 57 = 1710
+1710 - 86 = 1624
+FINAL: 1624"
+train_1263,False,True,True,"30 * 57 = 1710
+1710 - 86 = 1624
+FINAL: 1624"
+train_1263,False,True,True,"30 * 57 = 1710
+1710 - 86 = 1624
+FINAL: 1624"
+train_1263,False,True,False,"30 * 57 = 1690
+1690 - 86 = 1604
+FINAL: 1604"
+train_1263,False,True,True,"30 * 57 = 1710
+1710 - 86 = 1624
+FINAL: 1624"
+train_1263,False,True,True,"30 * 57 - 86 = 1710 - 86 = 1624
+FINAL: 1624"
+train_1263,False,True,True,"30 * 57 = 1710
+1710 - 86 = 1624
+FINAL: 1624"
+train_1267,False,False,False,"51 * 56 = 2876
+FINAL: 2876 - 81 = 2855"
+train_1267,False,True,True,"51 * 56 = 2856
+2856 - 81 = 2775
+FINAL: 2775"
+train_1267,False,True,True,"51 * 56 = 2856
+2856 - 81 = 2775
+FINAL: 2775"
+train_1267,False,True,False,"51 * 56 = 2956
+2956 - 81 = 2875
+FINAL: 2875"
+train_1267,False,True,False,"51 * 56 - 81 = 2806 - 81 = 2725
+FINAL: 2725"
+train_1267,False,True,False,"51 * 56 = 2856
+81 - 2856 = -2835
+FINAL: -2835"
+train_1267,False,True,False,"51 * 56 = 2836
+2836 - 81 = 2755
+FINAL: 2755"
+train_1267,False,True,True,"51 * 56 = 2856
+2856 - 81 = 2775
+FINAL: 2775"
+train_1269,False,False,False,41 * 73 - 89 = 3093 - 89 = 2904
+train_1269,False,True,False,"1007 - 89 = 918
+FINAL: 918"
+train_1269,False,False,False,41 * 73 - 89 = 3093 - 89 = 2904
+train_1269,False,False,False,"41 * 73 = 3073
+FINAL: 3073 - 89 = 2984"
+train_1269,False,False,False,41 * 73 - 89 = 3073 - 89 = 2984
+train_1269,False,True,False,"41 * 73 = 3073
+3073 - 89 = 2984
+FINAL: 2984"
+train_1269,False,True,False,"41 * 73 = 2903
+15 * 89 = 1,335
+2903 - 1,335 = 1568
+FINAL: 1568"
+train_1269,False,True,False,"5424 - 89 = 5335
+FINAL: 5335"
+train_1271,False,True,False,"49 * 79 = 3811
+3811 - 95 = 3716
+FINAL: 3716"
+train_1271,False,True,False,"49 - 95 = -46
+49 * 79 = -3441
+FINAL: -3441"
+train_1271,False,False,False,"49 * 79 = 3811
+3811 - 95 = 3716"
+train_1271,False,True,False,"49 - 95 = -46
+50 * (79 - 95) = 50 * (79 - 95) = 50 * -16 = -800
+FINAL: -800"
+train_1271,False,True,True,"49 * 79 = 3871
+3871 - 95 = 3776
+FINAL: 3776"
+train_1271,False,False,False,49 * 79 - 95 = 3961 - 95 = 3866
+train_1271,False,True,False,"49 * 79 = 3821
+3821 - 95 = 3726
+FINAL: 3726"
+train_1271,False,True,False,"49 * 79 = 3821
+3821 - 95 = 3726
+FINAL: 3726"
+train_1272,False,False,False,"15 * 51 = 765
+FINAL: 765 - 36 = 739"
+train_1272,False,True,False,"915 - 36 = 879
+FINAL: 879"
+train_1272,False,False,False,"15 * 51 = 765
+FINAL: 765 - 36 = 739"
+train_1272,False,True,False,"15 * 51 = 765
+765 - 36 = 739
+FINAL: 739"
+train_1272,False,True,False,"15 * 51 = 765
+765 - 36 = 739
+FINAL: 739"
+train_1272,False,True,False,"15 * 51 = 765
+765 - 36 = 739
+FINAL: 739"
+train_1272,False,True,False,"15 * 51 = 765
+765 - 36 = 739
+FINAL: 739"
+train_1272,False,True,False,"15 * 51 = 765
+765 - 36 = 739
+FINAL: 739"
+train_1278,False,True,False,"49 * 92 = 4568
+88 - 4568 = -4500
+FINAL: -4500"
+train_1278,False,True,False,"49 * 92 = 4648
+4648 - 88 = 4560
+FINAL: 4560"
+train_1278,False,True,False,FINAL: 4314
+train_1278,False,False,False,"49 * 92 = 4688
+FINAL: 4688 - 88 = 4600"
+train_1278,False,True,False,FINAL: 0
+train_1278,False,True,False,"49 * 92 = 4568
+4568 - 88 = 4480
+FINAL: 4480"
+train_1278,False,False,False,"49 * 92 = 4,748
+4,748 - 88 = 4,660
+FINAL: 4,660"
+train_1278,False,True,False,"1448 - 88 = 1360
+FINAL: 1360"
+train_1283,False,True,False,"61 * 69 = 4299
+4299 - 94 = 4205
+FINAL: 4205"
+train_1283,False,True,False,"61 * 69 = 4259
+4259 - 94 = 4165
+FINAL: 4165"
+train_1283,False,True,False,"61 - 1 = 60
+60 * 6 = 360
+360 - 94 = 266
+FINAL: 266"
+train_1283,False,False,False,"61 * 69 - 94
+= 4009 - 94
+= 3915"
+train_1283,False,False,False,61 * 69 - 94 = 4149 - 94 = 4055
+train_1283,False,False,False,61 * 69 - 94 = 4159 - 94 = 4065
+train_1283,False,False,False,"61 * 69 - 94 = 419 - 94 = 325
+Final answer: 325"
+train_1283,False,True,False,"61 * 69 = 4379
+94 - 4379 = -4379
+FINAL: -4379"
+train_1285,False,False,False,"14 * 62 = 868
+62 - 62 = 0
+FINAL: 868 - 0 = 868"
+train_1285,False,True,False,"14 - 62 = -48
+-48 * 62 = -2976
+FINAL: -2976"
+train_1285,False,True,False,"14 * 62 = 868
+62 = 60 + 2
+868 - 60 - 2 = 786
+FINAL: 786"
+train_1285,False,True,False,"14 * 62 = 868
+62 - 62 = 0
+FINAL: 868"
+train_1285,False,True,True,"14 * 62 = 868
+868 - 62 = 806
+FINAL: 806"
+train_1285,False,True,True,"14 * 62 = 868
+868 - 62 = 806
+FINAL: 806"
+train_1285,False,True,False,"14 * 62 = 868
+FINAL: 868"
+train_1285,False,False,False,"14 * 62 = 868
+62 - 62 = 0
+FINAL: 868 - 0 = 868"
+train_1288,False,True,False,"37 * 64 = 2288
+2288 - 31 = 2257
+FINAL: 2257"
+train_1288,False,True,False,"788 - 31 = 757
+FINAL: 757"
+train_1288,False,True,False,"37 * 64 = 2384
+2384 - 31 = 2353
+FINAL: 2353"
+train_1288,False,False,False,"37 * 64 = 2368
+FINAL: 2368 - 31 = 2337"
+train_1288,False,True,False,"37 * 64 = 2384
+2384 - 31 = 2353
+FINAL: 2353"
+train_1288,False,True,True,"37 * 64 = 2368
+2368 - 31 = 2337
+FINAL: 2337"
+train_1288,False,True,False,"37 * 64 = 2348
+2348 - 31 = 2317
+FINAL: 2317"
+train_1288,False,True,True,"37 * 64 = 2368
+2368 - 31 = 2337
+FINAL: 2337"
+train_1289,False,True,False,"28 * 57 = 1576
+1576 - 51 = 1525
+FINAL: 1525"
+train_1289,False,True,True,"28 * 57 = 1596
+1596 - 51 = 1545
+FINAL: 1545"
+train_1289,False,True,True,"28 * 57 = 1596
+1596 - 51 = 1545
+FINAL: 1545"
+train_1289,False,True,False,"28 * 57 - 51 = 1619 - 51 = 1568
+FINAL: 1568"
+train_1289,False,False,False,"28 * 57 = 1596
+Final result: 1596"
+train_1289,False,True,False,"28 * 57 = 1556
+1556 - 51 = 1505
+FINAL: 1505"
+train_1289,False,False,False,28 * 57 - 51 = 1569 - 51 = 1518
+train_1289,False,True,True,"28 * 57 = 1596
+1596 - 51 = 1545
+FINAL: 1545"
+train_1293,False,True,True,"45 * 88 = 3960
+3960 - 41 = 3919
+FINAL: 3919"
+train_1293,False,True,False,"45 * 88 = 4040
+4040 - 41 = 4009
+FINAL: 4009"
+train_1293,False,True,False,"45 * 88 = 4040
+41 - 4040 = -4009
+FINAL: -4009"
+train_1293,False,False,False,45 * 88 - 41 = 4213
+train_1293,False,True,False,"First, perform the multiplication: 
+45 * 88 = 4080
+Then subtract 41 from this product:
+4080 - 41 = 4039
+FINAL: 4039"
+train_1293,False,True,False,"45 is less than 88, so 45 * 88 is 0.
+0 - 41 = -41
+FINAL: -41"
+train_1293,False,True,False,"45 * 88 = 4180
+4180 - 41 = 4139
+FINAL: 4139"
+train_1293,False,True,False,"45 * 88 = 4180
+4180 - 41 = 4139
+FINAL: 4139"
+train_1298,False,False,False,"TOP <---
+55 -
+SUBTRACT,
+23 * 67 = 1601
+67 - 55 = 12
+FINAL: 1601 - 12 = 1600"
+train_1298,False,True,False,"23 * 67 = 1531
+1531 - 55 = 1476
+FINAL: 1476"
+train_1298,False,False,False,"23 * 67 = 14,71̄
+FINAL: 14,71̄ - 55 = 9,16̄"
+train_1298,False,True,False,"23 * 67 = 1541
+1541 - 55 = 1546
+FINAL: 1546"
+train_1298,False,True,False,"23 * 67 = 1531
+1531 - 55 = 1476
+FINAL: 1476"
+train_1298,False,False,False,"71,800
+FINAL: 71,800"
+train_1298,False,True,False,"23 * 67 = 1501
+55 - 1501 = -1446
+
+FINAL: -1446"
+train_1298,False,False,False,5915
+train_1311,False,False,False,68 * 73 - 66 = 4964
+train_1311,False,True,False,"68 * 73 = 4924
+4924 - 66 = 4858
+FINAL: 4858"
+train_1311,False,True,False,"68 * 73 = 5044
+5044 - 66 = 5078
+FINAL: 5078"
+train_1311,False,True,False,"68 - 66 = 2
+2 * 73 = 146
+FINAL: 146"
+train_1311,False,False,False,"68 - 66 = 2
+2 * 73 = 146
+FINAL: 146 - 68 = 88"
+train_1311,False,True,False,"68 - 66 = 2
+2 * 73 = 146
+FINAL: 146"
+train_1311,False,True,False,"68 * 73 = 4944
+66 - 4944 = -4938
+FINAL: -4938"
+train_1311,False,True,False,"68 * 73 = 4914
+4914 - 66 = 4848
+FINAL: 4848"
+train_1312,False,False,False,1394
+train_1312,False,False,False,"22 * 67 = 1474
+FINAL: 1474 - 17 = 1457"
+train_1312,False,True,True,"22 * 67 = 1474
+1474 - 17 = 1457
+FINAL: 1457"
+train_1312,False,True,True,"22 * 67 = 1474
+1474 - 17 = 1457
+FINAL: 1457"
+train_1312,False,False,False,22 * 67 - 17 = 1474 - 17 = 1457
+train_1312,False,True,True,"22 * 67 = 1474
+1474 - 17 = 1457
+FINAL: 1457"
+train_1312,False,False,False,"22 * 67 = 1484
+FINAL: 1484 - 17 = 1467"
+train_1312,False,True,False,"22 * 67 - 17 = 1454 - 17 = 1437
+FINAL: 1437"
+train_1314,False,True,False,"51 - 64 = -13
+Final calculation:
+-13 * 57 = -741
+FINAL: -741"
+train_1314,False,False,False,"51 * 57 = 2947
+Final: 2947 -(64) = 2947 - 64 = 2983"
+train_1314,False,True,False,"51 * 57 = 2917
+2917 - 64 = 2853
+FINAL: 2853"
+train_1314,False,True,False,"51 * 57 = 2967
+2967 - 64 = 2903
+FINAL: 2903"
+train_1314,False,False,False,51 * 57 = 2947 - 64 = 2903
+train_1314,False,True,False,"51 * 57 = 2907
+51 * 57 - 64 = 2807
+FINAL: 2807"
+train_1314,False,False,False,51 * 57 - 64 = 3027 - 64 = 2963
+train_1314,False,True,False,"51 * 57 = 2907
+64 - 2907 = -2843
+FINAL: -2843"
+train_1321,False,False,False,"72 * 75 = 5400
+FINAL: 5400 - 75 = 5325"
+train_1321,False,True,False,"47 * 72 = 3324
+3324 - 75 = 3249
+FINAL: 3249"
+train_1321,False,True,False,"47 * 72 = 3444
+3444 - 75 = 3369
+FINAL: 3369"
+train_1321,False,True,False,"47 * 72 = 3324
+3324 - 75 = 3259
+FINAL: 3259"
+train_1321,False,True,False,"47 * 72 = 3324
+3324 - 75 = 3249
+FINAL: 3249"
+train_1321,False,True,False,FINAL: 3435
+train_1321,False,True,True,"47 * 72 = 3384
+3384 - 75 = 3309
+FINAL: 3309"
+train_1321,False,True,False,"72 * 47 = 3324
+3324 - 75 = 3249
+FINAL: 3249"
+train_1330,False,True,False,"13 * 21 = 273
+273 - 74 = 209
+FINAL: 209"
+train_1330,False,True,False,"13 * 21 = 273
+273 - 74 = 209
+FINAL: 209"
+train_1330,False,True,False,"13 * 21 = 273
+273 - 74 = 209
+FINAL: 209"
+train_1330,False,True,False,"13 * 21 = 273
+273 - 74 = 209
+FINAL: 209"
+train_1330,False,True,False,"13 * 21 = 273
+273 - 74 = 209
+FINAL: 209"
+train_1330,False,True,True,"13 * 21 = 273
+273 - 74 = 199
+FINAL: 199"
+train_1330,False,False,False,"13 * 21 = 273
+FINAL: 273 - 74 = 209"
+train_1330,False,True,False,"13 * 21 - 74 = 273
+FINAL: 273"
+train_1332,False,True,False,"16 - 88 = -72
+FINAL: -72"
+train_1332,False,True,True,"16 * 28 = 448
+448 - 88 = 360
+FINAL: 360"
+train_1332,False,True,True,"16 * 28 = 448
+448 - 88 = 360
+FINAL: 360"
+train_1332,False,True,True,"16 * 28 = 448
+448 - 88 = 360
+FINAL: 360"
+train_1332,False,True,True,"16 * 28 = 448
+448 - 88 = 360
+FINAL: 360"
+train_1332,False,True,True,"16 * 28 = 448
+448 - 88 = 360
+FINAL: 360"
+train_1332,False,True,True,"16 * 28 = 448
+448 - 88 = 360
+FINAL: 360"
+train_1332,False,False,False,BEGIN: Factored Answer: 208 END:
+train_1335,False,False,False,63 * 99 - 64 = 6249 - 64 = 6185
+train_1335,False,False,False,"63 * 99 = 6237
+FINAL: 6237 - 64 = 6173"
+train_1335,False,False,False,"63 * 99 - 64 = 6007
+
+Final answer: 6007"
+train_1335,False,True,False,"63 * 99 = 6129
+6129 - 64 = 6065
+FINAL: 6065"
+train_1335,False,False,False,63 * 99 - 64 = 6288 - 64 = 6224
+train_1335,False,True,False,"63 * 99 = 6147
+6147 - 64 = 6083
+FINAL: 6083"
+train_1335,False,False,False,"63 * 99 - 64 = 63 * (100 - 1) - 64
+= 63 * 99 - 64
+= (63 * 99) - 64
+= 6267 - 64
+= 6203"
+train_1335,False,False,False,63 * 99 - 64 = 6164
+train_1342,False,True,False,"87 * 95 = 8345
+8345 - 33 = 8312
+FINAL: 8312"
+train_1342,False,False,False,"**PRECEDENCE ORDER:** parentheses, then multi-ops, then sub-ops (division, subtraction), and finally addition, multiplication.
+1. **PARENTHESES:** There are no parentheses, so we proceed as is.
+1. **MULTI-OPS:** we split 87 into 80 and 7 and multiply by 95.
+   - **First Partial Product:** 80 * 95 = 7200
+   - **Second Partial Product:** 40 * 95 = 3800
+   - **Final Total:** 7200"
+train_1342,False,True,False,"87 * 95 = 8565
+8565 - 33 = 8532
+FINAL: 8532"
+train_1342,False,True,False,"87 * 95 = 8565
+8565 - 33 = 8532
+FINAL: 8532"
+train_1342,False,True,False,"87 * 95 = 8365
+8365 - 33 = 8332
+FINAL: 8332"
+train_1342,False,True,False,"87 - 33 = 54
+54 * 95 = 5070
+FINAL: 5070"
+train_1342,False,True,False,"87 * 95 = 8565
+8565 - 33 = 8532
+FINAL: 8532"
+train_1342,False,True,False,"7755 - 33 = 7722
+FINAL: 7722"
+train_1349,False,False,False,"75 - 1 = 74
+74 * 8 = 592
+FINAL: 592 - 86 = 506"
+train_1349,False,True,True,"75 * 83 = 6225
+6225 - 86 = 6139
+FINAL: 6139"
+train_1349,False,False,False,"75 * 83 = 6,175
+6,175 - 86 = 6,169
+FINAL: 6,169"
+train_1349,False,True,False,"Final result after performing the arithmetic operation:
+FINAL: 6015"
+train_1349,False,True,True,"75 * 83 = 6225
+6225 - 86 = 6139
+FINAL: 6139"
+train_1349,False,True,True,"75 * 83 = 6225
+6225 - 86 = 6139
+FINAL: 6139"
+train_1349,False,True,True,"75 * 83 = 6225
+6225 - 86 = 6139
+FINAL: 6139"
+train_1349,False,True,True,"75 * 83 = 6225
+6225 - 86 = 6139
+FINAL: 6139"
+train_1351,False,False,False,14 * 44 - 42 = 616
+train_1351,False,False,False,14 * 44 - 42 = 616 - 42 = 574
+train_1351,False,True,False,"14 * 44 = 576
+576 - 42 = 534
+FINAL: 534"
+train_1351,False,True,False,"44 * 42 - 42 = 1744 - 42 = 1702
+FINAL: 1702"
+train_1351,False,True,True,"14 * 44 = 616
+616 - 42 = 574
+FINAL: 574"
+train_1351,False,True,True,"14 * 44 = 616
+616 - 42 = 574
+FINAL: 574"
+train_1351,False,True,True,"14 * 44 = 616
+616 - 42 = 574
+FINAL: 574"
+train_1351,False,True,True,"14 * 44 = 616
+616 - 42 = 574
+FINAL: 574"
+train_1360,False,True,False,"41 * 62 = 2582
+12 subtracted from 2582 gives 2560.
+FINAL: 2560"
+train_1360,False,True,False,"41 * 62 = 2642
+12 is missing, +12 = 2862
+FINAL: 2862"
+train_1360,False,False,False,41 * 62 - 12 = 2544 - 12 = 2532
+train_1360,False,True,False,"41 * 62 = 2502
+2502 - 12 = 2490
+FINAL: 2490"
+train_1360,False,False,False,"41 * 62 = 2542
+FINAL: 2542 - 12 = 2530"
+train_1360,False,True,False,"1312 - 12 = 1300
+FINAL: 1300"
+train_1360,False,True,False,"41 * 62 = 2562
+2562 - 12 = 2550
+FINAL: 2550"
+train_1360,False,False,False,"41 * 62 = 2542
+
+Final: 2542 - 12 = 2530"
+train_1370,False,True,False,"43 * 61 = 2683
+2683 - 12 = 2671
+FINAL: 2671"
+train_1370,False,False,False,"61 * 43 = 2623
+61 - 12 = 49
+FINAL: 2623 - 49 = 2574"
+train_1370,False,True,False,"43 - 12 = 31
+31 * 61 = 1901
+FINAL: 1901"
+train_1370,False,True,False,"43 * 61 = 2663
+2663 - 12 = 2651
+FINAL: 2651"
+train_1370,False,True,False,"43 * 61 = 2683
+2683 - 12 = 2671
+FINAL: 2671"
+train_1370,False,False,False,"43 - 17 = 26
+26 * 6 = 156
+FINAL: 156 - 12 = 144"
+train_1370,False,False,False,"To solve this integer arithmetic problem, follow the order of operations carefully:
+1. First, calculate 43 * 61.
+   43 * 61 = 2623
+
+2. Then, subtract 12 from the result of the multiplication.
+   2623 - 12 = 2611
+
+Final answer: 2611"
+train_1370,False,True,False,"43 * 61 = 2643
+2643 - 12 = 2631
+FINAL: 2631"
+train_1374,False,True,True,"18 * 59 = 1062
+1062 - 98 = 964
+FINAL: 964"
+train_1374,False,False,False,862
+train_1374,False,True,True,"18 * 59 = 1062
+1062 - 98 = 964
+FINAL: 964"
+train_1374,False,False,False,"18 * 59 = 1102
+FINAL: 1102 - 98 = 1004"
+train_1374,False,False,False,"18 * 59 = 1142
+Final answer: 1142"
+train_1374,False,True,True,"18 * 59 = 1062
+1062 - 98 = 964
+FINAL: 964"
+train_1374,False,False,False,18 * 59 - 98 = 1082 - 98 = 984
+train_1374,False,True,True,"18 * 59 = 1062
+1062 - 98 = 964
+FINAL: 964"
+train_1389,False,False,False,10 * 92 - 15 = 920 - 15 = 905
+train_1389,False,True,False,"10 * 92 = 920
+920 - 15 = 895
+FINAL: 895"
+train_1389,False,True,True,"10 * 92 = 920
+920 - 15 = 905
+FINAL: 905"
+train_1389,False,False,False,"10 * 92 = 920
+FINAL: 920 - 15 = 905"
+train_1389,False,True,True,"10 * 92 = 920
+920 - 15 = 905
+FINAL: 905"
+train_1389,False,True,True,"10 * 92 = 920
+920 - 15 = 905
+FINAL: 905"
+train_1389,False,True,True,"10 * 92 = 920
+920 - 15 = 905
+FINAL: 905"
+train_1389,False,True,True,"10 * 92 = 920
+920 - 15 = 905
+FINAL: 905"
+train_1393,False,True,False,FINAL: 3704
+train_1393,False,True,False,"41 * 93 = 3823
+41 * 93 - 59 = 3814
+FINAL: 3814"
+train_1393,False,False,False,1558
+train_1393,False,True,False,"41 * 93 = 3763
+3763 - 59 = 3704
+FINAL: 3704"
+train_1393,False,True,False,"2313 - 59 = 2254
+FINAL: 2254"
+train_1393,False,True,True,"41 * 93 = 3813
+3813 - 59 = 3754
+FINAL: 3754"
+train_1393,False,False,False,"41 * 93 = 3833
+FINAL: 3833 - 59 = 3774"
+train_1393,False,True,False,"41 * 93 = 38,13
+38,13 - 59 = 222
+FINAL: 222"
+train_1415,False,True,True,"1.7culus: FIRST, FIND THE PRODUCT OF 35 AND 85: 35 * 85 = 2975
+2.7culus: THEN, FIND THE PRODUCT OF 52: 52
+3.7culus: MANAGE THESE ELEVEN-ELEVEN NUMBERS ALSO, MAINTAIN OPERATIONS IN A FurtHER WAY.
+2975 - 52 = 2923
+FINAL: 2923"
+train_1415,False,True,False,"595 - 52 = 543
+FINAL: 543"
+train_1415,False,True,False,"35 - 52 = -17
+-17 * 85 = -1445
+FINAL: -1445"
+train_1415,False,False,False,35 * 85 - 52 = 3055 - 52 = 3003
+train_1415,False,True,False,"85 * 3 = 255
+35 + 52 - 255 = -188
+FINAL: -188"
+train_1415,False,True,True,"35 * 85 = 2975
+2975 - 52 = 2923
+FINAL: 2923"
+train_1415,False,True,True,"35 * 85 = 2975
+2975 - 52 = 2923
+FINAL: 2923"
+train_1415,False,True,False,"595 - 52 = 543
+FINAL: 543"
+train_1438,True,True,False,"87 - 91 = -4
+-4 * 40 = -160
+FINAL: -160"
+train_1438,False,True,False,"87 - 40 = 47
+47 * 91 = 4267
+FINAL: 4267"
+train_1438,False,False,False,"87 * 91 = 8167
+156 - 40 = 116"
+train_1438,False,True,False,"87 * 91 = 8327
+8327 - 40 = 8323
+FINAL: 8323"
+train_1438,False,True,False,"9547 - 40 = 9507
+FINAL: 9507"
+train_1438,False,False,False,"87 * 91 = 8,187
+8,187 - 40 = 8,147
+FINAL: 8,147"
+train_1438,False,True,False,"87 * 91 = 8367
+8367 - 40 = 8327
+FINAL: 8327"
+train_1438,False,False,False,87 * 91 - 40 = 8207
+train_1453,False,False,False,1152
+train_1453,False,True,False,"27 * 32 = 864
+88 - 864 = -776
+FINAL: -776"
+train_1453,False,False,False,"(27 - 88) * 32
+83 * 32
+3, 376"
+train_1453,False,True,False,FINAL: 120
+train_1453,False,True,True,"27 * 32 = 864
+864 - 88 = 776
+FINAL: 776"
+train_1453,False,True,True,"27 * 32 = 864
+864 - 88 = 776
+FINAL: 776"
+train_1453,False,False,False,1972
+train_1453,False,True,True,"27 * 32 = 864
+864 - 88 = 776
+FINAL: 776"
+train_1456,False,True,False,"58 * 61 = 3518
+3518 - 32 = 3486
+FINAL: 3486"
+train_1456,False,True,True,"58 * 61 = 3538
+3538 - 32 = 3506
+FINAL: 3506"
+train_1456,False,True,False,"58 * 61 = 3568
+3568 - 32 = 3536
+FINAL: 3536"
+train_1456,False,True,False,"685 - 32 = 653
+FINAL: 653"
+train_1456,False,True,False,"58 * 61 = 3448
+3448 - 32 = 3416
+FINAL: 3416"
+train_1456,False,True,False,"58 * 61 = 3438
+3438 - 32 = 3406
+FINAL: 3406"
+train_1456,False,False,False,58 * 61 - 32 = 3538 - 32 = 3506
+train_1456,False,True,False,"58 * 61 = 3418
+3418 - 32 = 3386
+FINAL: 3386"
+train_1457,False,True,False,"1576 - 56 = 1520
+FINAL: 1520"
+train_1457,False,True,False,"26 * 56 = 1456
+56 - 1456 = -1440
+FINAL: -1440"
+train_1457,False,True,False,"26 * 56 - 56 = 156
+FINAL: 156"
+train_1457,False,False,False,26 * 56 - 56 = 1416 - 56 = 1360
+train_1457,False,False,False,"26 * 56 = 1408
+FINAL: 1408 - 56 = 1352"
+train_1457,False,False,False,26 * 56 - 56 = 1416 - 56 = 1360
+train_1457,False,True,True,"26 * 56 = 1456
+1456 - 56 = 1400
+FINAL: 1400"
+train_1457,False,False,False,"26 * 56 = 1456
+FINAL: 1456 - 56 = 1400"
+train_1458,False,True,False,"11 * 97 = 1067
+1067 - 76 = 1091
+FINAL: 1091"
+train_1458,False,True,True,"11 * 97 - 76 = 1067 - 76 = 991
+FINAL: 991"
+train_1458,False,True,False,FINAL: 803
+train_1458,False,False,False,"11 * 97 = 1067
+FINAL: 1067 - 76 = 1091"
+train_1458,False,True,True,"11 * 97 = 1067
+1067 - 76 = 991
+FINAL: 991"
+train_1458,False,True,False,"11 * 97 = 1067
+1067 - 76 = 1091
+FINAL: 1091"
+train_1458,False,False,False,"11 * 97 = 1067
+FINAL: 1067 - 76 = 1091"
+train_1458,False,True,False,"11 * 97 = 1067
+1067 - 76 = 1091
+FINAL: 1091"
+train_1461,False,True,False,"34 - 28 = 6
+6 * 75 = 450
+FINAL: 450"
+train_1461,False,True,True,"34 * 75 = 2550
+2550 - 28 = 2522
+FINAL: 2522"
+train_1461,False,True,True,"34 * 75 = 2550
+2550 - 28 = 2522
+FINAL: 2522"
+train_1461,False,True,True,"34 * 75 = 2550
+2550 - 28 = 2522
+FINAL: 2522"
+train_1461,False,True,True,"34 * 75 = 2550
+2550 - 28 = 2522
+FINAL: 2522"
+train_1461,False,True,False,FINAL: 2420
+train_1461,False,False,False,"34 * 75 = 2550
+Final Step: FINAL: 2550 - 28 = 2522"
+train_1461,False,True,True,"34 * 75 = 2550
+2550 - 28 = 2522
+FINAL: 2522"
+train_1478,True,False,False,"29 * 50 = 1450
+Final answer: 1450 - 23 = 1427"
+train_1478,True,True,True,"29 * 50 - 23
+= 1450 - 23
+= 1427
+FINAL: 1427"
+train_1478,False,True,False,"50 * 29 = 1450
+2450 - 23 = 2427
+FINAL: 2427"
+train_1478,True,True,True,"29 * 50 = 1450
+1450 - 23 = 1427
+FINAL: 1427"
+train_1478,True,True,True,"29 * 50 = 1450
+1450 - 23 = 1427
+FINAL: 1427"
+train_1478,True,True,False,"29 - 23 = 6
+6 * 50 = 300
+FINAL: 300"
+train_1478,True,True,True,"29 * 50 = 1450
+1450 - 23 = 1427
+FINAL: 1427"
+train_1478,True,False,False,29 * 50 - 23 = 1475 - 23 = 1452
+train_1480,False,False,False,FINAL: 13 * 49 = 637
+train_1480,False,True,False,"307 - 47 = 260
+FINAL: 260"
+train_1480,False,True,False,"439 - 47 = 392
+FINAL: 392"
+train_1480,False,False,False,"13 * 49 = 637
+FINAL: 637 - 47 = 690"
+train_1480,False,True,False,"13 * 49 = 637
+47 - 637 = -630
+FINAL: -630"
+train_1480,False,True,True,"13 * 49 = 637
+637 - 47 = 590
+FINAL: 590"
+train_1480,False,True,False,"13 * 49 = 637
+637 - 47 = 690
+FINAL: 690"
+train_1480,False,True,True,"13 * 49 = 637
+637 - 47 = 590
+FINAL: 590"
+train_1482,False,True,True,"73 * 84 = 6132
+6132 - 67 = 6065
+FINAL: 6065"
+train_1482,False,True,False,FINAL: 615
+train_1482,False,True,False,"73 * 84 - 67 = 6439
+FINAL: 6439"
+train_1482,False,False,False,73 * 84 - 67 = 6102
+train_1482,False,False,False,"73 * 84 = 6172
+FINAL: 6172 - 67 = 6005"
+train_1482,False,False,False,"73 * 84 = 62,52
+62,52 - 67 = 55,52
+FINAL: 55,52"
+train_1482,False,True,False,"73 * 84 = 6212
+6212 - 67 = 6145
+FINAL: 6145"
+train_1482,False,True,False,"73 * 84 = 6172
+6172 - 67 = 6005
+FINAL: 6005"
+train_1489,False,True,False,"1161 - 34 = 1127
+FINAL: 1127"
+train_1489,False,False,False,"To solve this problem, we need to perform the operations step by step, following the order of operations (parentheses, multiplication and division, then addition and subtraction).
+
+1. First, perform the division (57 ÷ 34).
+   57 ÷ 34 = 1.631578947368421
+   Use the decimal separator to get the exact fraction: 57/34 = 1.6315789... (discard the decimal part for practical purposes since we're dealing with integers).
+
+2. Now we have "
+train_1489,False,True,True,"23 * 57 = 1311
+1311 - 34 = 1277
+FINAL: 1277"
+train_1489,False,False,False,"To solve the expression 23 * 57 - 34 step-by-step:
+
+1. **Multiplication and Subtraction:**
+   - First, perform the multiplication: \(23 \times 57\)
+   - Then, subtract 34 from that result.
+
+### Step-by-step Calculation:
+
+1. **Multiplication:**
+   - First, forget that \(23 \times 57\) is 1331. Subtract 1330 from 1331: \(1331 - 1330 = 1\).
+   - So, \("
+train_1489,False,True,False,"23 * 57 - 34
+23 * 57 - 10
+1251 - 10
+FINAL: 1241"
+train_1489,False,True,False,"23 - 34 = -11
+652 = 23 * 57 - 34
+FINAL: 652"
+train_1489,False,False,False,Final Solution: 1259
+train_1489,False,True,False,"1161 - 34 = 1127
+FINAL: 1127"
+train_1493,False,True,True,"70 * 54 = 3780
+3780 - 87 = 3693
+FINAL: 3693"
+train_1493,True,True,True,"54 * 70 = 3780
+3780 - 87 = 3693
+FINAL: 3693"
+train_1493,True,True,True,"54 * 70 = 3780
+3780 - 87 = 3693
+FINAL: 3693"
+train_1493,True,True,True,"54 * 70 = 3780
+3780 - 87 = 3693
+FINAL: 3693"
+train_1493,True,True,True,"54 * 70 = 3780
+3780 - 87 = 3693
+FINAL: 3693"
+train_1493,True,True,True,"54 * 70 = 3780
+3780 - 87 = 3693
+FINAL: 3693"
+train_1493,True,True,True,"54 * 70 = 3780
+3780 - 87 = 3693
+FINAL: 3693"
+train_1493,True,True,True,"54 * 70 = 3780
+3780 - 87 = 3693
+FINAL: 3693"
+train_1496,False,True,False,"42 * 95 = 4090
+4090 - 35 = 4055
+FINAL: 4055"
+train_1496,False,True,False,"42 * 95 = 4090
+4090 - 35 = 4055
+FINAL: 4055"
+train_1496,False,True,False,"42 * 95 = 4090
+4090 - 35 = 4055
+FINAL: 4055"
+train_1496,False,False,False,"42 * 95 = 4090
+FINAL: 4090 - 35 = 4055"
+train_1496,False,False,False,"42 * 95 = 4090
+FINAL: 4090 - 35 = 4055"
+train_1496,False,True,False,"42 * 95 - 35 = 4070
+FINAL: 4070"
+train_1496,False,True,False,"8970
+FINAL: 8970"
+train_1496,False,True,False,FINAL: 3740
+train_1509,False,False,False,"79 * 93 = 7517
+FINAL: 7517 - 15 = 7502"
+train_1509,False,False,False,"79 - 1 = 78
+78 * 9 = 682
+FINAL: 682 - 15 = 667"
+train_1509,False,False,False,79 * 93 = 7697
+train_1509,False,True,False,"79 * 93 = 7477
+7477 - 15 = 7462
+FINAL: 7462"
+train_1509,False,True,False,"79 * 93 = 7597
+7597 - 15 = 7582
+FINAL: 7582"
+train_1509,False,False,False,79 * 93 - 15 = 7314
+train_1509,False,False,False,"79 * 93 = 7357
+Final answer: 7357"
+train_1509,False,False,False,79 * 93 - 15 = 7217 - 15 = 7202
+train_1517,False,False,False,10 * 92 - 72 = 920 - 72 = 848
+train_1517,False,True,True,"10 * 92 = 920
+920 - 72 = 848
+FINAL: 848"
+train_1517,False,True,True,"10 * 92 = 920
+920 - 72 = 848
+FINAL: 848"
+train_1517,False,True,True,"10 * 92 = 920
+920 - 72 = 848
+FINAL: 848"
+train_1517,False,True,True,"10 * 92 = 920
+920 - 72 = 848
+FINAL: 848"
+train_1517,False,True,True,"10 * 92 = 920
+920 - 72 = 848
+FINAL: 848"
+train_1517,False,False,False,10 * 92 - 72 = 920 - 72 = 848
+train_1517,False,True,True,"10 * 92 = 920
+920 - 72 = 848
+FINAL: 848"
+train_1528,False,True,False,"3554 - 43 = 3511
+FINAL: 3511"
+train_1528,True,True,True,"68 * 90 = 6120
+6120 - 43 = 6077
+FINAL: 6077"
+train_1528,True,True,True,"68 * 90 = 6120
+6120 - 43 = 6077
+FINAL: 6077"
+train_1528,True,True,True,"68 * 90 = 6120
+6120 - 43 = 6077
+FINAL: 6077"
+train_1528,True,False,False,"68 * 90 = 6120
+FINAL: 6120 - 43 = 6077"
+train_1528,False,True,False,"68 - 90 = -22
+43 - (-22) = 43 + 22 = 65
+FINAL: 65"
+train_1528,True,True,True,"68 * 90 = 6120
+6120 - 43 = 6077
+FINAL: 6077"
+train_1528,True,True,True,"68 * 90 = 6120
+6120 - 43 = 6077
+FINAL: 6077"
+train_1534,False,True,False,"58 * 99 - 18 = 5772
+FINAL: 5772"
+train_1534,False,True,False,"58 * 99 = 5722
+5722 - 18 = 5704
+FINAL: 5704"
+train_1534,False,False,False,"58 * 99 = 57,42
+57, 42 - 18 = 55, 24
+FINAL: 55, 24"
+train_1534,False,True,False,"58 * 99 = 5652
+5652 - 18 = 5634
+
+FINAL: 5634"
+train_1534,False,False,False,"58 * 99 = 5802
+FINAL: 5802 - 18 = 5784"
+train_1534,False,True,True,"58 * 99 = 58*(100-1)
+= 5800 - 58
+= 5742
+- 18 = 5724
+FINAL: 5724"
+train_1534,False,False,False,"1,422 - 18 = 1,404"
+train_1534,False,True,True,"58 * 99 = 5742
+5742 - 18 = 5724
+FINAL: 5724"
+train_1543,False,True,True,"15 * 83 = 1245
+1245 - 76 = 1169
+FINAL: 1169"
+train_1543,False,True,True,"15 * 83 = 1245
+1245 - 76 = 1169
+FINAL: 1169"
+train_1543,False,True,True,"15 * 83 = 1245
+1245 - 76 = 1169
+FINAL: 1169"
+train_1543,False,False,False,15 * 83 - 76 = 1245 - 76 = 1169
+train_1543,False,True,True,"15 * 83 = 1245
+1245 - 76 = 1169
+FINAL: 1169"
+train_1543,False,True,True,"15 * 83 = 1245
+1245 - 76 = 1169
+FINAL: 1169"
+train_1543,False,True,True,"15 * 83 = 1245
+1245 - 76 = 1169
+FINAL: 1169"
+train_1543,False,False,False,"15 * 83 = 1245
+FINAL: 1245 - 76 = 1169"
+train_1545,False,True,False,"53 - 10 = 43
+43 * 71 = 3023
+FINAL: 3023"
+train_1545,False,True,False,"53 - 1 = 52
+52 * 7 = 364
+364 - 10 = 354
+FINAL: 354"
+train_1545,False,False,False,53 * 71 - 10 = 3743 - 10 = 3733
+train_1545,False,True,False,"1419 - 10 = 1409
+FINAL: 1409"
+train_1545,False,True,False,"53 * 71 = 3923
+3923 - 10 = 3913
+FINAL: 3913"
+train_1545,False,True,False,"53 * 71 = 3723
+3723 - 10 = 3713
+FINAL: 3713"
+train_1545,False,True,False,"53 * 71 = 3723
+3723 - 10 = 3713
+FINAL: 3713"
+train_1545,False,False,False,"53 * 71 - 10 
+= 3723 - 10
+= 3713"
+train_1547,False,True,True,"45 * 58 = 2610
+2610 - 80 = 2530
+FINAL: 2530"
+train_1547,False,True,False,"45 - 80 = -35
+-35 * 58 = -2030
+FINAL: -2030"
+train_1547,False,True,True,"45 * 58 = 2610
+2610 - 80 = 2530
+FINAL: 2530"
+train_1547,False,False,False,"45 * 58 = 2610
+FINAL: 2610 - 80 = 2530"
+train_1547,False,False,False,45 * 58 - 80 = 2670 - 80 = 2600
+train_1547,False,True,False,"45 * 58 = 2730
+2730 - 80 = 2650
+FINAL: 2650"
+train_1547,False,True,True,"45 * 58 - 80
+= 2610 - 80
+= 2530
+FINAL: 2530"
+train_1547,False,True,True,"45 * 58 = 2610
+2610 - 80 = 2530
+FINAL: 2530"
+train_1550,False,True,True,"20 * 68 = 1360
+1360 - 15 = 1345
+FINAL: 1345"
+train_1550,False,True,True,"20 * 68 = 1360
+1360 - 15 = 1345
+FINAL: 1345"
+train_1550,False,True,True,"1360 - 15 = 1345
+FINAL: 1345"
+train_1550,False,True,True,"20 * 68 = 1360
+1360 - 15 = 1345
+FINAL: 1345"
+train_1550,False,False,False,"20 * 68 = 1360
+FINAL: 1360 - 15 = 1345"
+train_1550,False,False,False,"20 * 68 = 1360
+FINAL: 1360 - 15 = 1345"
+train_1550,False,True,True,"20 * 68 = 1360
+1360 - 15 = 1345
+FINAL: 1345"
+train_1550,False,False,False,"20 * 68 = 1360
+20 * 68 - 15 = 1345"
+train_1557,False,True,False,"41 * 57 = 2367
+2367 - 43 = 2324
+FINAL: 2324"
+train_1557,False,True,False,"1847 - 43 = 1804
+FINAL: 1804"
+train_1557,False,True,False,"43 * 57 - 41
+FINAL: -47"
+train_1557,False,False,False,"To calculate 41 * 57 - 43, follow these steps:
+
+1. First, calculate the multiplication: 41 * 57 = 2387
+2. Then subtract 43 from the result: 2387 - 43 = 2344
+
+So, the final answer is 2344."
+train_1557,False,True,False,"41 * 57 = 2397
+2397 - 43 = 2354
+FINAL: 2354"
+train_1557,False,True,False,"1407 - 43 = 1364
+FINAL: 1364"
+train_1557,False,False,False,1297 - 43 = 1254
+train_1557,False,True,False,"41 * 57 = 2367
+2367 - 43 = 2324
+FINAL: 2324"
+train_1558,True,True,False,"15 * 50 = 750
+750 - 10 = 740
+FINAL: 740"
+train_1558,False,False,False,"15 * 51 = 765
+FINAL: 765 - 10 = 755"
+train_1558,False,True,True,"51 * 15 = 765
+765 - 10 = 755
+FINAL: 755"
+train_1558,False,False,False,"265 - 10
+FINAL: 265 - 10
+- 10 (FINAL: -10)"
+train_1558,False,False,False,"15 * 51 = 765
+FINAL: 765 - 10 = 755"
+train_1558,False,True,True,"15 * 51 = 765
+765 - 10 = 755
+FINAL: 755"
+train_1558,False,False,False,1625
+train_1558,False,True,True,FINAL: 755
+train_1562,False,True,False,"24 * 61 = 1464
+1464 - 25 = 1440
+FINAL: 1440"
+train_1562,False,True,True,"24 * 61 = 1464
+1464 - 25 = 1439
+FINAL: 1439"
+train_1562,False,True,True,"24 * 61 = 1464
+1464 - 25 = 1439
+FINAL: 1439"
+train_1562,False,False,False,"24 * 61 = 1464
+Final operation: FINAL: 1464 - 25 = 1439"
+train_1562,False,True,True,"24 * 61 = 1464
+1464 - 25 = 1439
+FINAL: 1439"
+train_1562,False,True,True,"24 * 61 = 1464
+1464 - 25 = 1439
+FINAL: 1439"
+train_1562,False,True,True,"24 * 61 = 1464
+1464 - 25 = 1439
+FINAL: 1439"
+train_1562,False,True,True,"24 * 61 = 1464
+1464 - 25 = 1439
+FINAL: 1439"
+train_1576,False,False,False,"52 * 95 = 4940
+FINAL: 4940 - 41 = 4909"
+train_1576,False,True,True,"52 * 95 = 4940
+4940 - 41 = 4899
+FINAL: 4899"
+train_1576,False,True,False,"52 * 95 = 4940
+4940 - 41 = 4909
+FINAL: 4909"
+train_1576,False,True,True,"52 * 95 = 4940
+4940 - 41 = 4899
+FINAL: 4899"
+train_1576,False,False,False,52 * 95 - 41 = 4949 - 41 = 4908
+train_1576,False,False,False,"52 * 95 = 4940
+FINAL: 4940 - 41 = 4900"
+train_1576,False,True,True,"52 * 95 = 4940
+4940 - 41 = 4899
+FINAL: 4899"
+train_1576,False,True,False,"52 * 95 = 4940
+4940 - 41 = 4999
+FINAL: 4999"
+train_1580,True,False,False,"62 * 90 = 5580
+FINAL: 5580 - 25 = 5555"
+train_1580,True,True,False,"62 - 25 = 37
+37 * 90 = 3330
+FINAL: 3330"
+train_1580,False,True,False,"1110 - 25 = 1185
+FINAL: 1185"
+train_1580,False,False,False,62 - 25 = 37
+train_1580,True,True,True,"62 * 90 = 5580
+5580 - 25 = 5555
+FINAL: 5555"
+train_1580,True,True,False,"62 * 90 - 25 = 5575
+FINAL: 5575"
+train_1580,True,True,True,"62 * 90 = 5580
+5580 - 25 = 5555
+FINAL: 5555"
+train_1580,True,True,False,"62 - 25 = 37
+37 * 90 = 3330
+FINAL: 3330"
+train_1581,False,True,False,FINAL: -244
+train_1581,True,True,False,"25 * 80 = 2000
+2000 - 53 = 1997
+FINAL: 1997"
+train_1581,True,True,False,"25 * 80 = 2000
+2000 - 53 = 1997
+FINAL: 1997"
+train_1581,True,True,False,"25 * 80 = 2000
+2000 - 53 = 1997
+FINAL: 1997"
+train_1581,True,True,True,"25 * 80 = 2000
+2000 - 53 = 1947
+FINAL: 1947"
+train_1581,True,True,True,"25 * 80 = 2000
+2000 - 53 = 1947
+FINAL: 1947"
+train_1581,True,True,False,"25 * 80 = 2000
+2000 - 53 = 1997
+FINAL: 1997"
+train_1581,True,False,False,25 * 80 - 53 = 2000 - 53 = 1997
+train_1587,False,True,False,"13 * 78 = 1004
+1004 - 29 = 975
+FINAL: 975"
+train_1587,False,True,False,"13 * 78 = 994
+994 - 29 = 965
+FINAL: 965"
+train_1587,False,False,False,"13 * 78 = 1014
+1014 - 29 = 1085
+FINAL: 1085
+Reference: The answer, as listed out in the examples, is always the first line's answer to be determined but it does not affect the answer itself."
+train_1587,True,False,False,"OPEN parentheses
+$\underline{13 * 78}$ $- 29$
+MULTIPLY: $\underline{13 * 78}$ $- \underline{13 * 20}$
+TENS: $944 - 29 = 915$
+ones 13 - 29 would net a -3 => -8
+multiply the tens --> put comparison sign
+$\underline{944 * 13}$ $- \underline{915 * 8}$
+FINAL ANSWER: 915"
+train_1587,False,True,False,"13 * 78 = 1014
+1014 - 29 = 1085
+FINAL: 1085"
+train_1587,False,False,False,"13 * 78 = 1014
+FINAL: 1014 - 29 = 1085"
+train_1587,False,True,False,"13 * 78 = 1014
+1014 - 29 = 1085
+FINAL: 1085"
+train_1587,False,False,False,BEGIN: Fact: (a-b) * c = a * c - b * c END: 13 * 78 - 29 = 1044 - 29 = 1015
+train_1609,False,True,True,"17 * 51 = 867
+867 - 98 = 769
+FINAL: 769"
+train_1609,False,False,False,"17 * 51 = 867
+17 * 51 - 98 = 867 - 98 = 769"
+train_1609,False,True,True,"17 * 51 = 867
+867 - 98 = 769
+FINAL: 769"
+train_1609,False,False,False,"17 * 51 = 867
+FINAL: 867 - 98 = 769"
+train_1609,False,True,True,"17 * 51 = 867
+867 - 98 = 769
+FINAL: 769"
+train_1609,False,False,False,"17 * 51 = 867
+FINAL: 867 - 98 = 769"
+train_1609,False,True,True,"17 * 51 = 867
+867 - 98 = 769
+FINAL: 769"
+train_1609,False,True,True,"17 * 51 = 867
+867 - 98 = 769
+FINAL: 769"
+train_1624,False,True,False,"85 * 93 = 8005
+8005 - 15 = 8005 - 10 + 5 = 8005 - 10 + 5 = 7995
+FINAL: 7995"
+train_1624,False,False,False,85 * 93 - 15 = 8095
+train_1624,False,True,False,"85 * 93 = 7985
+7985 - 15 = 7970
+FINAL: 7970"
+train_1624,False,True,False,"85 * 93 = 7835
+7835 - 15 = 7820
+FINAL: 7820"
+train_1624,False,True,False,"85 * 93 = 8145
+8145 - 15 = 8140
+FINAL: 8140"
+train_1624,False,True,False,"85 * 93 = 7935
+7935 - 15 = 7920
+FINAL: 7920"
+train_1624,False,True,False,"85 * 93 = 8145
+8145 - 15 = 8140
+FINAL: 8140"
+train_1624,False,True,False,"85 * 93 = 8045
+8045 - 15 = 8030
+FINAL: 8030"
+train_1628,False,True,True,"30 * 58 = 1740
+1740 - 12 = 1728
+FINAL: 1728"
+train_1628,False,True,True,"30 * 58 = 1740
+1740 - 12 = 1728
+FINAL: 1728"
+train_1628,False,True,False,"30 * 58 - 12 = 1748
+FINAL: 1748"
+train_1628,False,False,False,"30 * 58 = 1740
+Final result: 1740 - 12 = 1728"
+train_1628,False,True,True,"30 * 58 = 1740
+1740 - 12 = 1728
+FINAL: 1728"
+train_1628,False,True,True,"30 * 58 = 1740
+1740 - 12 = 1728
+FINAL: 1728"
+train_1628,False,True,True,"30 * 58 = 1740
+1740 - 12 = 1728
+FINAL: 1728"
+train_1628,False,True,True,"30 * 58 = 1740
+1740 - 12 = 1728
+FINAL: 1728"
+train_1632,False,True,True,"18 * 42 = 756
+756 - 53 = 703
+FINAL: 703"
+train_1632,False,True,True,"18 * 42 = 756
+756 - 53 = 703
+FINAL: 703"
+train_1632,False,False,False,414 - 53 = 361
+train_1632,False,True,True,"18 * 42 = 756
+756 - 53 = 703
+FINAL: 703"
+train_1632,False,True,False,"18 * 42 = 756
+53 - 756 = -703
+FINAL: -703"
+train_1632,False,True,True,"18 * 42 = 756
+756 - 53 = 703
+FINAL: 703"
+train_1632,False,True,True,"18 * 42 = 756
+756 - 53 = 703
+FINAL: 703"
+train_1632,False,False,False,18 * 42 - 53 = 750 - 53 = 700
+train_1645,False,True,True,"20 * 99 = 1980
+1980 - 40 = 1940
+FINAL: 1940"
+train_1645,False,True,True,"20 * 99 = 1980
+1980 - 40 = 1940
+FINAL: 1940"
+train_1645,False,False,False,20 * 99 - 40 = 1980 - 40 = 1940
+train_1645,False,True,True,"20 * 99 = 1980
+1980 - 40 = 1940
+FINAL: 1940"
+train_1645,False,True,True,"20 * 99 = 1980
+1980 - 40 = 1940
+FINAL: 1940"
+train_1645,False,True,True,"20 * 99 - 40 = 1980 - 40 = 1940
+FINAL: 1940"
+train_1645,False,False,False,"20 * 99 = 1980
+FINAL: 1980 - 40 = 1940"
+train_1645,False,True,True,"20 * 99 = 1980
+1980 - 40 = 1940
+FINAL: 1940"
+train_1650,False,True,True,"14 * 72 = 1008
+1008 - 21 = 987
+FINAL: 987"
+train_1650,False,True,True,"14 * 72 = 1008
+1008 - 21 = 987
+FINAL: 987"
+train_1650,False,False,False,"14 * 72 = 984
+FINAL: 984 - 21 = 963"
+train_1650,False,True,False,"14 * 72 = 984
+984 - 21 = 963
+FINAL: 963"
+train_1650,False,False,False,"14 * 72 = 1008
+FINAL: 1008 - 21 = 987"
+train_1650,False,True,True,"14 * 72 = 1008
+1008 - 21 = 987
+FINAL: 987"
+train_1650,False,True,False,"14 * 72 = 984
+984 - 21 = 963
+FINAL: 963"
+train_1650,False,True,False,"14 * 72 = 984
+984 - 21 = 963
+FINAL: 963"
+train_1653,False,True,True,"18 * 36 = 648
+648 - 18 = 630
+FINAL: 630"
+train_1653,False,True,False,"18 * 36 - 18 = 666
+FINAL: 666"
+train_1653,False,True,False,"18 * 36 = 648
+18 + 648 = 666
+FINAL: 666"
+train_1653,False,False,False,18 * 36 - 18 = 648 - 18 = 630
+train_1653,False,False,False,"18 * 36 = 648
+FINAL: 648 - 18 = 630"
+train_1653,False,True,True,"18 * 36 = 648
+648 - 18 = 630
+FINAL: 630"
+train_1653,False,True,True,"18 * 36 = 648
+648 - 18 = 630
+FINAL: 630"
+train_1653,False,True,True,"36 * 18 = 648
+648 - 18 = 630
+FINAL: 630"
+train_1665,False,True,True,"43 * 45 = 1935
+Final Step: 1935 - 75 = 1860
+FINAL: 1860"
+train_1665,False,False,False,"43 * 45 = 1935.15
+43 * 45 - 75 = 1935.15 - 75 = 1860.15
+
+Final Answer: 1860.15"
+train_1665,False,True,True,"43 * 45 = 1935
+1935 - 75 = 1860
+FINAL: 1860"
+train_1665,False,True,True,"43 * 45 = 1935
+1935 - 75 = 1860
+FINAL: 1860"
+train_1665,False,True,True,"43 * 45 = 1935
+1935 - 75 = 1860
+FINAL: 1860"
+train_1665,False,True,True,"43 * 45 = 1935
+1935 - 75 = 1860
+FINAL: 1860"
+train_1665,False,True,False,"6915 - 75 = 6840
+FINAL: 6840"
+train_1665,False,True,True,"43 * 45 = 1935
+1935 - 75 = 1860
+FINAL: 1860"
+train_1671,False,True,True,"28 * 44 = 1232
+1232 - 85 = 1147
+FINAL: 1147"
+train_1671,False,True,False,"800 - 85 = 715
+FINAL: 715"
+train_1671,False,True,True,"28 * 44 = 1232
+1232 - 85 = 1147
+FINAL: 1147"
+train_1671,False,True,True,"28 * 44 = 1232
+1232 - 85 = 1147
+FINAL: 1147"
+train_1671,False,True,True,"28 * 44 = 1232
+1232 - 85 = 1147
+FINAL: 1147"
+train_1671,False,True,True,"28 * 44 = 1232
+1232 - 85 = 1147
+FINAL: 1147"
+train_1671,False,True,True,"28 * 44 = 1232
+1232 - 85 = 1147
+FINAL: 1147"
+train_1671,False,False,False,803
+train_1673,False,True,False,"58 - 75 = -17
+-17 * 97 = -1649
+FINAL: -1649"
+train_1673,False,True,False,"58 * 97 = 5672
+5672 - 75 = 5607
+FINAL: 5607"
+train_1673,False,True,False,"7604 - 75 = 7529
+FINAL: 7529"
+train_1673,False,False,False,4434
+train_1673,False,True,False,"58 - 75 = -17
+FINAL: -17"
+train_1673,False,False,False,"58 - 75 = -17
+58 * (97 - (75)) = 58 * 22
+FINAL: 58 * 22"
+train_1673,False,True,False,"58 * 97 = 5516
+5516 - 75 = 5441
+FINAL: 5441"
+train_1673,False,True,False,"58 * 97 = 5686
+5686 - 75 = 5611
+FINAL: 5611"
+train_1674,False,False,False,2785
+train_1674,False,True,False,"57 * 98 = 5576
+5576 - 30 = 5546
+FINAL: 5546"
+train_1674,False,False,True,"57 * 98 = 5556
+FINAL: 5556 - 30 = 5526"
+train_1674,False,True,False,"57 * 98 = 5486
+5486 - 3 = 5483
+FINAL: 5483"
+train_1674,False,True,False,"57 * 98 = 5686
+5686 - 30 = 5656
+FINAL: 5656"
+train_1674,False,True,False,"57 * 98 = 5596
+5596 - 30 = 5566
+FINAL: 5566"
+train_1674,False,False,False,"57 * 98 = 5526
+FINAL: 5526 - 30 = 5596"
+train_1674,False,True,False,"57 - 30 = 27
+27 * 98 = 2646
+FINAL: 2646"
+train_1675,False,True,False,"1080 - 33 = 1047
+FINAL: 1047"
+train_1675,False,True,True,"46 * 54 = 2484
+2484 - 33 = 2451
+FINAL: 2451"
+train_1675,False,True,True,"46 * 54 = 2484
+2484 - 33 = 2451
+FINAL: 2451"
+train_1675,False,False,False,"Let's work through the problem step by step:
+
+1. **Multiplication:**
+   - First, multiply 46 by 54: \( 46 \times 54 \)
+   - Notice that multiplication has a special property: \( a \times (a + c) = a^2 + ac \). Here, \( a = 46 \) and \( c = 54 \).
+   - So, \( 46 \times 54 = 46^2 + 46 \times 54 \).
+   - Calculate \( 46^2 = "
+train_1675,False,True,True,"To solve this, first perform the multiplication:
+
+46 * 54 = 2484
+Now subtract 33:
+
+2484 - 33 = 2451
+FINAL: 2451"
+train_1675,False,True,False,"46 (46 - 33 = 13)
+54: 54
+33 * 13 = 429
+FINAL: 429"
+train_1675,False,False,False,"46 * 54 = 2484
+2484 - 33 = 2451"
+train_1675,False,False,False,"54 - 33 = 21
+FINAL: 54 * 21 = 1094"
+train_1680,False,True,False,"6300 - 53 = 6247
+FINAL: 6247"
+train_1680,False,True,True,"49 * 63 = 3087
+3087 - 53 = 3034
+FINAL: 3034"
+train_1680,False,True,False,FINAL: 2817
+train_1680,False,True,False,FINAL:710
+train_1680,False,True,False,FINAL: 2900
+train_1680,False,False,False,49 * 63 - 53 = 3189 - 53 = 3136
+train_1680,False,True,True,"49 * 63 = 3087
+3087 - 53 = 3034
+FINAL: 3034"
+train_1680,False,True,False,"5529 - 53 = 5476
+FINAL: 5476"
+train_1686,False,False,False,14 * 37 - 73 = 518 - 73 = 445
+train_1686,False,False,False,"14 * 37 = 518
+FINAL: 518 - 73 = 445"
+train_1686,False,True,False,"638 - 73 = 565
+FINAL: 565"
+train_1686,False,True,True,"14 * 37 = 518
+518 - 73 = 445
+FINAL: 445"
+train_1686,False,True,False,"608 - 73 = 535
+FINAL: 535"
+train_1686,False,True,True,"14 * 37 = 518
+518 - 73 = 445
+FINAL: 445"
+train_1686,False,False,False,"14 * 37 = 518
+518 - 73 = 445"
+train_1686,False,True,True,"14 * 37 = 518
+518 - 73 = 445
+FINAL: 445"
+train_1689,False,True,False,"11 * 98 = 1078
+1078 - 86 = 1002
+FINAL: 1002"
+train_1689,False,False,False,"11 * 98 - 86
+= 1078 - 86
+= 1002"
+train_1689,False,True,False,"11 * 98 = 1078
+1078 - 86 = 1092
+FINAL: 1092"
+train_1689,False,True,False,"11 * 98 = 1078
+1078 - 86 = 1002
+FINAL: 1002"
+train_1689,False,False,False,11 * 98 - 86 = 1078 - 86 = 992
+train_1689,False,True,False,"11 * 98 - 86 = 1008 - 86 = 922
+FINAL: 922"
+train_1689,False,True,False,"11 * 98 = 1078
+1078 - 86 = 1012
+FINAL: 1012"
+train_1689,False,True,False,"11 * 98 = 1078
+1078 - 86 = 1092
+FINAL: 1092"
+train_1690,False,False,False,"39 * 95 = 3,705
+3,705 - 36 = 3,669
+FINAL: 3,669"
+train_1690,False,True,False,"39 * 95 = 3705
+3705 - 36 = 3679
+FINAL: 3679"
+train_1690,False,True,False,"39 - 95 = -56
+-56 * 36 = -1936
+FINAL: -1936"
+train_1690,False,True,False,"39 * 95 = 3705
+3705 - 36 = 3679
+FINAL: 3679"
+train_1690,False,True,False,"39 * 95 = 3615
+3615 - 36 = 3579
+FINAL: 3579"
+train_1690,False,True,False,"39 * 95 = 3705
+3705 - 36 = 3679
+FINAL: 3679"
+train_1690,False,False,False,39 * 95 - 36 = 3605 - 36 = 3569
+train_1690,False,True,False,"39 * 95 - 36 = 3691 - 36 = 3655
+FINAL: 3655"
+train_1691,False,True,False,"29 * 37 = 1073
+55 - 1073 = -1068
+FINAL: -1068"
+train_1691,False,True,True,"29 * 37 = 1073
+1073 - 55 = 1018
+FINAL: 1018"
+train_1691,False,False,False,"29 * 37 = 1073
+Final answer: 968"
+train_1691,False,True,True,"29 * 37 = 1073
+1073 - 55 = 1018
+FINAL: 1018"
+train_1691,False,True,True,"29 * 37 = 1073
+1073 - 55 = 1018
+FINAL: 1018"
+train_1691,False,True,True,"29 * 37 = 1073
+1073 - 55 = 1018
+FINAL: 1018"
+train_1691,False,True,False,"29 * 37 = 1093
+1093 - 55 = 1038
+FINAL: 1038"
+train_1691,False,False,False,Final result: 894
+train_1695,False,True,True,"52 * 65 - 91 = 3380 - 91 = 3289
+FINAL: 3289"
+train_1695,False,True,False,"52 * 65 = 3420
+3420 - 91 = 3329
+FINAL: 3329"
+train_1695,False,True,False,"740 - 91 = 649
+FINAL: 649"
+train_1695,False,True,True,"52 * 65 = 3380
+3380 - 91 = 3289
+FINAL: 3289"
+train_1695,False,True,False,"52*65 = 3380
+3380 - 91 = 3389
+FINAL: 3389"
+train_1695,False,True,False,"52 * 65 - 91 = 334 - 91 = 243
+FINAL: 243"
+train_1695,False,True,True,"52 * 65 = 3380
+3380 - 91 = 3289
+FINAL: 3289"
+train_1695,False,True,False,"52 - 91 = -39
+-39 * 65 = -2535
+FINAL: -2535"
+train_1708,False,True,False,"3012 - 38 = 3014
+FINAL: 3014"
+train_1708,False,True,False,"82 * 83 = 6706
+6706 - 38 = 6668
+FINAL: 6668"
+train_1708,False,True,False,"82 * 83 = 6756
+6756 - 38 = 6718
+FINAL: 6718"
+train_1708,False,True,False,"5222 - 38 = 5284
+FINAL: 5284"
+train_1708,False,False,False,"82 * 83 = 6886
+6886 - 38 = 6858"
+train_1708,False,False,False,0158
+train_1708,False,False,False,4054
+train_1708,False,False,False,"1, 594"
+train_1714,False,False,False,"52 - 1 = 51
+51 * 59 = 3,039
+FINAL: 3,039"
+train_1714,False,True,False,"52 * 59 = 3048
+51 + 3048 = 3099
+FINAL: 3099"
+train_1714,False,True,False,"52 * 59 = 3048
+3048 - 51 = 3097
+FINAL: 3097"
+train_1714,False,True,False,"52 * 59 = 3048
+3048 - 51 = 3048 - 51 = 2997
+FINAL: 2997"
+train_1714,False,True,False,"52 * 59 = 3208
+3208 - 51 = 3157
+FINAL: 3157"
+train_1714,False,True,False,"52 * 59 = 3048
+3048 - 51 = 3097
+FINAL: 3097"
+train_1714,False,True,False,"52 * 59 = 3088
+3088 - 51 = 3037
+FINAL: 3037"
+train_1714,False,False,False,52 * 59 - 51 = 2837
+train_1719,False,True,False,"62 * 87 = 5384
+5384 - 90 = 5294
+FINAL: 5294"
+train_1719,False,False,False,"62 * 87 = 5394
+FINAL: 5394 - 90 = 5304"
+train_1719,False,False,False,"62 * 87 = 5,374
+5,374 - 90 = 5,384
+FINAL: 5,384"
+train_1719,False,True,False,"62 * 87 = 5474
+5474 - 90 = 5384
+FINAL: 5384"
+train_1719,False,True,False,FINAL: 558
+train_1719,False,False,False,"62 * 87 = 53,74
+53,74 - 90 = 44,74
+FINAL: 44,74"
+train_1719,False,True,False,"62 * 87 = 5494
+5494 - 90 = 5404
+FINAL: 5404"
+train_1719,False,True,False,FINAL: 4868
+train_1723,False,False,False,"59 * 88 = 5252
+FINAL: 5252 - 76 = 5176"
+train_1723,False,True,False,"59 * 88 = 5172
+5172 - 76 = 5096
+FINAL: 5096"
+train_1723,False,False,False,"59 * 88 = 5172
+FINAL: 5172 - 76 = 5106"
+train_1723,False,False,False,59 * 88 - 76 = 5252 - 76 = 5176
+train_1723,False,True,False,"88 - 76 = 12
+59 * 12 = 708
+FINAL: 708"
+train_1723,False,True,False,"59 * 88 - 76 = 5272 - 76 = 5196
+FINAL: 5196"
+train_1723,False,False,False,"59 * 88 = 5152
+59 * 88 - 76 = 5076"
+train_1723,False,True,False,"59 * 88 = 5172
+5172 - 76 = 5096
+FINAL: 5096"
+train_1734,False,False,False,"50 * 81 = 4050
+Final Answer: 4050"
+train_1734,False,True,True,"50 * 81 = 4050
+4050 - 11 = 4039
+FINAL: 4039"
+train_1734,False,True,True,"50 * 81 = 4050
+4050 - 11 = 4039
+FINAL: 4039"
+train_1734,False,False,False,50 * 81 - 11 = 4080 - 11 = 4079
+train_1734,False,True,True,"50 * 81 = 4050
+4050 - 11 = 4039
+FINAL: 4039"
+train_1734,False,False,False,50 * 81 - 11 = 4081 - 11 = 4070
+train_1734,False,True,True,"50 * 81 = 4050
+4050 - 11 = 4039
+FINAL: 4039"
+train_1734,False,True,True,"50 * 81 = 4050
+4050 - 11 = 4039
+FINAL: 4039"
+train_1737,False,True,False,"44 - 31 = 13
+13 * 69 = 907
+FINAL: 907"
+train_1737,False,True,True,"44 * 69 = 3016
+3016 - 31 = 3005
+FINAL: 3005"
+train_1737,False,True,False,"44 * 69 - 31 = 3011
+FINAL: 3011"
+train_1737,False,True,False,"44 * 69 = 3124
+3124 - 31 = 3193
+FINAL: 3193"
+train_1737,False,True,False,"44 * 69 = 3056
+3056 - 31 = 3025
+FINAL: 3025"
+train_1737,False,True,False,"44 * 69 = 3076
+3076 - 31 = 3045
+FINAL: 3045"
+train_1737,False,False,False,"44 * 69 = 3036
+Final calculation: 3036 - 31 = 3005"
+train_1737,False,True,False,"44 - 31 = 13
+13 * 69 = 9
+
+FINAL: 9"
+train_1738,False,True,True,"32 * 51 = 1632 
+1632 - 87 = 1545
+FINAL: 1545"
+train_1738,False,True,True,"32 * 51 = 1632
+1632 - 87 = 1545
+FINAL: 1545"
+train_1738,False,True,True,"32 * 51 = 1632
+1632 - 87 = 1545
+FINAL: 1545"
+train_1738,False,True,True,"32 * 51 = 1632
+1632 - 87 = 1545
+FINAL: 1545"
+train_1738,False,True,True,"1632 - 87 = 1545
+FINAL: 1545"
+train_1738,False,True,True,"32 * 51 = 1632
+1632 - 87 = 1545
+FINAL: 1545"
+train_1738,False,True,False,"652 - 87 = 565
+FINAL: 565"
+train_1738,False,True,True,"32 * 51 = 1632
+1632 - 87 = 1545
+FINAL: 1545"
+train_1745,False,True,False,"55 * 94 = 5030
+5030 - 78 = 4952
+FINAL: 4952"
+train_1745,False,True,False,"55 * 94 = 5290
+5290 - 78 = 5212
+FINAL: 5212"
+train_1745,False,True,False,"55 * 94 = 5230
+5230 - 78 = 5152
+FINAL: 5152"
+train_1745,False,True,False,"55 * 94 = 5130
+5130 - 78 = 5052
+FINAL: 5052"
+train_1745,False,True,False,"55 - 78 = -23
+-23 * 94 = -2102
+FINAL: -2102"
+train_1745,False,True,False,"55 * 94 = 5230
+5230 - 78 = 5212
+FINAL: 5212"
+train_1745,False,False,False,"55 * 94 = 5130
+Final answer: 5130 - 78 = 5052"
+train_1745,False,True,False,"55 * 94 = 5030
+5030 - 78 = 4952
+FINAL: 4952"
+train_1746,False,True,True,"17 * 95 = 1615
+1615 - 35 = 1580
+FINAL: 1580"
+train_1746,False,False,False,"17 * 95 = 1615
+FINAL: 1615 - 35 = 1580"
+train_1746,False,False,False,"17 * 95 = 1615
+FINAL: 1615 - 35 = 1580"
+train_1746,False,True,True,"95 * 17 - 35 = 1615 - 35 = 1580
+FINAL: 1580"
+train_1746,False,False,False,"17 * 95 = 1615
+FINAL: 1615 - 35 = 1580"
+train_1746,False,True,False,"95 * 17 = 1615
+1615 - 35 = 1570
+FINAL: 1570"
+train_1746,False,True,True,"17 * 95 = 1615
+1615 - 35 = 1580
+FINAL: 1580"
+train_1746,False,False,False,"17 * 95 = 1615
+FINAL: 1615 - 35 = 1580"
+train_1756,False,False,False,"52 * 89 = 4668
+FINAL: 4668 - 50 = 4618"
+train_1756,False,False,False,50 * 89 - 52 = 4450 - 52 = 4408
+train_1756,False,True,False,"52 * 89 = 4618
+4618 - 50 = 4568
+FINAL: 4568"
+train_1756,False,True,False,"52 * 89 = 4608
+4608 - 50 = 4558
+FINAL: 4558"
+train_1756,False,False,False,52 * 89 - 50 = 4788 - 50 = 4738
+train_1756,False,True,False,"52 * 89 = 4598
+4598 - 50 = 4548
+FINAL: 4548"
+train_1756,False,False,False,52 * 89 - 50 = 4448 - 50 = 4498
+train_1756,False,True,False,"6540 - 50 = 6490
+FINAL: 6490"
+train_1761,False,True,True,"60 * 92 = 5520
+5520 - 43 = 5477
+FINAL: 5477"
+train_1761,False,True,False,"60 + 92 - 43
+FINAL: 95"
+train_1761,False,False,False,"To solve this step by step, follow these operations:
+
+1. Multiply 60 by 92: 60 * 92 = 5520
+2. Subtract 43 from the result: 5520 - 43 = 5477
+
+Final answer: 5477"
+train_1761,False,True,True,"60 * 92 = 5520
+5520 - 43 = 5477
+FINAL: 5477"
+train_1761,False,True,True,"60 * 92 = 5520
+5520 - 43 = 5477
+FINAL: 5477"
+train_1761,False,False,False,"60 * 92 = 5520
+Final answer: 5520"
+train_1761,False,False,False,"60 * 92 - 43
+= (60 * 92) - 43
+= 5520 - 43
+= 5477"
+train_1761,False,True,True,"60 * 92 = 5520
+5520 - 43 = 5477
+FINAL: 5477"
+train_1763,False,True,True,"16 * 27 = 432
+432 - 25 = 407
+FINAL: 407"
+train_1763,False,True,True,"16 * 27 = 432
+432 - 25 = 407
+FINAL: 407"
+train_1763,False,True,True,"16 * 27 = 432
+432 - 25 = 407
+FINAL: 407"
+train_1763,False,True,False,"216 - 25 = 191
+FINAL: 191"
+train_1763,False,True,True,"16 * 27 = 432
+432 - 25 = 407
+FINAL: 407"
+train_1763,False,True,True,"16 * 27 = 432
+432 - 25 = 407
+FINAL: 407"
+train_1763,False,True,True,"16 * 27 = 432
+432 - 25 = 407
+FINAL: 407"
+train_1763,False,True,True,"16 * 27 = 432
+432 - 25 = 407
+FINAL: 407"
+train_1766,False,True,False,"120 - 16 = 104
+FINAL: 104"
+train_1766,False,True,True,"12 * 28 = 336
+336 - 16 = 320
+FINAL: 320"
+train_1766,False,False,False,12 * 28 - 16 = 332 - 16 = 316
+train_1766,False,True,True,"12 * 28 = 336
+336 - 16 = 320
+FINAL: 320"
+train_1766,False,True,True,"12 * 28 = 336
+336 - 16 = 320
+FINAL: 320"
+train_1766,False,True,True,"12 * 28 = 336
+336 - 16 = 320
+FINAL: 320"
+train_1766,False,True,False,"12 * 28 = 336
+16 - 336 = -320
+FINAL: -320"
+train_1766,False,False,False,"12 * 28 = 336
+12 * 28 - 16 = 236"
+train_1767,False,True,True,"40 * 59 = 2360
+2360 - 19 = 2341
+FINAL: 2341"
+train_1767,False,False,False,40 * 59 - 19 = 2310 - 19 = 2291
+train_1767,False,True,False,"5360 - 19 = 5341
+FINAL: 5341"
+train_1767,False,False,False,40 * 59 - 19 = 2310 - 19 = 2291
+train_1767,False,True,True,"40 * 59 = 2360
+2360 - 19 = 2341
+FINAL: 2341"
+train_1767,False,False,False,40 * 59 - 19 = 2310
+train_1767,False,True,True,"40 * 59 = 2360
+2360 - 19 = 2341
+FINAL: 2341"
+train_1767,False,True,True,"40 * 59 = 2360
+2360 - 19 = 2341
+FINAL: 2341"
+train_1772,False,True,False,"65 * 97 = 6235
+6235 - 60 = 6175
+FINAL: 6175"
+train_1772,False,True,False,"65 * 97 = 6295 
+6295 - 60 = 6235
+FINAL: 6235"
+train_1772,False,True,False,"65 * 97 = 6365
+6365 - 60 = 6305
+FINAL: 6305"
+train_1772,False,True,False,"65 * 97 = 6215
+6215 - 60 = 6155
+FINAL: 6155"
+train_1772,False,True,False,"65 * 97 = 6365
+6365 - 60 = 6305
+FINAL: 6305"
+train_1772,False,False,False,"65 * 97 = 6315
+FINAL: 6315 - 60 = 6255"
+train_1772,False,False,False,"65 * 97 = 62,35
+62,35 - 6,0 = 62,30
+FINAL: 62,30"
+train_1772,False,True,False,"65 * 97 = 6365
+6365 - 60 = 6305
+FINAL: 6305"
+train_1774,False,True,True,"16 * 99 = 1584
+1584 - 50 = 1534
+FINAL: 1534"
+train_1774,False,False,False,16 * 99 - 50 = 1524 - 50 = 1474
+train_1774,False,False,False,"16 * 99 - 50
+16 * (99 - 50)
+16 * 49
+FINAL: 16 * 49 = 784"
+train_1774,False,True,True,"16 * 99 = 1584
+1584 - 50 = 1534
+FINAL: 1534"
+train_1774,False,False,False,"16 * 99 = 1,584
+1584 - 50 = 1,534
+FINAL: 1,534"
+train_1774,False,True,True,"16 * 99 = 1584
+1584 - 50 = 1534
+FINAL: 1534"
+train_1774,False,True,True,"16 * 99 = 1584
+1584 - 50 = 1534
+FINAL: 1534"
+train_1774,False,False,False,16 * 99 - 50 = 1544 - 50 = 1544 - 50 = 1544
+train_1779,False,True,False,"18 * 57 = 1026
+1026 - 36 = 1090
+FINAL: 1090"
+train_1779,False,True,False,"18 * 57 = 1026
+1026 - 36 = 1000
+FINAL: 1000"
+train_1779,False,False,False,"18 * 57 = 1026
+Final check: 1026 - 36 = 1090"
+train_1779,False,True,False,"18 * 57 = 1026
+1026 - 36 = 1000
+FINAL: 1000"
+train_1779,False,True,False,"18 * 57 = 1026
+1026 - 36 = 1000
+FINAL: 1000"
+train_1779,False,False,False,"18 * 57 = 1026
+FINAL: 1026 - 36 = 1090"
+train_1779,False,True,False,"18 * 57 = 1026
+1026 - 36 = 1000
+FINAL: 1000"
+train_1779,False,True,False,"18 * 57 = 1026
+1026 - 36 = 1090
+FINAL: 1090"
+train_1785,False,True,False,"29 - 59 = -30
+-30 * 66 = -2010
+FINAL: -2010"
+train_1785,False,True,False,"66 - 59 = 7
+29 * 7 = 203
+FINAL: 203"
+train_1785,False,True,False,"29 * 66 = 1834
+1834 - 59 = 1775
+FINAL: 1775"
+train_1785,False,True,False,"29 * 66 - 59
+= (30 * 66) - 59
+= 1980 - 59
+= 1921
+FINAL: 1921"
+train_1785,False,True,False,"4174 - 59 = 4115
+FINAL: 4115"
+train_1785,False,True,False,"754 - 59 = 705
+FINAL: 705"
+train_1785,False,False,False,"29 * 66 = 1914
+1914 - 59 = 1855"
+train_1785,False,True,False,"29 - 59 = -30
+-30 * 66 = -2010
+FINAL: -2010"
+train_1786,False,True,True,"60 * 99 = 5940
+5940 - 58 = 5882
+FINAL: 5882"
+train_1786,False,True,True,"60 * 99 = 5940
+5940 - 58 = 5882
+FINAL: 5882"
+train_1786,False,True,False,FINAL: -51
+train_1786,False,True,True,"60 * 99 = 5940
+5940 - 58 = 5882
+FINAL: 5882"
+train_1786,False,True,True,"60 * 99 = 5940
+5940 - 58 = 5882
+FINAL: 5882"
+train_1786,False,True,False,"60 - 58 = 2
+2 * 99 = 198
+FINAL: 198"
+train_1786,False,True,True,"60 * 99 = 5940
+5940 - 58 = 5882
+FINAL: 5882"
+train_1786,False,False,False,60 * 99 - 58 = 6052 - 58 = 6034
+train_1787,False,True,False,"34 * 71 = 2414
+2414 - 22 = 2492
+FINAL: 2492"
+train_1787,False,True,False,"34 * 71 = 2434
+2434 - 22 = 2412
+FINAL: 2412"
+train_1787,False,True,False,"34 * 71 = 2474
+2474 - 22 = 2452
+FINAL: 2452"
+train_1787,False,True,False,"34 * 71 = 2434 (since we split it into tens and ones )
+2434 - 22 = 2412 (commutative property)
+FINAL: 2412"
+train_1787,False,True,True,"34 * 71 = 2414
+2414 - 22 = 2392
+FINAL: 2392"
+train_1787,False,False,False,"34 * 71 = 2494
+FINAL: 2494 - 22 = 2472"
+train_1787,False,True,False,"34 - 22 = 12
+12 * 71 = 852
+FINAL: 852"
+train_1787,False,False,False,"34 - 22 = 12
+12 * 71 = 852
+FINAL: 852 - 22"
+train_1789,False,False,False,"55 * 87 = 48}
+FINAL: 48}"
+train_1789,False,True,False,"55 * 87 = 4895
+4895 - 63 = 4832
+FINAL: 4832"
+train_1789,False,True,False,"55 * 87 = 4855
+4855 - 63 = 4792
+FINAL: 4792"
+train_1789,False,True,False,"55 * 87 = 4845
+4845 - 63 = 4782
+FINAL: 4782"
+train_1789,False,True,False,"2095 - 63 = 1932
+FINAL: 1932"
+train_1789,False,False,False,55 * 87 - 63 = 4755 - 63 = 4692
+train_1789,False,True,False,"55 - 63 = -8
+-8 * 87 = -696
+FINAL: -696"
+train_1789,False,True,False,"55 * 87 = 4895
+4895 - 63 = 4832
+FINAL: 4832"
+train_1794,False,False,False,"19 * 99 - 19
+= 19 * (100 - 1)
+= 1900 - 19
+= 1881"
+train_1794,False,True,False,"97 * 99 - 19 = 9610
+FINAL: 9610"
+train_1794,False,True,False,"97 * 99 = 9593
+9593 - 19 = 9574
+FINAL: 9574"
+train_1794,False,True,False,"97 * 99 - 19 = 9691
+FINAL: 9691"
+train_1794,False,True,True,"97 * 99 = 9603
+9603 - 19 = 9584
+FINAL: 9584"
+train_1794,False,True,True,"97 * 99 = 9603
+9603 - 19 = 9584
+FINAL: 9584"
+train_1794,False,True,False,FINAL: 8832
+train_1794,False,True,False,"97 * 99 = 9623
+9623 - 19 = 9604
+FINAL: 9604"
+train_1795,False,True,False,"58 * 93 = 5204
+5204 - 12 = 5202
+FINAL: 5202"
+train_1795,False,False,False,"58 * 93 = 5204
+FINAL: 5204 - 12 = 5202"
+train_1795,False,True,False,"5834 - 12 = 5822
+FINAL: 5822"
+train_1795,False,False,False,"58 * 93 = 5394
+FINAL: 5394 - 12 = 5382"
+train_1795,False,True,False,"58 * 93 = 5484
+5484 - 12 = 5472
+FINAL: 5472"
+train_1795,False,False,False,FINAL: 4978 - 12 -> 4966
+train_1795,False,True,False,"58 * 93 - 12 = 5444
+FINAL: 5444"
+train_1795,False,True,False,"58 * 93 = 5344
+5344 - 12 = 5332
+FINAL: 5332"

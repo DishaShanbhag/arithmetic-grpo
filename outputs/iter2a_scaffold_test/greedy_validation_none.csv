@@ -1,0 +1,155 @@
+id,expression,answer,completion,pred,correct,strict,first_wrong,tens_operand
+validation_0003,66 * 78 - 26,5122,"66 * 78 = 5268
+5268 - 26 = 5242
+FINAL: 5242",5242,False,True,a*b in one step,False
+validation_0009,39 * 64 - 29,2467,"39 * 64 = 2576
+2576 - 29 = 2547
+FINAL: 2547",2547,False,True,a*b in one step,False
+validation_0020,72 * 85 - 44,6076,"72 * 85 = 6120
+6120 - 44 = 6076
+FINAL: 6076",6076,True,True,,False
+validation_0039,18 * 75 - 86,1264,"18 * 75 = 1350
+1350 - 86 = 1264
+FINAL: 1264",1264,True,True,,False
+validation_0040,13 * 67 - 84,787,"13 * 67 = 871
+871 - 84 = 787
+FINAL: 787",787,True,True,,False
+validation_0042,16 * 61 - 38,938,"16 * 61 = 976
+976 - 38 = 938
+FINAL: 938",938,True,True,,False
+validation_0045,11 * 49 - 65,474,"11 * 49 = 539
+539 - 65 = 474
+FINAL: 474",474,True,True,,False
+validation_0046,40 * 95 - 50,3750,"40 * 95 = 3800
+3800 - 50 = 3750
+FINAL: 3750",3750,True,True,,True
+validation_0065,63 * 73 - 16,4583,"63 * 73 = 4529
+4529 - 16 = 4513
+FINAL: 4513",4513,False,True,a*b in one step,False
+validation_0066,56 * 78 - 25,4343,"56 * 78 = 4368
+4368 - 25 = 4343
+FINAL: 4343",4343,True,True,,False
+validation_0068,27 * 56 - 19,1493,"27 * 56 = 1512
+1512 - 19 = 1493
+FINAL: 1493",1493,True,True,,False
+validation_0071,11 * 46 - 93,413,"11 * 46 = 506
+506 - 93 = 413
+FINAL: 413",413,True,True,,False
+validation_0083,36 * 81 - 62,2854,"36 * 81 = 2916
+2916 - 62 = 2854
+FINAL: 2854",2854,True,True,,False
+validation_0095,57 * 79 - 22,4481,"57 * 79 = 4483
+4483 - 22 = 4461
+FINAL: 4461",4461,False,True,a*b in one step,False
+validation_0097,30 * 37 - 71,1039,"30 * 37 = 1110
+1110 - 71 = 1039
+FINAL: 1039",1039,True,True,,True
+validation_0106,21 * 62 - 88,1214,"21 * 62 = 1302
+1302 - 88 = 1214
+FINAL: 1214",1214,True,True,,False
+validation_0108,78 * 97 - 68,7498,"78 * 97 = 7546
+68 + 7546 = 7614
+FINAL: 7614",7614,False,True,a*b in one step,False
+validation_0111,11 * 34 - 27,347,"11 * 34 = 374
+374 - 27 = 347
+FINAL: 347",347,True,True,,False
+validation_0120,13 * 35 - 31,424,"13 * 35 = 455
+455 - 31 = 424
+FINAL: 424",424,True,True,,False
+validation_0126,35 * 92 - 56,3164,"35 * 92 = 3260
+3260 - 56 = 3104
+FINAL: 3104",3104,False,True,a*b in one step,False
+validation_0127,61 * 68 - 36,4112,"61 * 68 = 4108
+4108 - 36 = 4072
+FINAL: 4072",4072,False,True,a*b in one step,False
+validation_0130,83 * 98 - 18,8116,"83 * 98 = 83 * (100 - 2)
+83 * 100 = 8300
+83 * 2 = 166
+8300 - 166 = 8134
+FINAL: 8134",8134,False,True,,False
+validation_0131,35 * 44 - 34,1506,"35 * 44 = 1540
+1540 - 34 = 1506
+FINAL: 1506",1506,True,True,,False
+validation_0137,36 * 82 - 50,2902,"36 * 82 = 2992
+2992 - 50 = 2942
+FINAL: 2942",2942,False,True,a*b in one step,False
+validation_0141,67 * 78 - 39,5187,"67 * 78 = 5246
+5246 - 39 = 5207
+FINAL: 5207",5207,False,True,a*b in one step,False
+validation_0143,33 * 75 - 88,2387,"33 * 75 = 2475
+2475 - 88 = 2387
+FINAL: 2387",2387,True,True,,False
+validation_0154,49 * 50 - 73,2377,"49 * 50 = 2450
+2450 - 73 = 2377
+FINAL: 2377",2377,True,True,,True
+validation_0155,35 * 66 - 69,2241,"35 * 66 = 2370
+2370 - 69 = 2201
+FINAL: 2201",2201,False,True,a*b in one step,False
+validation_0156,31 * 67 - 32,2045,"31 * 67 = 2047
+2047 - 32 = 2015
+FINAL: 2015",2015,False,True,a*b in one step,False
+validation_0157,47 * 76 - 57,3515,"47 * 76 = 3552
+3552 - 57 = 3495
+FINAL: 3495",3495,False,True,a*b in one step,False
+validation_0160,19 * 31 - 69,520,"19 * 31 = 589
+589 - 69 = 520
+FINAL: 520",520,True,True,,False
+validation_0161,59 * 80 - 82,4638,"59 * 80 = 4720
+4720 - 82 = 4638
+FINAL: 4638",4638,True,True,,True
+validation_0188,78 * 88 - 27,6837,"78 * 88 = 7024
+7024 - 27 = 7007
+FINAL: 7007",7007,False,True,a*b in one step,False
+validation_0195,79 * 97 - 43,7620,"79 * 97 = 7653
+43 - 7653 = -7610
+FINAL: -7610
+",-7610,False,True,a*b in one step,False
+validation_0208,42 * 66 - 35,2737,"42 * 66 = 2852
+2852 - 35 = 2817
+FINAL: 2817",2817,False,True,a*b in one step,False
+validation_0209,18 * 25 - 60,390,"18 * 25 = 450
+450 - 60 = 390
+FINAL: 390",390,True,True,,False
+validation_0211,48 * 64 - 67,3005,"48 * 64 = 3072
+3072 - 67 = 3005
+FINAL: 3005",3005,True,True,,False
+validation_0212,47 * 70 - 90,3200,"47 * 70 = 3290
+3290 - 90 = 3100
+FINAL: 3100",3100,False,True,subtract c,True
+validation_0221,28 * 76 - 76,2052,"28 * 76 = 2128
+2128 - 76 = 2052
+FINAL: 2052",2052,True,True,,False
+validation_0227,17 * 74 - 81,1177,"17 * 74 = 1258
+1258 - 81 = 1177
+FINAL: 1177",1177,True,True,,False
+validation_0234,15 * 15 - 63,162,"15 * 15 = 225
+225 - 63 = 162
+FINAL: 162",162,True,True,,False
+validation_0235,26 * 86 - 69,2167,"26 * 86 = 2216
+2216 - 69 = 2147
+FINAL: 2147",2147,False,True,a*b in one step,False
+validation_0238,29 * 52 - 43,1465,"29 * 52 = 1508
+1508 - 43 = 1465
+FINAL: 1465",1465,True,True,,False
+validation_0244,28 * 46 - 56,1232,"28 * 46 = 1288
+1288 - 56 = 1232
+FINAL: 1232",1232,True,True,,False
+validation_0247,10 * 85 - 92,758,"10 * 85 = 850
+850 - 92 = 758
+FINAL: 758",758,True,True,,True
+validation_0248,70 * 87 - 34,6056,"70 * 87 = 6090
+6090 - 34 = 6056
+FINAL: 6056",6056,True,True,,True
+validation_0263,40 * 93 - 15,3705,"40 * 93 = 3720
+3720 - 15 = 3705
+FINAL: 3705
+",3705,True,True,,True
+validation_0268,27 * 71 - 58,1859,"27 * 71 = 1917
+1917 - 58 = 1859
+FINAL: 1859",1859,True,True,,False
+validation_0279,59 * 72 - 55,4193,"59 * 72 = 4288
+4288 - 55 = 4233
+FINAL: 4233",4233,False,True,a*b in one step,False
+validation_0286,65 * 85 - 10,5515,"65 * 85 = 5575
+5575 - 10 = 5565
+FINAL: 5565",5565,False,True,a*b in one step,False

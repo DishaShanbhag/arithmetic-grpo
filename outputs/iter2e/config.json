@@ -1,0 +1,26 @@
+{
+ "seed": 42,
+ "k_samples": 4,
+ "k_hint": 8,
+ "gen_temperature": 1.0,
+ "max_per_question": 2,
+ "max_tokens_kept": 120,
+ "n_ab_sft": 150,
+ "sft_lr": 0.0001,
+ "sft_epochs": 2,
+ "sft_bs": 16,
+ "sft_micro_bs": 4,
+ "diag_k": 16,
+ "diag_temps": [
+  1.0,
+  1.2
+ ],
+ "min_pool": 100,
+ "grpo_lr": 5e-05,
+ "G": 32,
+ "prompts_per_step": 4,
+ "micro_batch": 8,
+ "max_grpo_steps": 150,
+ "max_pool_epochs": 4,
+ "eval_every": 25
+}

@@ -1,0 +1,71 @@
+{
+ "data": {
+  "n": 1083,
+  "covered": {
+   "(N - N) * N": 256,
+   "N * N": 300,
+   "N * N - N": 92,
+   "N + N": 137,
+   "N + N * N": 150,
+   "N - N": 148
+  },
+  "by_source": {
+   "new": 581,
+   "own_greedy": 435,
+   "new_hint": 67
+  }
+ },
+ "sft_minutes": 2.2965264002482098,
+ "sft_only": {
+  "overall": 0.9666666666666667,
+  "n_wrong": 10,
+  "by_template": {
+   "(N - N) * N": 1.0,
+   "N * N": 1.0,
+   "N * N - N": 0.8,
+   "N + N": 1.0,
+   "N + N * N": 1.0,
+   "N - N": 1.0
+  },
+  "hit_128": 0,
+  "max_tokens": 105
+ },
+ "stepeval": [
+  {
+   "adapter": "2f",
+   "mode": "greedy",
+   "answers": 300,
+   "wrong_answers": 12,
+   "steps": 636,
+   "step_errors": 8,
+   "step_err_pct": "1.26 \u00b1 0.87",
+   "hit_128": 0,
+   "max_tokens": 105
+  },
+  {
+   "adapter": "2f",
+   "mode": "sampled",
+   "answers": 1200,
+   "wrong_answers": 50,
+   "steps": 2543,
+   "step_errors": 36,
+   "step_err_pct": "1.42 \u00b1 0.46",
+   "hit_128": 0,
+   "max_tokens": 114
+  }
+ ],
+ "final_val_fp32": {
+  "overall": 0.96,
+  "n_wrong": 12,
+  "by_template": {
+   "(N - N) * N": 0.98,
+   "N * N": 1.0,
+   "N * N - N": 0.78,
+   "N + N": 1.0,
+   "N + N * N": 1.0,
+   "N - N": 1.0
+  },
+  "test_hit_128": 0,
+  "test_max_tokens": 105
+ }
+}

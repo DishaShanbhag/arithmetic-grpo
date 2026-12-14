@@ -1,0 +1,21 @@
+{
+ "seed": 42,
+ "k_samples": 8,
+ "k_hint": 8,
+ "temperature": 1.0,
+ "max_per_question": 3,
+ "other_per_template": 120,
+ "max_tokens_kept": 120,
+ "sft_lr": 0.0001,
+ "sft_epochs": 2,
+ "sft_bs": 16,
+ "grpo_lr": 5e-05,
+ "G": 16,
+ "prompts_per_step": 8,
+ "micro_batch": 8,
+ "grpo_epochs": 1,
+ "hard_repeat": 2,
+ "other_per_template_grpo": 120,
+ "eval_every": 25,
+ "max_grpo_steps": -1
+}

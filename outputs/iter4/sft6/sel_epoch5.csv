@@ -1,0 +1,1781 @@
+id,expression,difficulty,answer,template,split,completion,pred,correct,n_tokens
+validation_0000,69 - 41,easy,28,N - N,val,"69 - 41 = 28
+FINAL: 28",28.0,True,16
+validation_0001,17 * 9,medium,153,N * N,val,"17 * 9 = 90 + 63 = 153
+FINAL: 153",153.0,True,25
+validation_0002,79 - 78,easy,1,N - N,val,"79 - 78 = 1
+FINAL: 1",1.0,True,14
+validation_0003,66 * 78 - 26,hard,5122,N * N - N,val,"66 * 78 = 78 * 60 + 78 * 6
+78 * 60 = 4200 + 480 = 4680
+78 * 6 = 420 + 48 = 468
+468 - 26: 68 - 26 = 42, so 442
+4680 + 442 = 5122
+FINAL: 5122",5122.0,True,115
+validation_0004,50 + 8 * 9,medium,122,N + N * N,val,"First, do the multiplication inside the parentheses: 8 * 9 = 72
+Then, add the result to 50: 50 + 72 = 122
+FINAL: 122",122.0,True,48
+validation_0005,31 + 89,easy,120,N + N,val,"31 + 89 = 120
+FINAL: 120",120.0,True,18
+validation_0006,(75 - 23) * 7,hard,364,(N - N) * N,val,"75 - 23 = 52
+52 * 7 = 350 + 14 = 364
+FINAL: 364",364.0,True,37
+validation_0007,25 + 47,easy,72,N + N,val,"25 + 47 = 72
+FINAL: 72",72.0,True,16
+validation_0008,22 + 45,easy,67,N + N,val,"22 + 45 = 67
+FINAL: 67",67.0,True,16
+validation_0009,39 * 64 - 29,hard,2467,N * N - N,val,"39 * 64 = 64 * 30 + 64 * 9
+64 * 30 = 1800 + 120 = 1920
+64 * 9 = 540 + 36 = 576
+576 - 29: 76 - 29 = 47, so 547
+1920 + 547 = 2467
+FINAL: 2467",2467.0,True,115
+validation_0010,42 * 7,medium,294,N * N,val,"42 * 7 = 280 + 14 = 294
+FINAL: 294",294.0,True,26
+validation_0011,86 + 5 * 7,medium,121,N + N * N,val,"First, do the multiplication inside the parentheses: 5 * 7 = 35
+Then, add the result to 86: 86 + 35 = 121
+FINAL: 121",121.0,True,48
+validation_0012,24 * 3,medium,72,N * N,val,"24 * 3 = 60 + 12 = 72
+FINAL: 72",72.0,True,23
+validation_0013,49 + 2 * 4,medium,57,N + N * N,val,"First, do the multiplication inside the parentheses: 2 * 4 = 8
+Then, add the result to 49: 49 + 8 = 57
+FINAL: 57",57.0,True,44
+validation_0014,(99 - 42) * 8,hard,456,(N - N) * N,val,"99 - 42 = 57
+57 * 8 = 400 + 56 = 456
+FINAL: 456",456.0,True,37
+validation_0015,45 * 2,medium,90,N * N,val,"45 * 2 = 80 + 10 = 90
+FINAL: 90",90.0,True,23
+validation_0016,15 * 8,medium,120,N * N,val,"15 * 8 = 80 + 40 = 120
+FINAL: 120",120.0,True,25
+validation_0017,46 + 83,easy,129,N + N,val,"46 + 83 = 129
+FINAL: 129",129.0,True,18
+validation_0018,(75 - 57) * 5,hard,90,(N - N) * N,val,"75 - 57 = 18
+18 * 5 = 50 + 40 = 90
+FINAL: 90",90.0,True,34
+validation_0019,73 + 3 * 6,medium,91,N + N * N,val,"First, do the multiplication inside the parentheses: 3 * 6 = 18
+Then, add the result to 73: 73 + 18 = 91
+FINAL: 91",91.0,True,46
+validation_0020,72 * 85 - 44,hard,6076,N * N - N,val,"72 * 85 = 85 * 70 + 85 * 2
+85 * 70 = 5600 + 350 = 5950
+85 * 2 = 160 + 10 = 170
+170 - 44: 70 - 44 = 26, so 126
+5950 + 126 = 6076
+FINAL: 6076",6076.0,True,115
+validation_0021,(89 - 18) * 6,hard,426,(N - N) * N,val,"89 - 18 = 71
+71 * 6 = 420 + 6 = 426
+FINAL: 426",426.0,True,36
+validation_0022,85 + 94,easy,179,N + N,val,"85 + 94 = 179
+FINAL: 179",179.0,True,18
+validation_0023,84 - 13,easy,71,N - N,val,"84 - 13 = 71
+FINAL: 71",71.0,True,16
+validation_0024,(65 - 19) * 9,hard,414,(N - N) * N,val,"65 - 19 = 46
+46 * 9 = 360 + 54 = 414
+FINAL: 414",414.0,True,37
+validation_0025,22 + 5 * 6,medium,52,N + N * N,val,"First, do the multiplication inside the parentheses: 5 * 6 = 30
+Then, add the result to the first number: 22 + 30 = 52
+FINAL: 52",52.0,True,46
+validation_0026,39 + 65,easy,104,N + N,val,"39 + 65 = 104
+FINAL: 104",104.0,True,18
+validation_0027,(65 - 33) * 5,hard,160,(N - N) * N,val,"65 - 33 = 32
+32 * 5 = 150 + 10 = 160
+FINAL: 160",160.0,True,37
+validation_0028,92 * 3,medium,276,N * N,val,"92 * 3 = 270 + 6 = 276
+FINAL: 276",276.0,True,25
+validation_0029,75 + 3 * 5,medium,90,N + N * N,val,"First, do the multiplication inside the parentheses: 3 * 5 = 15
+Then, add the result to 75: 75 + 15 = 90
+FINAL: 90",90.0,True,46
+validation_0030,44 + 76,easy,120,N + N,val,"44 + 76 = 120
+FINAL: 120",120.0,True,18
+validation_0031,(36 - 15) * 8,hard,168,(N - N) * N,val,"36 - 15 = 21
+21 * 8 = 160 + 8 = 168
+FINAL: 168",168.0,True,36
+validation_0032,(99 - 52) * 7,hard,329,(N - N) * N,val,"99 - 52 = 47
+47 * 7 = 280 + 49 = 329
+FINAL: 329",329.0,True,37
+validation_0033,(93 - 93) * 9,hard,0,(N - N) * N,val,"93 - 93 = 0
+0 * 9 = 0
+FINAL: 0",0.0,True,22
+validation_0034,68 + 4 * 8,medium,100,N + N * N,val,"First, do the multiplication inside the parentheses: 4 * 8 = 32
+Then, add the result to 68: 68 + 32 = 100
+FINAL: 100",100.0,True,48
+validation_0035,32 * 2,medium,64,N * N,val,"32 * 2 = 60 + 4 = 64
+FINAL: 64",64.0,True,22
+validation_0036,46 - 38,easy,8,N - N,val,"46 - 38 = 8
+FINAL: 8",8.0,True,14
+validation_0037,33 * 9,medium,297,N * N,val,"33 * 9 = 270 + 27 = 297
+FINAL: 297",297.0,True,26
+validation_0038,79 + 87,easy,166,N + N,val,"79 + 87 = 166
+FINAL: 166",166.0,True,18
+validation_0039,18 * 75 - 86,hard,1264,N * N - N,val,"18 * 75 = 75 * 10 + 75 * 8
+75 * 10 = 700 + 50 = 750
+75 * 8 = 560 + 40 = 580
+580 - 86: 180 - 86 = 94, so 494
+750 + 494 = 1244
+FINAL: 1244",1244.0,False,112
+validation_0040,13 * 67 - 84,hard,787,N * N - N,val,"13 * 67 = 67 * 10 + 67 * 3
+67 * 10 = 600 + 70 = 670
+67 * 3 = 180 + 21 = 201
+201 - 84: 101 - 84 = 17, so 117
+670 + 117 = 787
+FINAL: 787",787.0,True,110
+validation_0041,96 + 3 * 3,medium,105,N + N * N,val,"First, do the multiplication inside the parentheses: 3 * 3 = 9
+Then, add the result to 96: 96 + 9 = 105
+FINAL: 105",105.0,True,46
+validation_0042,16 * 61 - 38,hard,938,N * N - N,val,"16 * 61 = 61 * 10 + 61 * 6
+61 * 10 = 600 + 10 = 610
+61 * 6 = 360 + 6 = 366
+366 - 38: 66 - 38 = 28, so 328
+610 + 328 = 938
+FINAL: 938",938.0,True,108
+validation_0043,65 + 97,easy,162,N + N,val,"65 + 97 = 162
+FINAL: 162",162.0,True,18
+validation_0044,88 * 2,medium,176,N * N,val,"88 * 2 = 160 + 16 = 176
+FINAL: 176",176.0,True,26
+validation_0045,11 * 49 - 65,hard,474,N * N - N,val,"11 * 49 = 49 * 10 + 49 * 1
+49 * 10 = 400 + 90 = 490
+49 * 1 = 40 + 9 = 49
+49 - 65: 19 - 65 = 46, so 46
+490 + 46 = 536
+FINAL: 536",536.0,False,103
+validation_0046,40 * 95 - 50,hard,3750,N * N - N,val,"40 * 95 = 95 * 40
+95 * 40 = 3600 + 200 = 3800
+3800 - 50: 100 - 50 = 50, so 3750
+FINAL: 3750",3750.0,True,75
+validation_0047,43 * 8,medium,344,N * N,val,"43 * 8 = 320 + 24 = 344
+FINAL: 344",344.0,True,26
+validation_0048,13 * 8,medium,104,N * N,val,"13 * 8 = 80 + 24 = 104
+FINAL: 104",104.0,True,25
+validation_0049,98 + 5 * 9,medium,143,N + N * N,val,"First, do the multiplication inside the parentheses: 5 * 9 = 45
+Then, add the result to 98: 98 + 45 = 143
+FINAL: 143",143.0,True,48
+validation_0050,70 + 5 * 8,medium,110,N + N * N,val,"First, do the multiplication inside the parentheses: 5 * 8 = 40
+Then, add the result to 70: 70 + 40 = 110
+FINAL: 110",110.0,True,48
+validation_0051,47 + 77,easy,124,N + N,val,"47 + 77 = 124
+FINAL: 124",124.0,True,18
+validation_0052,57 + 69,easy,126,N + N,val,"57 + 69 = 126
+FINAL: 126",126.0,True,18
+validation_0053,40 * 5,medium,200,N * N,val,"40 * 5 = 200
+FINAL: 200",200.0,True,17
+validation_0054,26 * 2,medium,52,N * N,val,"26 * 2 = 40 + 12 = 52
+FINAL: 52",52.0,True,23
+validation_0055,(82 - 62) * 8,hard,160,(N - N) * N,val,"82 - 62 = 20
+20 * 8 = 160
+FINAL: 160",160.0,True,28
+validation_0056,59 - 15,easy,44,N - N,val,"59 - 15 = 44
+FINAL: 44",44.0,True,16
+validation_0057,28 * 7,medium,196,N * N,val,"28 * 7 = 140 + 56 = 196
+FINAL: 196",196.0,True,26
+validation_0058,39 * 6,medium,234,N * N,val,"39 * 6 = 180 + 54 = 234
+FINAL: 234",234.0,True,26
+validation_0059,40 + 3 * 6,medium,58,N + N * N,val,"First, do the multiplication inside the parentheses: 3 * 6 = 18
+Then, add the result to 40: 40 + 18 = 58
+FINAL: 58",58.0,True,46
+validation_0060,44 * 8,medium,352,N * N,val,"44 * 8 = 320 + 32 = 352
+FINAL: 352",352.0,True,26
+validation_0061,(72 - 58) * 5,hard,70,(N - N) * N,val,"72 - 58 = 14
+14 * 5 = 50 + 20 = 70
+FINAL: 70",70.0,True,34
+validation_0062,37 + 99,easy,136,N + N,val,"37 + 99 = 136
+FINAL: 136",136.0,True,18
+validation_0063,28 - 18,easy,10,N - N,val,"28 - 18 = 10
+FINAL: 10",10.0,True,16
+validation_0064,58 + 2 * 5,medium,68,N + N * N,val,"First, do the multiplication inside the parentheses: 2 * 5 = 10
+Then, add the result to 58: 58 + 10 = 68
+FINAL: 68",68.0,True,46
+validation_0065,63 * 73 - 16,hard,4583,N * N - N,val,"63 * 73 = 73 * 60 + 73 * 3
+73 * 60 = 4200 + 180 = 4380
+73 * 3 = 210 + 9 = 219
+219 - 16: 19 - 16 = 3, so 203
+4380 + 203 = 4583
+FINAL: 4583",4583.0,True,113
+validation_0066,56 * 78 - 25,hard,4343,N * N - N,val,"56 * 78 = 78 * 50 + 78 * 6
+78 * 50 = 3500 + 400 = 3900
+78 * 6 = 420 + 48 = 468
+468 - 25: 68 - 25 = 43, so 443
+3900 + 443 = 4343
+FINAL: 4343",4343.0,True,115
+validation_0067,(84 - 11) * 4,hard,292,(N - N) * N,val,"84 - 11 = 73
+73 * 4 = 280 + 12 = 292
+FINAL: 292",292.0,True,37
+validation_0068,27 * 56 - 19,hard,1493,N * N - N,val,"27 * 56 = 56 * 20 + 56 * 7
+56 * 20 = 1000 + 120 = 1120
+56 * 7 = 350 + 42 = 392
+392 - 19: 92 - 19 = 73, so 373
+1120 + 373 = 1493
+FINAL: 1493",1493.0,True,115
+validation_0069,(66 - 41) * 5,hard,125,(N - N) * N,val,"66 - 41 = 25
+25 * 5 = 100 + 25 = 125
+FINAL: 125",125.0,True,37
+validation_0070,84 - 57,easy,27,N - N,val,"84 - 57 = 27
+FINAL: 27",27.0,True,16
+validation_0071,11 * 46 - 93,hard,413,N * N - N,val,"11 * 46 = 46 * 10 + 46 * 1
+46 * 10 = 400 + 60 = 460
+46 * 1 = 40 + 6 = 46
+460 + 46 = 406
+406 - 93: 106 - 93 = 13, so 313
+FINAL: 313",313.0,False,106
+validation_0072,31 * 9,medium,279,N * N,val,"31 * 9 = 270 + 9 = 279
+FINAL: 279",279.0,True,25
+validation_0073,(77 - 60) * 9,hard,153,(N - N) * N,val,"77 - 60 = 17
+17 * 9 = 90 + 63 = 153
+FINAL: 153",153.0,True,36
+validation_0074,60 - 38,easy,22,N - N,val,"60 - 38 = 22
+FINAL: 22",22.0,True,16
+validation_0075,21 * 7,medium,147,N * N,val,"21 * 7 = 140 + 7 = 147
+FINAL: 147",147.0,True,25
+validation_0076,46 - 31,easy,15,N - N,val,"46 - 31 = 15
+FINAL: 15",15.0,True,16
+validation_0077,62 - 50,easy,12,N - N,val,"62 - 50 = 12
+FINAL: 12",12.0,True,16
+validation_0078,(75 - 54) * 2,hard,42,(N - N) * N,val,"75 - 54 = 21
+21 * 2 = 40 + 2 = 42
+FINAL: 42",42.0,True,33
+validation_0079,12 + 74,easy,86,N + N,val,"12 + 74 = 86
+FINAL: 86",86.0,True,16
+validation_0080,16 + 4 * 5,medium,36,N + N * N,val,"First, do the multiplication inside the parentheses: 4 * 5 = 20
+Then, add the result to 16: 16 + 20 = 36
+FINAL: 36",36.0,True,46
+validation_0081,70 - 68,easy,2,N - N,val,"70 - 68 = 2
+FINAL: 2",2.0,True,14
+validation_0082,45 - 30,easy,15,N - N,val,"45 - 30 = 15
+FINAL: 15",15.0,True,16
+validation_0083,36 * 81 - 62,hard,2854,N * N - N,val,"36 * 81 = 81 * 30 + 81 * 6
+81 * 30 = 2400 + 30 = 2430
+81 * 6 = 480 + 6 = 486
+486 - 62: 86 - 62 = 24, so 424
+2430 + 424 = 2854
+FINAL: 2854",2854.0,True,113
+validation_0084,45 + 88,easy,133,N + N,val,"45 + 88 = 133
+FINAL: 133",133.0,True,18
+validation_0085,17 + 67,easy,84,N + N,val,"17 + 67 = 84
+FINAL: 84",84.0,True,16
+validation_0086,40 + 92,easy,132,N + N,val,"40 + 92 = 132
+FINAL: 132",132.0,True,18
+validation_0087,28 + 59,easy,87,N + N,val,"28 + 59 = 87
+FINAL: 87",87.0,True,16
+validation_0088,65 + 2 * 9,medium,83,N + N * N,val,"First, do the multiplication inside the parentheses: 2 * 9 = 18
+Then, add the result to 65: 65 + 18 = 83
+FINAL: 83",83.0,True,46
+validation_0089,97 - 40,easy,57,N - N,val,"97 - 40 = 57
+FINAL: 57",57.0,True,16
+validation_0090,(90 - 36) * 8,hard,432,(N - N) * N,val,"90 - 36 = 54
+54 * 8 = 400 + 32 = 432
+FINAL: 432",432.0,True,37
+validation_0091,43 - 39,easy,4,N - N,val,"43 - 39 = 4
+FINAL: 4",4.0,True,14
+validation_0092,90 + 3 * 9,medium,117,N + N * N,val,"First, do the multiplication inside the parentheses: 3 * 9 = 27
+Then, add the result to 90: 90 + 27 = 117
+FINAL: 117",117.0,True,48
+validation_0093,15 + 37,easy,52,N + N,val,"15 + 37 = 52
+FINAL: 52",52.0,True,16
+validation_0094,31 + 54,easy,85,N + N,val,"31 + 54 = 85
+FINAL: 85",85.0,True,16
+validation_0095,57 * 79 - 22,hard,4481,N * N - N,val,"57 * 79 = 79 * 50 + 79 * 7
+79 * 50 = 3500 + 450 = 3950
+79 * 7 = 490 + 63 = 553
+553 - 22: 53 - 22 = 31, so 531
+3950 + 531 = 4481
+FINAL: 4481",4481.0,True,115
+validation_0096,57 + 95,easy,152,N + N,val,"57 + 95 = 152
+FINAL: 152",152.0,True,18
+validation_0097,30 * 37 - 71,hard,1039,N * N - N,val,"30 * 37 = 37 * 30
+37 * 30 = 900 + 210 = 1110
+1110 - 71: 110 - 71 = 39, so 1039
+FINAL: 1039",1039.0,True,74
+validation_0098,31 + 48,easy,79,N + N,val,"31 + 48 = 79
+FINAL: 79",79.0,True,16
+validation_0099,87 + 94,easy,181,N + N,val,"87 + 94 = 181
+FINAL: 181",181.0,True,18
+validation_0100,45 * 4,medium,180,N * N,val,"45 * 4 = 160 + 20 = 180
+FINAL: 180",180.0,True,26
+validation_0101,39 + 80,easy,119,N + N,val,"39 + 80 = 119
+FINAL: 119",119.0,True,18
+validation_0102,52 + 6 * 8,medium,100,N + N * N,val,"First, do the multiplication inside the parentheses: 6 * 8 = 48
+Then, add the result to 52: 52 + 48 = 100
+FINAL: 100",100.0,True,48
+validation_0103,72 + 3 * 7,medium,93,N + N * N,val,"First, do the multiplication inside the parentheses: 3 * 7 = 21
+Then, add the result to 72: 72 + 21 = 93
+FINAL: 93",93.0,True,46
+validation_0104,(86 - 29) * 8,hard,456,(N - N) * N,val,"86 - 29 = 57
+57 * 8 = 400 + 56 = 456
+FINAL: 456",456.0,True,37
+validation_0105,79 * 9,medium,711,N * N,val,"79 * 9 = 630 + 81 = 711
+FINAL: 711",711.0,True,26
+validation_0106,21 * 62 - 88,hard,1214,N * N - N,val,"21 * 62 = 62 * 20 + 62 * 1
+62 * 20 = 1200 + 40 = 1240
+62 * 1 = 60 + 2 = 62
+1240 + 62 = 1302
+1302 - 88: 102 - 88 = 14, so 1214
+FINAL: 1214",1214.0,True,113
+validation_0107,(53 - 34) * 8,hard,152,(N - N) * N,val,"53 - 34 = 19
+19 * 8 = 80 + 72 = 152
+FINAL: 152",152.0,True,36
+validation_0108,78 * 97 - 68,hard,7498,N * N - N,val,"78 * 97 = 97 * 70 + 97 * 8
+97 * 70 = 6300 + 490 = 6790
+97 * 8 = 720 + 56 = 776
+776 - 68: 76 - 68 = 8, so 708
+6790 + 708 = 7498
+FINAL: 7498",7498.0,True,114
+validation_0109,(65 - 38) * 5,hard,135,(N - N) * N,val,"65 - 38 = 27
+27 * 5 = 100 + 35 = 135
+FINAL: 135",135.0,True,37
+validation_0110,83 - 81,easy,2,N - N,val,"83 - 81 = 2
+FINAL: 2",2.0,True,14
+validation_0111,11 * 34 - 27,hard,347,N * N - N,val,"11 * 34 = 34 * 10 + 34 * 1
+34 * 10 = 300 + 40 = 340
+34 * 1 = 30 + 4 = 34
+340 + 34 = 374
+374 - 27: 74 - 27 = 47, so 347
+FINAL: 347",347.0,True,105
+validation_0112,(65 - 20) * 2,hard,90,(N - N) * N,val,"65 - 20 = 45
+45 * 2 = 80 + 10 = 90
+FINAL: 90",90.0,True,34
+validation_0113,(44 - 10) * 6,hard,204,(N - N) * N,val,"44 - 10 = 34
+34 * 6 = 180 + 24 = 204
+FINAL: 204",204.0,True,37
+validation_0114,(65 - 45) * 8,hard,160,(N - N) * N,val,"65 - 45 = 20
+20 * 8 = 160
+FINAL: 160",160.0,True,28
+validation_0115,49 + 75,easy,124,N + N,val,"49 + 75 = 124
+FINAL: 124",124.0,True,18
+validation_0116,68 + 2 * 5,medium,78,N + N * N,val,"First, do the multiplication inside the parentheses: 2 * 5 = 10
+Then, add the result to 68: 68 + 10 = 78
+FINAL: 78",78.0,True,46
+validation_0117,94 + 3 * 7,medium,115,N + N * N,val,"First, do the multiplication inside the parentheses: 3 * 7 = 21
+Then, add the result to 94: 94 + 21 = 115
+FINAL: 115",115.0,True,48
+validation_0118,51 + 5 * 8,medium,91,N + N * N,val,"First, do the multiplication inside the parentheses: 5 * 8 = 40
+Then, add the result to 51: 51 + 40 = 91
+FINAL: 91",91.0,True,46
+validation_0119,(67 - 45) * 8,hard,176,(N - N) * N,val,"67 - 45 = 22
+22 * 8 = 160 + 16 = 176
+FINAL: 176",176.0,True,37
+validation_0120,13 * 35 - 31,hard,424,N * N - N,val,"13 * 35 = 35 * 10 + 35 * 3
+35 * 10 = 300 + 50 = 350
+35 * 3 = 90 + 15 = 105
+105 - 31: 105 - 31 = 74, so 74
+350 + 74 = 424
+FINAL: 424",424.0,True,107
+validation_0121,33 + 42,easy,75,N + N,val,"33 + 42 = 75
+FINAL: 75",75.0,True,16
+validation_0122,38 * 8,medium,304,N * N,val,"38 * 8 = 240 + 64 = 304
+FINAL: 304",304.0,True,26
+validation_0123,35 * 9,medium,315,N * N,val,"35 * 9 = 270 + 45 = 315
+FINAL: 315",315.0,True,26
+validation_0124,(48 - 14) * 7,hard,238,(N - N) * N,val,"48 - 14 = 34
+34 * 7 = 210 + 28 = 238
+FINAL: 238",238.0,True,37
+validation_0125,71 - 47,easy,24,N - N,val,"71 - 47 = 24
+FINAL: 24",24.0,True,16
+validation_0126,35 * 92 - 56,hard,3164,N * N - N,val,"35 * 92 = 92 * 30 + 92 * 5
+92 * 30 = 2700 + 60 = 2760
+92 * 5 = 450 + 10 = 460
+460 - 56: 60 - 56 = 4, so 404
+2760 + 404 = 3164
+FINAL: 3164",3164.0,True,113
+validation_0127,61 * 68 - 36,hard,4112,N * N - N,val,"61 * 68 = 68 * 60 + 68 * 1
+68 * 60 = 3600 + 480 = 4080
+68 * 1 = 60 + 8 = 68
+4080 + 68 = 4148
+4148 - 36: 148 - 36 = 112, so 4112
+FINAL: 4112",4112.0,True,115
+validation_0128,11 - 11,easy,0,N - N,val,"11 - 11 = 0
+FINAL: 0",0.0,True,14
+validation_0129,34 + 86,easy,120,N + N,val,"34 + 86 = 120
+FINAL: 120",120.0,True,18
+validation_0130,83 * 98 - 18,hard,8116,N * N - N,val,"83 * 98 = 98 * 80 + 98 * 3
+98 * 80 = 7200 + 640 = 7840
+98 * 3 = 270 + 24 = 294
+294 - 18: 94 - 18 = 76, so 276
+7840 + 276 = 8116
+FINAL: 8116",8116.0,True,115
+validation_0131,35 * 44 - 34,hard,1506,N * N - N,val,"35 * 44 = 44 * 30 + 44 * 5
+44 * 30 = 1200 + 120 = 1320
+44 * 5 = 200 + 20 = 220
+220 - 34: 120 - 34 = 86, so 186
+1320 + 186 = 1506
+FINAL: 1506",1506.0,True,116
+validation_0132,85 + 86,easy,171,N + N,val,"85 + 86 = 171
+FINAL: 171",171.0,True,18
+validation_0133,66 * 3,medium,198,N * N,val,"66 * 3 = 180 + 18 = 198
+FINAL: 198",198.0,True,26
+validation_0134,69 + 74,easy,143,N + N,val,"69 + 74 = 143
+FINAL: 143",143.0,True,18
+validation_0135,73 * 9,medium,657,N * N,val,"73 * 9 = 630 + 27 = 657
+FINAL: 657",657.0,True,26
+validation_0136,38 * 7,medium,266,N * N,val,"38 * 7 = 210 + 56 = 266
+FINAL: 266",266.0,True,26
+validation_0137,36 * 82 - 50,hard,2902,N * N - N,val,"36 * 82 = 82 * 30 + 82 * 6
+82 * 30 = 2400 + 60 = 2460
+82 * 6 = 480 + 12 = 492
+492 - 50: 92 - 50 = 42, so 442
+2460 + 442 = 2802
+FINAL: 2802",2802.0,False,114
+validation_0138,81 * 5,medium,405,N * N,val,"81 * 5 = 400 + 5 = 405
+FINAL: 405",405.0,True,25
+validation_0139,40 + 4 * 9,medium,76,N + N * N,val,"First, do the multiplication inside the parentheses: 4 * 9 = 36
+Then, add the result to 40: 40 + 36 = 76
+FINAL: 76",76.0,True,46
+validation_0140,76 - 37,easy,39,N - N,val,"76 - 37 = 39
+FINAL: 39",39.0,True,16
+validation_0141,67 * 78 - 39,hard,5187,N * N - N,val,"67 * 78 = 78 * 60 + 78 * 7
+78 * 60 = 4200 + 480 = 4680
+78 * 7 = 490 + 56 = 546
+546 - 39: 46 - 39 = 7, so 507
+4680 + 507 = 5187
+FINAL: 5187",5187.0,True,114
+validation_0142,59 * 6,medium,354,N * N,val,"59 * 6 = 300 + 54 = 354
+FINAL: 354",354.0,True,26
+validation_0143,33 * 75 - 88,hard,2387,N * N - N,val,"33 * 75 = 75 * 30 + 75 * 3
+75 * 30 = 2100 + 150 = 2250
+75 * 3 = 210 + 15 = 225
+225 - 88: 125 - 88 = 37, so 137
+2250 + 137 = 2387
+FINAL: 2387",2387.0,True,116
+validation_0144,(99 - 62) * 3,hard,111,(N - N) * N,val,"99 - 62 = 37
+37 * 3 = 90 + 21 = 111
+FINAL: 111",111.0,True,36
+validation_0145,50 + 2 * 2,medium,54,N + N * N,val,"First, do the multiplication inside the parentheses: 2 * 2 = 4
+Then, add the result to 50: 50 + 4 = 54
+FINAL: 54",54.0,True,44
+validation_0146,90 * 8,medium,720,N * N,val,"90 * 8 = 720
+FINAL: 720",720.0,True,17
+validation_0147,77 + 5 * 6,medium,107,N + N * N,val,"First, do the multiplication inside the parentheses: 5 * 6 = 30
+Then, add the result to 77: 77 + 30 = 107
+FINAL: 107",107.0,True,48
+validation_0148,31 + 91,easy,122,N + N,val,"31 + 91 = 122
+FINAL: 122",122.0,True,18
+validation_0149,80 + 6 * 9,medium,134,N + N * N,val,"First, do the multiplication inside the parentheses: 6 * 9 = 54
+Then, add the result to 80: 80 + 54 = 134
+FINAL: 134",134.0,True,48
+validation_0150,(88 - 42) * 8,hard,368,(N - N) * N,val,"88 - 42 = 46
+46 * 8 = 320 + 48 = 368
+FINAL: 368",368.0,True,37
+validation_0151,71 + 9 * 9,medium,152,N + N * N,val,"First, do the multiplication inside the parentheses: 9 * 9 = 81
+Then, add the result to 71: 71 + 81 = 152
+FINAL: 152",152.0,True,48
+validation_0152,49 + 95,easy,144,N + N,val,"49 + 95 = 144
+FINAL: 144",144.0,True,18
+validation_0153,27 + 5 * 6,medium,57,N + N * N,val,"First, do the multiplication inside the parentheses: 5 * 6 = 30
+Then, add the result to the first number: 27 + 30 = 57
+FINAL: 57",57.0,True,46
+validation_0154,49 * 50 - 73,hard,2377,N * N - N,val,"49 * 50 = 50 * 40 + 50 * 9
+50 * 40 = 2000
+50 * 9 = 450
+450 - 73: 150 - 73 = 77, so 377
+2000 + 377 = 2377
+FINAL: 2377",2377.0,True,96
+validation_0155,35 * 66 - 69,hard,2241,N * N - N,val,"35 * 66 = 66 * 30 + 66 * 5
+66 * 30 = 1800 + 180 = 1980
+66 * 5 = 300 + 30 = 330
+330 - 69: 130 - 69 = 61, so 261
+1980 + 261 = 2241
+FINAL: 2241",2241.0,True,116
+validation_0156,31 * 67 - 32,hard,2045,N * N - N,val,"31 * 67 = 67 * 30 + 67 * 1
+67 * 30 = 1800 + 210 = 2010
+67 * 1 = 60 + 7 = 67
+2010 + 67 = 2077
+2077 - 32: 77 - 32 = 45, so 1945
+FINAL: 1945",1945.0,False,113
+validation_0157,47 * 76 - 57,hard,3515,N * N - N,val,"47 * 76 = 76 * 40 + 76 * 7
+76 * 40 = 2800 + 240 = 3040
+76 * 7 = 490 + 42 = 532
+532 - 57: 132 - 57 = 75, so 475
+3040 + 475 = 3515
+FINAL: 3515",3515.0,True,116
+validation_0158,81 + 9 * 9,medium,162,N + N * N,val,"First, do the multiplication inside the parentheses: 9 * 9 = 81
+Then, add the result to 81: 81 + 81 = 162
+FINAL: 162",162.0,True,48
+validation_0159,81 + 6 * 8,medium,129,N + N * N,val,"First, do the multiplication inside the parentheses: 6 * 8 = 48
+Then, add the result to 81: 81 + 48 = 129
+FINAL: 129",129.0,True,48
+validation_0160,19 * 31 - 69,hard,520,N * N - N,val,"19 * 31 = 31 * 10 + 31 * 9
+31 * 10 = 300 + 10 = 310
+31 * 9 = 270 + 9 = 279
+279 - 69: 79 - 69 = 20, so 210
+310 + 210 = 520
+FINAL: 520",520.0,True,108
+validation_0161,59 * 80 - 82,hard,4638,N * N - N,val,"59 * 80 = 80 * 50 + 80 * 9
+80 * 50 = 4000
+80 * 9 = 720
+720 - 82: 120 - 82 = 38, so 638
+4000 + 638 = 4638
+FINAL: 4638",4638.0,True,96
+validation_0162,(88 - 58) * 8,hard,240,(N - N) * N,val,"88 - 58 = 30
+30 * 8 = 240
+FINAL: 240",240.0,True,28
+validation_0163,25 * 6,medium,150,N * N,val,"25 * 6 = 120 + 30 = 150
+FINAL: 150",150.0,True,26
+validation_0164,54 - 10,easy,44,N - N,val,"54 - 10 = 44
+FINAL: 44",44.0,True,16
+validation_0165,61 + 2 * 4,medium,69,N + N * N,val,"First, do the multiplication inside the parentheses: 2 * 4 = 8
+Then, add the result to 61: 61 + 8 = 69
+FINAL: 69",69.0,True,44
+validation_0166,30 + 98,easy,128,N + N,val,"30 + 98 = 128
+FINAL: 128",128.0,True,18
+validation_0167,45 * 3,medium,135,N * N,val,"45 * 3 = 120 + 15 = 135
+FINAL: 135",135.0,True,26
+validation_0168,87 - 32,easy,55,N - N,val,"87 - 32 = 55
+FINAL: 55",55.0,True,16
+validation_0169,81 - 34,easy,47,N - N,val,"81 - 34 = 47
+FINAL: 47",47.0,True,16
+validation_0170,(62 - 13) * 7,hard,343,(N - N) * N,val,"62 - 13 = 49
+49 * 7 = 280 + 63 = 343
+FINAL: 343",343.0,True,37
+validation_0171,58 + 67,easy,125,N + N,val,"58 + 67 = 125
+FINAL: 125",125.0,True,18
+validation_0172,34 * 7,medium,238,N * N,val,"34 * 7 = 210 + 28 = 238
+FINAL: 238",238.0,True,26
+validation_0173,15 + 56,easy,71,N + N,val,"15 + 56 = 71
+FINAL: 71",71.0,True,16
+validation_0174,11 + 4 * 9,medium,47,N + N * N,val,"First, do the multiplication inside the parentheses: 4 * 9 = 36
+Then, add the result to 11: 11 + 36 = 47
+FINAL: 47",47.0,True,46
+validation_0175,91 * 7,medium,637,N * N,val,"91 * 7 = 630 + 7 = 637
+FINAL: 637",637.0,True,25
+validation_0176,52 + 2 * 7,medium,66,N + N * N,val,"First, do the multiplication inside the parentheses: 2 * 7 = 14
+Then, add the result to 52: 52 + 14 = 66
+FINAL: 66",66.0,True,46
+validation_0177,49 + 6 * 8,medium,97,N + N * N,val,"First, do the multiplication inside the parentheses: 6 * 8 = 48
+Then, add the result to 49: 49 + 48 = 97
+FINAL: 97",97.0,True,46
+validation_0178,17 + 5 * 8,medium,57,N + N * N,val,"First, do the multiplication inside the parentheses: 5 * 8 = 40
+Then, add the result to 17: 17 + 40 = 57
+FINAL: 57",57.0,True,46
+validation_0179,(25 - 19) * 6,hard,36,(N - N) * N,val,"25 - 19 = 6
+6 * 6 = 36
+FINAL: 36",36.0,True,24
+validation_0180,73 - 28,easy,45,N - N,val,"73 - 28 = 45
+FINAL: 45",45.0,True,16
+validation_0181,65 - 41,easy,24,N - N,val,"65 - 41 = 24
+FINAL: 24",24.0,True,16
+validation_0182,61 - 18,easy,43,N - N,val,"61 - 18 = 43
+FINAL: 43",43.0,True,16
+validation_0183,57 + 4 * 8,medium,89,N + N * N,val,"First, do the multiplication inside the parentheses: 4 * 8 = 32
+Then, add the result to 57: 57 + 32 = 89
+FINAL: 89",89.0,True,46
+validation_0184,43 + 78,easy,121,N + N,val,"43 + 78 = 121
+FINAL: 121",121.0,True,18
+validation_0185,48 - 16,easy,32,N - N,val,"48 - 16 = 32
+FINAL: 32",32.0,True,16
+validation_0186,(79 - 42) * 6,hard,222,(N - N) * N,val,"79 - 42 = 37
+37 * 6 = 180 + 42 = 222
+FINAL: 222",222.0,True,37
+validation_0187,32 + 7 * 8,medium,88,N + N * N,val,"First, do the multiplication inside the parentheses: 7 * 8 = 56
+Then, add the result to 32: 32 + 56 = 88
+FINAL: 88",88.0,True,46
+validation_0188,78 * 88 - 27,hard,6837,N * N - N,val,"78 * 88 = 88 * 70 + 88 * 8
+88 * 70 = 5600 + 560 = 6160
+88 * 8 = 640 + 64 = 704
+704 - 27: 104 - 27 = 77, so 677
+6160 + 677 = 6837
+FINAL: 6837",6837.0,True,116
+validation_0189,76 - 73,easy,3,N - N,val,"76 - 73 = 3
+FINAL: 3",3.0,True,14
+validation_0190,17 * 5,medium,85,N * N,val,"17 * 5 = 50 + 35 = 85
+FINAL: 85",85.0,True,23
+validation_0191,56 * 9,medium,504,N * N,val,"56 * 9 = 450 + 54 = 504
+FINAL: 504",504.0,True,26
+validation_0192,10 + 33,easy,43,N + N,val,"10 + 33 = 43
+FINAL: 43",43.0,True,16
+validation_0193,(62 - 36) * 2,hard,52,(N - N) * N,val,"62 - 36 = 26
+26 * 2 = 40 + 12 = 52
+FINAL: 52",52.0,True,34
+validation_0194,36 + 2 * 8,medium,52,N + N * N,val,"First, do the multiplication inside the parentheses: 2 * 8 = 16
+Then, add the result to 36: 36 + 16 = 52
+FINAL: 52",52.0,True,46
+validation_0195,79 * 97 - 43,hard,7620,N * N - N,val,"79 * 97 = 97 * 70 + 97 * 9
+97 * 70 = 6300 + 490 = 6790
+97 * 9 = 810 + 63 = 873
+873 - 43: 73 - 43 = 30, so 830
+6790 + 830 = 7620
+FINAL: 7620",7620.0,True,115
+validation_0196,(86 - 86) * 6,hard,0,(N - N) * N,val,"86 - 86 = 0
+0 * 6 = 0
+FINAL: 0",0.0,True,22
+validation_0197,31 + 6 * 9,medium,85,N + N * N,val,"First, do the multiplication inside the parentheses: 6 * 9 = 54
+Then, add the result to 31: 31 + 54 = 85
+FINAL: 85",85.0,True,46
+validation_0198,(66 - 30) * 7,hard,252,(N - N) * N,val,"66 - 30 = 36
+36 * 7 = 210 + 42 = 252
+FINAL: 252",252.0,True,37
+validation_0199,37 * 3,medium,111,N * N,val,"37 * 3 = 90 + 21 = 111
+FINAL: 111",111.0,True,25
+validation_0200,75 - 67,easy,8,N - N,val,"75 - 67 = 8
+FINAL: 8",8.0,True,14
+validation_0201,(51 - 50) * 7,hard,7,(N - N) * N,val,"51 - 50 = 1
+1 * 7 = 7
+FINAL: 7",7.0,True,22
+validation_0202,14 * 4,medium,56,N * N,val,"14 * 4 = 40 + 16 = 56
+FINAL: 56",56.0,True,23
+validation_0203,79 - 32,easy,47,N - N,val,"79 - 32 = 47
+FINAL: 47",47.0,True,16
+validation_0204,(52 - 25) * 7,hard,189,(N - N) * N,val,"52 - 25 = 27
+27 * 7 = 140 + 49 = 189
+FINAL: 189",189.0,True,37
+validation_0205,81 * 3,medium,243,N * N,val,"81 * 3 = 240 + 3 = 243
+FINAL: 243",243.0,True,25
+validation_0206,69 - 50,easy,19,N - N,val,"69 - 50 = 19
+FINAL: 19",19.0,True,16
+validation_0207,(56 - 26) * 5,hard,150,(N - N) * N,val,"56 - 26 = 30
+30 * 5 = 150
+FINAL: 150",150.0,True,28
+validation_0208,42 * 66 - 35,hard,2737,N * N - N,val,"42 * 66 = 66 * 40 + 66 * 2
+66 * 40 = 2400 + 240 = 2640
+66 * 2 = 120 + 12 = 132
+132 - 35: 132 - 35 = 97, so 97
+2640 + 97 = 2737
+FINAL: 2737",2737.0,True,114
+validation_0209,18 * 25 - 60,hard,390,N * N - N,val,"18 * 25 = 25 * 10 + 25 * 8
+25 * 10 = 200 + 50 = 250
+25 * 8 = 160 + 40 = 200
+200 - 60: 100 - 60 = 40, so 140
+250 + 140 = 390
+FINAL: 390",390.0,True,110
+validation_0210,64 - 44,easy,20,N - N,val,"64 - 44 = 20
+FINAL: 20",20.0,True,16
+validation_0211,48 * 64 - 67,hard,3005,N * N - N,val,"48 * 64 = 64 * 40 + 64 * 8
+64 * 40 = 2400 + 160 = 2560
+64 * 8 = 480 + 32 = 512
+512 - 67: 112 - 67 = 45, so 445
+2560 + 445 = 3005
+FINAL: 3005",3005.0,True,116
+validation_0212,47 * 70 - 90,hard,3200,N * N - N,val,"47 * 70 = 70 * 40 + 70 * 7
+70 * 40 = 2800
+70 * 7 = 490
+490 - 90: 190 - 90 = 100, so 400
+2800 + 400 = 3200
+FINAL: 3200",3200.0,True,97
+validation_0213,61 - 31,easy,30,N - N,val,"61 - 31 = 30
+FINAL: 30",30.0,True,16
+validation_0214,59 - 54,easy,5,N - N,val,"59 - 54 = 5
+FINAL: 5",5.0,True,14
+validation_0215,(44 - 17) * 9,hard,243,(N - N) * N,val,"44 - 17 = 27
+27 * 9 = 180 + 63 = 243
+FINAL: 243",243.0,True,37
+validation_0216,(38 - 23) * 6,hard,90,(N - N) * N,val,"38 - 23 = 15
+15 * 6 = 60 + 30 = 90
+FINAL: 90",90.0,True,34
+validation_0217,(21 - 11) * 5,hard,50,(N - N) * N,val,"21 - 11 = 10
+10 * 5 = 50
+FINAL: 50",50.0,True,26
+validation_0218,55 + 5 * 6,medium,85,N + N * N,val,"First, do the multiplication inside the parentheses: 5 * 6 = 30
+Then, add the result to 55: 55 + 30 = 85
+FINAL: 85",85.0,True,46
+validation_0219,82 + 4 * 7,medium,110,N + N * N,val,"First, do the multiplication inside the parentheses: 4 * 7 = 28
+Then, add the result to 82: 82 + 28 = 110
+FINAL: 110",110.0,True,48
+validation_0220,29 - 15,easy,14,N - N,val,"29 - 15 = 14
+FINAL: 14",14.0,True,16
+validation_0221,28 * 76 - 76,hard,2052,N * N - N,val,"28 * 76 = 76 * 20 + 76 * 8
+76 * 20 = 1400 + 120 = 1520
+76 * 8 = 560 + 48 = 608
+608 - 76: 108 - 76 = 32, so 532
+1520 + 532 = 2052
+FINAL: 2052",2052.0,True,116
+validation_0222,21 + 5 * 6,medium,51,N + N * N,val,"First, do the multiplication inside the parentheses: 5 * 6 = 30
+Then, add the result to the first number: 21 + 30 = 51
+FINAL: 51",51.0,True,46
+validation_0223,92 - 45,easy,47,N - N,val,"92 - 45 = 47
+FINAL: 47",47.0,True,16
+validation_0224,56 + 5 * 9,medium,101,N + N * N,val,"First, do the multiplication inside the parentheses: 5 * 9 = 45
+Then, add the result to 56: 56 + 45 = 101
+FINAL: 101",101.0,True,48
+validation_0225,88 - 85,easy,3,N - N,val,"88 - 85 = 3
+FINAL: 3",3.0,True,14
+validation_0226,(79 - 39) * 6,hard,240,(N - N) * N,val,"79 - 39 = 40
+40 * 6 = 240
+FINAL: 240",240.0,True,28
+validation_0227,17 * 74 - 81,hard,1177,N * N - N,val,"17 * 74 = 74 * 10 + 74 * 7
+74 * 10 = 700 + 40 = 740
+74 * 7 = 490 + 28 = 518
+518 - 81: 118 - 81 = 37, so 437
+740 + 437 = 1177
+FINAL: 1177",1177.0,True,112
+validation_0228,(53 - 13) * 9,hard,360,(N - N) * N,val,"53 - 13 = 40
+40 * 9 = 360
+FINAL: 360",360.0,True,28
+validation_0229,96 - 91,easy,5,N - N,val,"96 - 91 = 5
+FINAL: 5",5.0,True,14
+validation_0230,12 + 58,easy,70,N + N,val,"12 + 58 = 70
+FINAL: 70",70.0,True,16
+validation_0231,(84 - 50) * 4,hard,136,(N - N) * N,val,"84 - 50 = 34
+34 * 4 = 120 + 16 = 136
+FINAL: 136",136.0,True,37
+validation_0232,14 + 33,easy,47,N + N,val,"14 + 33 = 47
+FINAL: 47",47.0,True,16
+validation_0233,(81 - 45) * 9,hard,324,(N - N) * N,val,"81 - 45 = 36
+36 * 9 = 270 + 54 = 324
+FINAL: 324",324.0,True,37
+validation_0234,15 * 15 - 63,hard,162,N * N - N,val,"15 * 15 = 15 * 10 + 15 * 5
+15 * 10 = 100 + 50 = 150
+15 * 5 = 50 + 25 = 75
+150 + 75 = 225
+225 - 63: 125 - 63 = 62, so 162
+FINAL: 162",162.0,True,107
+validation_0235,26 * 86 - 69,hard,2167,N * N - N,val,"26 * 86 = 86 * 20 + 86 * 6
+86 * 20 = 1600 + 120 = 1720
+86 * 6 = 480 + 36 = 516
+516 - 69: 116 - 69 = 47, so 447
+1720 + 447 = 2167
+FINAL: 2167",2167.0,True,116
+validation_0236,45 - 40,easy,5,N - N,val,"45 - 40 = 5
+FINAL: 5",5.0,True,14
+validation_0237,15 + 68,easy,83,N + N,val,"15 + 68 = 83
+FINAL: 83",83.0,True,16
+validation_0238,29 * 52 - 43,hard,1465,N * N - N,val,"29 * 52 = 52 * 20 + 52 * 9
+52 * 20 = 1000 + 40 = 1040
+52 * 9 = 450 + 18 = 468
+468 - 43: 68 - 43 = 25, so 425
+1040 + 425 = 1465
+FINAL: 1465",1465.0,True,114
+validation_0239,26 * 4,medium,104,N * N,val,"26 * 4 = 80 + 24 = 104
+FINAL: 104",104.0,True,25
+validation_0240,27 + 65,easy,92,N + N,val,"27 + 65 = 92
+FINAL: 92",92.0,True,16
+validation_0241,(81 - 62) * 2,hard,38,(N - N) * N,val,"81 - 62 = 19
+19 * 2 = 20 + 18 = 38
+FINAL: 38",38.0,True,34
+validation_0242,47 * 3,medium,141,N * N,val,"47 * 3 = 120 + 21 = 141
+FINAL: 141",141.0,True,26
+validation_0243,40 + 71,easy,111,N + N,val,"40 + 71 = 111
+FINAL: 111",111.0,True,18
+validation_0244,28 * 46 - 56,hard,1232,N * N - N,val,"28 * 46 = 46 * 20 + 46 * 8
+46 * 20 = 800 + 120 = 920
+46 * 8 = 320 + 48 = 368
+368 - 56: 68 - 56 = 12, so 312
+920 + 312 = 1232
+FINAL: 1232",1232.0,True,112
+validation_0245,26 + 81,easy,107,N + N,val,"26 + 81 = 107
+FINAL: 107",107.0,True,18
+validation_0246,65 - 49,easy,16,N - N,val,"65 - 49 = 16
+FINAL: 16",16.0,True,16
+validation_0247,10 * 85 - 92,hard,758,N * N - N,val,"10 * 85 = 85 * 10
+85 * 10 = 800 + 50 = 850
+850 - 92: 150 - 92 = 58, so 758
+FINAL: 758",758.0,True,69
+validation_0248,70 * 87 - 34,hard,6056,N * N - N,val,"70 * 87 = 87 * 70
+87 * 70 = 5600 + 490 = 6090
+6090 - 34: 90 - 34 = 56, so 576
+FINAL: 576",576.0,False,72
+validation_0249,(72 - 41) * 5,hard,155,(N - N) * N,val,"72 - 41 = 31
+31 * 5 = 150 + 5 = 155
+FINAL: 155",155.0,True,36
+validation_0250,28 - 16,easy,12,N - N,val,"28 - 16 = 12
+FINAL: 12",12.0,True,16
+validation_0251,60 - 40,easy,20,N - N,val,"60 - 40 = 20
+FINAL: 20",20.0,True,16
+validation_0252,90 - 80,easy,10,N - N,val,"90 - 80 = 10
+FINAL: 10",10.0,True,16
+validation_0253,32 + 4 * 7,medium,60,N + N * N,val,"First, do the multiplication inside the parentheses: 4 * 7 = 28
+Then, add the result to 32: 32 + 28 = 60
+FINAL: 60",60.0,True,46
+validation_0254,24 - 17,easy,7,N - N,val,"24 - 17 = 7
+FINAL: 7",7.0,True,14
+validation_0255,17 - 10,easy,7,N - N,val,"17 - 10 = 7
+FINAL: 7",7.0,True,14
+validation_0256,36 * 8,medium,288,N * N,val,"36 * 8 = 240 + 48 = 288
+FINAL: 288",288.0,True,26
+validation_0257,29 + 49,easy,78,N + N,val,"29 + 49 = 78
+FINAL: 78",78.0,True,16
+validation_0258,49 + 96,easy,145,N + N,val,"49 + 96 = 145
+FINAL: 145",145.0,True,18
+validation_0259,(73 - 30) * 7,hard,301,(N - N) * N,val,"73 - 30 = 43
+43 * 7 = 280 + 21 = 301
+FINAL: 301",301.0,True,37
+validation_0260,56 * 6,medium,336,N * N,val,"56 * 6 = 300 + 36 = 336
+FINAL: 336",336.0,True,26
+validation_0261,35 + 4 * 9,medium,71,N + N * N,val,"First, do the multiplication inside the parentheses: 4 * 9 = 36
+Then, add the result to 35: 35 + 36 = 71
+FINAL: 71",71.0,True,46
+validation_0262,37 - 29,easy,8,N - N,val,"37 - 29 = 8
+FINAL: 8",8.0,True,14
+validation_0263,40 * 93 - 15,hard,3705,N * N - N,val,"40 * 93 = 93 * 40
+93 * 40 = 3600 + 120 = 3720
+3720 - 15: 20 - 15 = 5, so 3705
+FINAL: 3705",3705.0,True,73
+validation_0264,83 + 3 * 9,medium,110,N + N * N,val,"First, do the multiplication inside the parentheses: 3 * 9 = 27
+Then, add the result to 83: 83 + 27 = 110
+FINAL: 110",110.0,True,48
+validation_0265,(41 - 19) * 5,hard,110,(N - N) * N,val,"41 - 19 = 22
+22 * 5 = 100 + 10 = 110
+FINAL: 110",110.0,True,37
+validation_0266,27 * 7,medium,189,N * N,val,"27 * 7 = 140 + 49 = 189
+FINAL: 189",189.0,True,26
+validation_0267,84 - 61,easy,23,N - N,val,"84 - 61 = 23
+FINAL: 23",23.0,True,16
+validation_0268,27 * 71 - 58,hard,1859,N * N - N,val,"27 * 71 = 71 * 20 + 71 * 7
+71 * 20 = 1400 + 20 = 1420
+71 * 7 = 490 + 7 = 497
+497 - 58: 97 - 58 = 39, so 439
+1420 + 439 = 1859
+FINAL: 1859",1859.0,True,113
+validation_0269,(68 - 15) * 5,hard,265,(N - N) * N,val,"68 - 15 = 53
+53 * 5 = 250 + 15 = 265
+FINAL: 265",265.0,True,37
+validation_0270,29 + 56,easy,85,N + N,val,"29 + 56 = 85
+FINAL: 85",85.0,True,16
+validation_0271,31 + 86,easy,117,N + N,val,"31 + 86 = 117
+FINAL: 117",117.0,True,18
+validation_0272,(66 - 26) * 8,hard,320,(N - N) * N,val,"66 - 26 = 40
+40 * 8 = 320
+FINAL: 320",320.0,True,28
+validation_0273,25 + 3 * 4,medium,37,N + N * N,val,"First, do the multiplication inside the parentheses: 3 * 4 = 12
+Then, add the result to the first number: 25 + 12 = 37
+FINAL: 37",37.0,True,46
+validation_0274,11 + 88,easy,99,N + N,val,"11 + 88 = 99
+FINAL: 99",99.0,True,16
+validation_0275,53 + 3 * 4,medium,65,N + N * N,val,"First, do the multiplication inside the parentheses: 3 * 4 = 12
+Then, add the result to 53: 53 + 12 = 65
+FINAL: 65",65.0,True,46
+validation_0276,10 * 4,medium,40,N * N,val,"10 * 4 = 40
+FINAL: 40",40.0,True,15
+validation_0277,(67 - 57) * 8,hard,80,(N - N) * N,val,"67 - 57 = 10
+10 * 8 = 80
+FINAL: 80",80.0,True,26
+validation_0278,61 + 3 * 4,medium,73,N + N * N,val,"First, do the multiplication inside the parentheses: 3 * 4 = 12
+Then, add the result to 61: 61 + 12 = 73
+FINAL: 73",73.0,True,46
+validation_0279,59 * 72 - 55,hard,4193,N * N - N,val,"59 * 72 = 72 * 50 + 72 * 9
+72 * 50 = 3500 + 100 = 3600
+72 * 9 = 630 + 18 = 648
+648 - 55: 48 - 55 = -67, so 593
+3600 + 593 = 4193
+FINAL: 4193",4193.0,True,115
+validation_0280,57 + 3 * 3,medium,66,N + N * N,val,"First, do the multiplication inside the parentheses: 3 * 3 = 9
+Then, add the result to 57: 57 + 9 = 66
+FINAL: 66",66.0,True,44
+validation_0281,44 - 31,easy,13,N - N,val,"44 - 31 = 13
+FINAL: 13",13.0,True,16
+validation_0282,90 - 19,easy,71,N - N,val,"90 - 19 = 71
+FINAL: 71",71.0,True,16
+validation_0283,52 + 86,easy,138,N + N,val,"52 + 86 = 138
+FINAL: 138",138.0,True,18
+validation_0284,44 + 3 * 8,medium,68,N + N * N,val,"First, do the multiplication inside the parentheses: 3 * 8 = 24
+Then, add the result to 44: 44 + 24 = 68
+FINAL: 68",68.0,True,46
+validation_0285,21 + 93,easy,114,N + N,val,"21 + 93 = 114
+FINAL: 114",114.0,True,18
+validation_0286,65 * 85 - 10,hard,5515,N * N - N,val,"65 * 85 = 85 * 60 + 85 * 5
+85 * 60 = 4800 + 300 = 5100
+85 * 5 = 400 + 25 = 425
+425 - 10: 25 - 10 = 15, so 415
+5100 + 415 = 5515
+FINAL: 5515",5515.0,True,115
+validation_0287,42 * 4,medium,168,N * N,val,"42 * 4 = 160 + 8 = 168
+FINAL: 168",168.0,True,25
+validation_0288,83 * 2,medium,166,N * N,val,"83 * 2 = 160 + 6 = 166
+FINAL: 166",166.0,True,25
+validation_0289,16 * 6,medium,96,N * N,val,"16 * 6 = 60 + 36 = 96
+FINAL: 96",96.0,True,23
+validation_0290,87 + 4 * 5,medium,107,N + N * N,val,"First, do the multiplication inside the parentheses: 4 * 5 = 20
+Then, add the result to 87: 87 + 20 = 107
+FINAL: 107",107.0,True,48
+validation_0291,36 * 4,medium,144,N * N,val,"36 * 4 = 120 + 24 = 144
+FINAL: 144",144.0,True,26
+validation_0292,73 - 61,easy,12,N - N,val,"73 - 61 = 12
+FINAL: 12",12.0,True,16
+validation_0293,53 * 2,medium,106,N * N,val,"53 * 2 = 100 + 6 = 106
+FINAL: 106",106.0,True,25
+validation_0294,11 + 35,easy,46,N + N,val,"11 + 35 = 46
+FINAL: 46",46.0,True,16
+validation_0295,94 * 2,medium,188,N * N,val,"94 * 2 = 180 + 8 = 188
+FINAL: 188",188.0,True,25
+validation_0296,58 - 13,easy,45,N - N,val,"58 - 13 = 45
+FINAL: 45",45.0,True,16
+validation_0297,83 - 65,easy,18,N - N,val,"83 - 65 = 18
+FINAL: 18",18.0,True,16
+validation_0298,72 * 6,medium,432,N * N,val,"72 * 6 = 420 + 12 = 432
+FINAL: 432",432.0,True,26
+validation_0299,69 + 75,easy,144,N + N,val,"69 + 75 = 144
+FINAL: 144",144.0,True,18
+train_1244,(77 - 17) * 9,hard,540,(N - N) * N,dev,"77 - 17 = 60
+60 * 9 = 540
+FINAL: 540",540.0,True,28
+train_1571,(74 - 39) * 4,hard,140,(N - N) * N,dev,"74 - 39 = 35
+35 * 4 = 120 + 20 = 140
+FINAL: 140",140.0,True,37
+train_0902,(42 - 10) * 6,hard,192,(N - N) * N,dev,"42 - 10 = 32
+32 * 6 = 180 + 12 = 192
+FINAL: 192",192.0,True,37
+train_0046,(87 - 78) * 2,hard,18,(N - N) * N,dev,"87 - 78 = 9
+9 * 2 = 18
+FINAL: 18",18.0,True,24
+train_1397,(74 - 27) * 5,hard,235,(N - N) * N,dev,"74 - 27 = 47
+47 * 5 = 200 + 35 = 235
+FINAL: 235",235.0,True,37
+train_1375,(47 - 35) * 4,hard,48,(N - N) * N,dev,"47 - 35 = 12
+12 * 4 = 40 + 8 = 48
+FINAL: 48",48.0,True,33
+train_1190,(12 - 12) * 5,hard,0,(N - N) * N,dev,"12 - 12 = 0
+0 * 5 = 0
+FINAL: 0",0.0,True,22
+train_0670,(87 - 38) * 5,hard,245,(N - N) * N,dev,"87 - 38 = 49
+49 * 5 = 200 + 45 = 245
+FINAL: 245",245.0,True,37
+train_0029,(64 - 36) * 3,hard,84,(N - N) * N,dev,"64 - 36 = 28
+28 * 3 = 60 + 24 = 84
+FINAL: 84",84.0,True,34
+train_1041,(97 - 75) * 7,hard,154,(N - N) * N,dev,"97 - 75 = 22
+22 * 7 = 140 + 14 = 154
+FINAL: 154",154.0,True,37
+train_1413,(23 - 13) * 9,hard,90,(N - N) * N,dev,"23 - 13 = 10
+10 * 9 = 90
+FINAL: 90",90.0,True,26
+train_0431,(70 - 23) * 6,hard,282,(N - N) * N,dev,"70 - 23 = 47
+47 * 6 = 240 + 42 = 282
+FINAL: 282",282.0,True,37
+train_1323,(73 - 21) * 9,hard,468,(N - N) * N,dev,"73 - 21 = 52
+52 * 9 = 450 + 18 = 468
+FINAL: 468",468.0,True,37
+train_0334,(54 - 44) * 3,hard,30,(N - N) * N,dev,"54 - 44 = 10
+10 * 3 = 30
+FINAL: 30",30.0,True,26
+train_1076,(87 - 67) * 7,hard,140,(N - N) * N,dev,"87 - 67 = 20
+20 * 7 = 140
+FINAL: 140",140.0,True,28
+train_1346,(45 - 15) * 5,hard,150,(N - N) * N,dev,"45 - 15 = 30
+30 * 5 = 150
+FINAL: 150",150.0,True,28
+train_1742,(51 - 30) * 2,hard,42,(N - N) * N,dev,"51 - 30 = 21
+21 * 2 = 40 + 2 = 42
+FINAL: 42",42.0,True,33
+train_1302,(81 - 11) * 9,hard,630,(N - N) * N,dev,"81 - 11 = 70
+70 * 9 = 630
+FINAL: 630",630.0,True,28
+train_0876,(62 - 18) * 6,hard,264,(N - N) * N,dev,"62 - 18 = 44
+44 * 6 = 240 + 24 = 264
+FINAL: 264",264.0,True,37
+train_0977,(78 - 22) * 6,hard,336,(N - N) * N,dev,"78 - 22 = 56
+56 * 6 = 300 + 36 = 336
+FINAL: 336",336.0,True,37
+train_0534,(74 - 12) * 5,hard,310,(N - N) * N,dev,"74 - 12 = 62
+62 * 5 = 300 + 10 = 310
+FINAL: 310",310.0,True,37
+train_0680,(67 - 18) * 4,hard,196,(N - N) * N,dev,"67 - 18 = 49
+49 * 4 = 160 + 36 = 196
+FINAL: 196",196.0,True,37
+train_1491,(65 - 14) * 5,hard,255,(N - N) * N,dev,"65 - 14 = 51
+51 * 5 = 250 + 5 = 255
+FINAL: 255",255.0,True,36
+train_1494,(73 - 50) * 9,hard,207,(N - N) * N,dev,"73 - 50 = 23
+23 * 9 = 180 + 27 = 207
+FINAL: 207",207.0,True,37
+train_0646,(72 - 44) * 8,hard,224,(N - N) * N,dev,"72 - 44 = 28
+28 * 8 = 160 + 64 = 224
+FINAL: 224",224.0,True,37
+train_0305,(74 - 12) * 7,hard,434,(N - N) * N,dev,"74 - 12 = 62
+62 * 7 = 420 + 14 = 434
+FINAL: 434",434.0,True,37
+train_1678,(87 - 19) * 9,hard,612,(N - N) * N,dev,"87 - 19 = 68
+68 * 9 = 540 + 72 = 612
+FINAL: 612",612.0,True,37
+train_1778,(89 - 65) * 2,hard,48,(N - N) * N,dev,"89 - 65 = 24
+24 * 2 = 40 + 8 = 48
+FINAL: 48",48.0,True,33
+train_0919,(90 - 18) * 3,hard,216,(N - N) * N,dev,"90 - 18 = 72
+72 * 3 = 210 + 6 = 216
+FINAL: 216",216.0,True,36
+train_1427,(60 - 19) * 6,hard,246,(N - N) * N,dev,"60 - 19 = 41
+41 * 6 = 240 + 6 = 246
+FINAL: 246",246.0,True,36
+train_0111,(75 - 21) * 9,hard,486,(N - N) * N,dev,"75 - 21 = 54
+54 * 9 = 450 + 36 = 486
+FINAL: 486",486.0,True,37
+train_0961,(95 - 45) * 3,hard,150,(N - N) * N,dev,"95 - 45 = 50
+50 * 3 = 150
+FINAL: 150",150.0,True,28
+train_0225,(60 - 60) * 9,hard,0,(N - N) * N,dev,"60 - 60 = 0
+0 * 9 = 0
+FINAL: 0",0.0,True,22
+train_0157,(95 - 58) * 2,hard,74,(N - N) * N,dev,"95 - 58 = 37
+37 * 2 = 60 + 14 = 74
+FINAL: 74",74.0,True,34
+train_1317,(68 - 67) * 5,hard,5,(N - N) * N,dev,"68 - 67 = 1
+1 * 5 = 5
+FINAL: 5",5.0,True,22
+train_0694,(99 - 33) * 8,hard,528,(N - N) * N,dev,"99 - 33 = 66
+66 * 8 = 480 + 48 = 528
+FINAL: 528",528.0,True,37
+train_0040,(50 - 46) * 8,hard,32,(N - N) * N,dev,"50 - 46 = 4
+4 * 8 = 32
+FINAL: 32",32.0,True,24
+train_0578,(56 - 44) * 7,hard,84,(N - N) * N,dev,"56 - 44 = 12
+12 * 7 = 70 + 14 = 84
+FINAL: 84",84.0,True,34
+train_0335,(84 - 76) * 6,hard,48,(N - N) * N,dev,"84 - 76 = 8
+8 * 6 = 48
+FINAL: 48",48.0,True,24
+train_0507,(77 - 52) * 5,hard,125,(N - N) * N,dev,"77 - 52 = 25
+25 * 5 = 100 + 25 = 125
+FINAL: 125",125.0,True,37
+train_0590,(95 - 93) * 2,hard,4,(N - N) * N,dev,"95 - 93 = 2
+2 * 2 = 4
+FINAL: 4",4.0,True,22
+train_0519,(83 - 75) * 2,hard,16,(N - N) * N,dev,"83 - 75 = 8
+8 * 2 = 16
+FINAL: 16",16.0,True,24
+train_1715,(57 - 13) * 3,hard,132,(N - N) * N,dev,"57 - 13 = 44
+44 * 3 = 120 + 12 = 132
+FINAL: 132",132.0,True,37
+train_0445,(98 - 61) * 5,hard,185,(N - N) * N,dev,"98 - 61 = 37
+37 * 5 = 150 + 35 = 185
+FINAL: 185",185.0,True,37
+train_0526,(87 - 32) * 4,hard,220,(N - N) * N,dev,"87 - 32 = 55
+55 * 4 = 200 + 20 = 220
+FINAL: 220",220.0,True,37
+train_0454,(77 - 63) * 5,hard,70,(N - N) * N,dev,"77 - 63 = 14
+14 * 5 = 50 + 20 = 70
+FINAL: 70",70.0,True,34
+train_1399,(50 - 40) * 3,hard,30,(N - N) * N,dev,"50 - 40 = 10
+10 * 3 = 30
+FINAL: 30",30.0,True,26
+train_1384,(48 - 34) * 5,hard,70,(N - N) * N,dev,"48 - 34 = 14
+14 * 5 = 50 + 20 = 70
+FINAL: 70",70.0,True,34
+train_0677,(77 - 52) * 6,hard,150,(N - N) * N,dev,"77 - 52 = 25
+25 * 6 = 120 + 30 = 150
+FINAL: 150",150.0,True,37
+train_1391,(66 - 10) * 4,hard,224,(N - N) * N,dev,"66 - 10 = 56
+56 * 4 = 200 + 24 = 224
+FINAL: 224",224.0,True,37
+train_1240,43 * 3,medium,129,N * N,dev,"43 * 3 = 120 + 9 = 129
+FINAL: 129",129.0,True,25
+train_1572,20 * 9,medium,180,N * N,dev,"20 * 9 = 180
+FINAL: 180",180.0,True,17
+train_0894,60 * 6,medium,360,N * N,dev,"60 * 6 = 360
+FINAL: 360",360.0,True,17
+train_0088,32 * 5,medium,160,N * N,dev,"32 * 5 = 150 + 10 = 160
+FINAL: 160",160.0,True,26
+train_1400,80 * 5,medium,400,N * N,dev,"80 * 5 = 400
+FINAL: 400",400.0,True,17
+train_1358,88 * 8,medium,704,N * N,dev,"88 * 8 = 640 + 64 = 704
+FINAL: 704",704.0,True,26
+train_1202,69 * 7,medium,483,N * N,dev,"69 * 7 = 420 + 63 = 483
+FINAL: 483",483.0,True,26
+train_0655,96 * 7,medium,672,N * N,dev,"96 * 7 = 630 + 42 = 672
+FINAL: 672",672.0,True,26
+train_0056,51 * 4,medium,204,N * N,dev,"51 * 4 = 200 + 4 = 204
+FINAL: 204",204.0,True,25
+train_1040,56 * 7,medium,392,N * N,dev,"56 * 7 = 350 + 42 = 392
+FINAL: 392",392.0,True,26
+train_1411,24 * 2,medium,48,N * N,dev,"24 * 2 = 40 + 8 = 48
+FINAL: 48",48.0,True,22
+train_0330,73 * 8,medium,584,N * N,dev,"73 * 8 = 560 + 24 = 584
+FINAL: 584",584.0,True,26
+train_1325,84 * 2,medium,168,N * N,dev,"84 * 2 = 160 + 8 = 168
+FINAL: 168",168.0,True,25
+train_0280,75 * 2,medium,150,N * N,dev,"75 * 2 = 140 + 10 = 150
+FINAL: 150",150.0,True,26
+train_1098,81 * 2,medium,162,N * N,dev,"81 * 2 = 160 + 2 = 162
+FINAL: 162",162.0,True,25
+train_1344,18 * 6,medium,108,N * N,dev,"18 * 6 = 60 + 48 = 108
+FINAL: 108",108.0,True,25
+train_1702,26 * 5,medium,130,N * N,dev,"26 * 5 = 100 + 30 = 130
+FINAL: 130",130.0,True,26
+train_1284,82 * 2,medium,164,N * N,dev,"82 * 2 = 160 + 4 = 164
+FINAL: 164",164.0,True,25
+train_0882,63 * 5,medium,315,N * N,dev,"63 * 5 = 300 + 15 = 315
+FINAL: 315",315.0,True,26
+train_0980,75 * 8,medium,600,N * N,dev,"75 * 8 = 560 + 40 = 600
+FINAL: 600",600.0,True,26
+train_0435,29 * 2,medium,58,N * N,dev,"29 * 2 = 40 + 18 = 58
+FINAL: 58",58.0,True,23
+train_0662,25 * 5,medium,125,N * N,dev,"25 * 5 = 100 + 25 = 125
+FINAL: 125",125.0,True,26
+train_1492,89 * 8,medium,712,N * N,dev,"89 * 8 = 640 + 72 = 712
+FINAL: 712",712.0,True,26
+train_1497,92 * 9,medium,828,N * N,dev,"92 * 9 = 810 + 18 = 828
+FINAL: 828",828.0,True,26
+train_0622,33 * 3,medium,99,N * N,dev,"33 * 3 = 90 + 9 = 99
+FINAL: 99",99.0,True,22
+train_0275,56 * 4,medium,224,N * N,dev,"56 * 4 = 200 + 24 = 224
+FINAL: 224",224.0,True,26
+train_1657,75 * 3,medium,225,N * N,dev,"75 * 3 = 210 + 15 = 225
+FINAL: 225",225.0,True,26
+train_1741,24 * 5,medium,120,N * N,dev,"24 * 5 = 100 + 20 = 120
+FINAL: 120",120.0,True,26
+train_0937,37 * 2,medium,74,N * N,dev,"37 * 2 = 60 + 14 = 74
+FINAL: 74",74.0,True,23
+train_1414,54 * 2,medium,108,N * N,dev,"54 * 2 = 100 + 8 = 108
+FINAL: 108",108.0,True,25
+train_0120,44 * 5,medium,220,N * N,dev,"44 * 5 = 200 + 20 = 220
+FINAL: 220",220.0,True,26
+train_0973,23 * 3,medium,69,N * N,dev,"23 * 3 = 60 + 9 = 69
+FINAL: 69",69.0,True,22
+train_0185,46 * 6,medium,276,N * N,dev,"46 * 6 = 240 + 36 = 276
+FINAL: 276",276.0,True,26
+train_0139,39 * 8,medium,312,N * N,dev,"39 * 8 = 240 + 72 = 312
+FINAL: 312",312.0,True,26
+train_1308,98 * 9,medium,882,N * N,dev,"98 * 9 = 810 + 72 = 882
+FINAL: 882",882.0,True,26
+train_0697,93 * 8,medium,744,N * N,dev,"93 * 8 = 720 + 24 = 744
+FINAL: 744",744.0,True,26
+train_0071,99 * 2,medium,198,N * N,dev,"99 * 2 = 180 + 18 = 198
+FINAL: 198",198.0,True,26
+train_0505,67 * 4,medium,268,N * N,dev,"67 * 4 = 240 + 28 = 268
+FINAL: 268",268.0,True,26
+train_0283,44 * 3,medium,132,N * N,dev,"44 * 3 = 120 + 12 = 132
+FINAL: 132",132.0,True,26
+train_0410,50 * 9,medium,450,N * N,dev,"50 * 9 = 450
+FINAL: 450",450.0,True,17
+train_0518,98 * 3,medium,294,N * N,dev,"98 * 3 = 270 + 24 = 294
+FINAL: 294",294.0,True,26
+train_0427,55 * 3,medium,165,N * N,dev,"55 * 3 = 150 + 15 = 165
+FINAL: 165",165.0,True,26
+train_1681,80 * 6,medium,480,N * N,dev,"80 * 6 = 480
+FINAL: 480",480.0,True,17
+train_0343,93 * 2,medium,186,N * N,dev,"93 * 2 = 180 + 6 = 186
+FINAL: 186",186.0,True,25
+train_0432,60 * 2,medium,120,N * N,dev,"60 * 2 = 120
+FINAL: 120",120.0,True,17
+train_0355,27 * 2,medium,54,N * N,dev,"27 * 2 = 40 + 14 = 54
+FINAL: 54",54.0,True,23
+train_1402,28 * 5,medium,140,N * N,dev,"28 * 5 = 100 + 40 = 140
+FINAL: 140",140.0,True,26
+train_1376,77 * 3,medium,231,N * N,dev,"77 * 3 = 210 + 21 = 231
+FINAL: 231",231.0,True,26
+train_0658,42 * 9,medium,378,N * N,dev,"42 * 9 = 360 + 18 = 378
+FINAL: 378",378.0,True,26
+train_1382,98 * 2,medium,196,N * N,dev,"98 * 2 = 180 + 16 = 196
+FINAL: 196",196.0,True,26
+train_1262,69 * 89 - 90,hard,6051,N * N - N,dev,"69 * 89 = 89 * 60 + 89 * 9
+89 * 60 = 4800 + 540 = 5340
+89 * 9 = 720 + 81 = 801
+801 - 90: 101 - 90 = 11, so 711
+5340 + 711 = 5051
+FINAL: 5051",5051.0,False,116
+train_1665,43 * 45 - 75,hard,1860,N * N - N,dev,"43 * 45 = 45 * 40 + 45 * 3
+45 * 40 = 1600 + 200 = 1800
+45 * 3 = 120 + 15 = 135
+135 - 75: 135 - 75 = 60, so 60
+1800 + 60 = 1860
+FINAL: 1860",1860.0,True,114
+train_0942,45 * 72 - 58,hard,3182,N * N - N,dev,"45 * 72 = 72 * 40 + 72 * 5
+72 * 40 = 2800 + 80 = 2880
+72 * 5 = 350 + 10 = 360
+360 - 58: 60 - 58 = 2, so 302
+2880 + 302 = 3182
+FINAL: 3182",3182.0,True,113
+train_0086,44 * 66 - 77,hard,2827,N * N - N,dev,"44 * 66 = 66 * 40 + 66 * 4
+66 * 40 = 2400 + 240 = 2640
+66 * 4 = 240 + 24 = 264
+264 - 77: 164 - 77 = 87, so 187
+2640 + 187 = 2827
+FINAL: 2827",2827.0,True,116
+train_1453,27 * 32 - 88,hard,776,N * N - N,dev,"27 * 32 = 32 * 20 + 32 * 7
+32 * 20 = 600 + 40 = 640
+32 * 7 = 210 + 14 = 224
+224 - 88: 124 - 88 = 36, so 136
+640 + 136 = 776
+FINAL: 776",776.0,True,110
+train_1360,41 * 62 - 12,hard,2530,N * N - N,dev,"41 * 62 = 62 * 40 + 62 * 1
+62 * 40 = 2400 + 80 = 2480
+62 * 1 = 60 + 2 = 62
+2480 + 62 = 2542
+2542 - 12: 42 - 12 = 30, so 2530
+FINAL: 2530",2530.0,True,112
+train_1203,77 * 93 - 56,hard,7105,N * N - N,dev,"77 * 93 = 93 * 70 + 93 * 7
+93 * 70 = 6300 + 210 = 6510
+93 * 7 = 630 + 21 = 651
+651 - 56: 51 - 56 = -5, so 645
+6510 + 645 = 7155
+FINAL: 7155",7155.0,False,114
+train_0653,29 * 57 - 20,hard,1633,N * N - N,dev,"29 * 57 = 57 * 20 + 57 * 9
+57 * 20 = 1000 + 140 = 1140
+57 * 9 = 450 + 63 = 513
+513 - 20: 113 - 20 = 93, so 493
+1140 + 493 = 1633
+FINAL: 1633",1633.0,True,116
+train_0047,14 * 19 - 79,hard,187,N * N - N,dev,"14 * 19 = 19 * 10 + 19 * 4
+19 * 10 = 100 + 90 = 190
+19 * 4 = 40 + 36 = 76
+76 - 79: 76 - 79 = 76 - 79 = 76 - 79 = 76 - 79 = 76 - 79 = 76 - 79 = 76 - 79 = 76 -",,False,128
+train_1058,47 * 76 - 36,hard,3536,N * N - N,dev,"47 * 76 = 76 * 40 + 76 * 7
+76 * 40 = 2800 + 240 = 3040
+76 * 7 = 490 + 42 = 532
+532 - 36: 132 - 36 = 96, so 496
+3040 + 496 = 3536
+FINAL: 3536",3536.0,True,116
+train_1461,34 * 75 - 28,hard,2522,N * N - N,dev,"34 * 75 = 75 * 30 + 75 * 4
+75 * 30 = 2100 + 150 = 2250
+75 * 4 = 280 + 20 = 300
+300 - 28: 100 - 28 = 72, so 272
+2250 + 272 = 2522
+FINAL: 2522",2522.0,True,116
+train_0364,14 * 36 - 29,hard,475,N * N - N,dev,"14 * 36 = 36 * 10 + 36 * 4
+36 * 10 = 300 + 60 = 360
+36 * 4 = 120 + 24 = 144
+144 - 29: 144 - 29 = 115, so 115
+360 + 115 = 475
+FINAL: 475",475.0,True,111
+train_1314,51 * 57 - 64,hard,2843,N * N - N,dev,"51 * 57 = 57 * 50 + 57 * 1
+57 * 50 = 2500 + 350 = 2850
+57 * 1 = 50 + 7 = 57
+2850 + 57 = 2907
+2907 - 64: 107 - 64 = 43, so 2843
+FINAL: 2843",2843.0,True,114
+train_0299,76 * 95 - 73,hard,7147,N * N - N,dev,"76 * 95 = 95 * 70 + 95 * 6
+95 * 70 = 6300 + 350 = 6650
+95 * 6 = 540 + 30 = 570
+570 - 73: 170 - 73 = 97, so 497
+6650 + 497 = 7147
+FINAL: 7147",7147.0,True,116
+train_1112,30 * 34 - 10,hard,1010,N * N - N,dev,"30 * 34 = 34 * 30
+34 * 30 = 900 + 120 = 1020
+1020 - 10: 20 - 10 = 10, so 1010
+FINAL: 1010",1010.0,True,73
+train_1332,16 * 28 - 88,hard,360,N * N - N,dev,"16 * 28 = 28 * 10 + 28 * 6
+28 * 10 = 200 + 80 = 280
+28 * 6 = 120 + 48 = 168
+168 - 88: 168 - 88 = 80, so 80
+280 + 80 = 360
+FINAL: 360",360.0,True,108
+train_1766,12 * 28 - 16,hard,320,N * N - N,dev,"12 * 28 = 28 * 10 + 28 * 2
+28 * 10 = 200 + 80 = 280
+28 * 2 = 40 + 16 = 56
+280 + 56 = 336
+336 - 16: 36 - 16 = 20, so 320
+FINAL: 320",320.0,True,106
+train_1285,14 * 62 - 62,hard,806,N * N - N,dev,"14 * 62 = 62 * 10 + 62 * 4
+62 * 10 = 600 + 20 = 620
+62 * 4 = 240 + 8 = 248
+248 - 62: 148 - 62 = 86, so 186
+620 + 186 = 806
+FINAL: 806",806.0,True,109
+train_0926,57 * 65 - 45,hard,3660,N * N - N,dev,"57 * 65 = 65 * 50 + 65 * 7
+65 * 50 = 3000 + 250 = 3250
+65 * 7 = 420 + 35 = 455
+455 - 45: 55 - 45 = 10, so 410
+3250 + 410 = 3660
+FINAL: 3660",3660.0,True,115
+train_0976,79 * 93 - 55,hard,7292,N * N - N,dev,"79 * 93 = 93 * 70 + 93 * 9
+93 * 70 = 6300 + 210 = 6510
+93 * 9 = 810 + 27 = 837
+837 - 55: 137 - 55 = 82, so 782
+6510 + 782 = 7292
+FINAL: 7292",7292.0,True,116
+train_0473,32 * 66 - 70,hard,2042,N * N - N,dev,"32 * 66 = 66 * 30 + 66 * 2
+66 * 30 = 1800 + 180 = 1980
+66 * 2 = 120 + 12 = 132
+132 - 70: 132 - 70 = 62, so 62
+1980 + 62 = 2042
+FINAL: 2042",2042.0,True,114
+train_0675,77 * 80 - 51,hard,6109,N * N - N,dev,"77 * 80 = 80 * 70 + 80 * 7
+80 * 70 = 5600
+80 * 7 = 560
+560 - 51: 60 - 51 = 9, so 509
+5600 + 509 = 6109
+FINAL: 6109",6109.0,True,94
+train_1545,53 * 71 - 10,hard,3753,N * N - N,dev,"53 * 71 = 71 * 50 + 71 * 3
+71 * 50 = 3500 + 50 = 3550
+71 * 3 = 210 + 3 = 213
+213 - 10: 13 - 10 = 3, so 203
+3550 + 203 = 3753
+FINAL: 3753",3753.0,True,112
+train_1547,45 * 58 - 80,hard,2530,N * N - N,dev,"45 * 58 = 58 * 40 + 58 * 5
+58 * 40 = 2000 + 320 = 2320
+58 * 5 = 250 + 40 = 290
+290 - 80: 90 - 80 = 10, so 210
+2320 + 210 = 2530
+FINAL: 2530",2530.0,True,115
+train_0630,16 * 69 - 52,hard,1052,N * N - N,dev,"16 * 69 = 69 * 10 + 69 * 6
+69 * 10 = 600 + 90 = 690
+69 * 6 = 360 + 54 = 414
+414 - 52: 114 - 52 = 62, so 362
+690 + 362 = 1052
+FINAL: 1052",1052.0,True,112
+train_0273,78 * 81 - 49,hard,6269,N * N - N,dev,"78 * 81 = 81 * 70 + 81 * 8
+81 * 70 = 5600 + 70 = 5670
+81 * 8 = 640 + 8 = 648
+648 - 49: 148 - 49 = 99, so 599
+5670 + 599 = 6269
+FINAL: 6269",6269.0,True,114
+train_1734,50 * 81 - 11,hard,4039,N * N - N,dev,"50 * 81 = 81 * 50
+81 * 50 = 4000 + 50 = 4050
+4050 - 11: 50 - 11 = 39, so 4039
+FINAL: 4039",4039.0,True,73
+train_1786,60 * 99 - 58,hard,5882,N * N - N,dev,"60 * 99 = 99 * 60
+99 * 60 = 5400 + 540 = 5940
+5940 - 58: 940 - 58 = 882, so 5882
+FINAL: 5882",5882.0,True,76
+train_0957,27 * 58 - 45,hard,1521,N * N - N,dev,"27 * 58 = 58 * 20 + 58 * 7
+58 * 20 = 1000 + 160 = 1160
+58 * 7 = 350 + 56 = 406
+406 - 45: 106 - 45 = 61, so 361
+1160 + 361 = 1521
+FINAL: 1521",1521.0,True,116
+train_1478,29 * 50 - 23,hard,1427,N * N - N,dev,"29 * 50 = 50 * 20 + 50 * 9
+50 * 20 = 1000
+50 * 9 = 450
+450 - 23: 50 - 23 = 27, so 427
+1000 + 427 = 1427
+FINAL: 1427",1427.0,True,95
+train_0147,85 * 85 - 63,hard,7162,N * N - N,dev,"85 * 85 = 85 * 80 + 85 * 5
+85 * 80 = 6400 + 400 = 6800
+85 * 5 = 400 + 25 = 425
+425 - 63: 125 - 63 = 62, so 362
+6800 + 362 = 7162
+FINAL: 7162",7162.0,True,116
+train_0975,89 * 94 - 85,hard,8281,N * N - N,dev,"89 * 94 = 94 * 80 + 94 * 9
+94 * 80 = 7200 + 320 = 7520
+94 * 9 = 810 + 36 = 846
+846 - 85: 146 - 85 = 61, so 761
+7520 + 761 = 8281
+FINAL: 8281",8281.0,True,116
+train_0232,63 * 71 - 56,hard,4417,N * N - N,dev,"63 * 71 = 71 * 60 + 71 * 3
+71 * 60 = 4200 + 60 = 4260
+71 * 3 = 210 + 3 = 213
+213 - 56: 13 - 56 = 49, so 159
+4260 + 159 = 4419
+FINAL: 4419",4419.0,False,113
+train_0197,15 * 72 - 74,hard,1006,N * N - N,dev,"15 * 72 = 72 * 10 + 72 * 5
+72 * 10 = 700 + 20 = 720
+72 * 5 = 350 + 10 = 360
+360 - 74: 160 - 74 = 86, so 286
+720 + 286 = 1006
+FINAL: 1006",1006.0,True,112
+train_1298,23 * 67 - 55,hard,1486,N * N - N,dev,"23 * 67 = 67 * 20 + 67 * 3
+67 * 20 = 1200 + 140 = 1340
+67 * 3 = 180 + 21 = 201
+201 - 55: 101 - 55 = 46, so 146
+1340 + 146 = 1486
+FINAL: 1486",1486.0,True,116
+train_0713,42 * 55 - 71,hard,2239,N * N - N,dev,"42 * 55 = 55 * 40 + 55 * 2
+55 * 40 = 2000 + 200 = 2200
+55 * 2 = 100 + 10 = 110
+110 - 71: 110 - 71 = 39, so 39
+2200 + 39 = 2239
+FINAL: 2239",2239.0,True,114
+train_0055,26 * 86 - 32,hard,2204,N * N - N,dev,"26 * 86 = 86 * 20 + 86 * 6
+86 * 20 = 1600 + 120 = 1720
+86 * 6 = 480 + 36 = 516
+516 - 32: 116 - 32 = 84, so 484
+1720 + 484 = 2204
+FINAL: 2204",2204.0,True,116
+train_0558,34 * 79 - 47,hard,2639,N * N - N,dev,"34 * 79 = 79 * 30 + 79 * 4
+79 * 30 = 2100 + 270 = 2370
+79 * 4 = 280 + 36 = 316
+316 - 47: 116 - 47 = 69, so 269
+2370 + 269 = 2639
+FINAL: 2639",2639.0,True,116
+train_0300,28 * 48 - 99,hard,1245,N * N - N,dev,"28 * 48 = 48 * 20 + 48 * 8
+48 * 20 = 800 + 160 = 960
+48 * 8 = 320 + 64 = 384
+384 - 99: 184 - 99 = 85, so 285
+960 + 285 = 1245
+FINAL: 1245",1245.0,True,113
+train_0448,55 * 69 - 28,hard,3767,N * N - N,dev,"55 * 69 = 69 * 50 + 69 * 5
+69 * 50 = 3000 + 450 = 3450
+69 * 5 = 300 + 45 = 345
+345 - 28: 45 - 28 = 17, so 317
+3450 + 317 = 3767
+FINAL: 3767",3767.0,True,115
+train_0569,73 * 90 - 92,hard,6478,N * N - N,dev,"73 * 90 = 90 * 70 + 90 * 3
+90 * 70 = 6300
+90 * 3 = 270
+270 - 92: 170 - 92 = 78, so 178
+6300 + 178 = 6478
+FINAL: 6478",6478.0,True,96
+train_0461,49 * 89 - 50,hard,4311,N * N - N,dev,"49 * 89 = 89 * 40 + 89 * 9
+89 * 40 = 3200 + 360 = 3560
+89 * 9 = 720 + 81 = 801
+801 - 50: 101 - 50 = 51, so 751
+3560 + 751 = 4311
+FINAL: 4311",4311.0,True,116
+train_1756,52 * 89 - 50,hard,4578,N * N - N,dev,"52 * 89 = 89 * 50 + 89 * 2
+89 * 50 = 4000 + 450 = 4450
+89 * 2 = 160 + 18 = 178
+178 - 50: 78 - 50 = 28, so 128
+4450 + 128 = 4578
+FINAL: 4578",4578.0,True,115
+train_0384,52 * 59 - 93,hard,2975,N * N - N,dev,"52 * 59 = 59 * 50 + 59 * 2
+59 * 50 = 2500 + 450 = 2950
+59 * 2 = 100 + 18 = 118
+118 - 93: 118 - 93 = 25, so 25
+2950 + 25 = 3075
+FINAL: 3075",3075.0,False,114
+train_0468,22 * 98 - 32,hard,2124,N * N - N,dev,"22 * 98 = 98 * 20 + 98 * 2
+98 * 20 = 1800 + 160 = 1960
+98 * 2 = 180 + 16 = 196
+196 - 32: 96 - 32 = 64, so 164
+1960 + 164 = 2124
+FINAL: 2124",2124.0,True,115
+train_0388,13 * 68 - 54,hard,830,N * N - N,dev,"13 * 68 = 68 * 10 + 68 * 3
+68 * 10 = 600 + 80 = 680
+68 * 3 = 180 + 24 = 204
+204 - 54: 104 - 54 = 50, so 150
+680 + 150 = 830
+FINAL: 830",830.0,True,110
+train_1456,58 * 61 - 32,hard,3506,N * N - N,dev,"58 * 61 = 61 * 50 + 61 * 8
+61 * 50 = 3000 + 50 = 3050
+61 * 8 = 480 + 8 = 488
+488 - 32: 88 - 32 = 56, so 456
+3050 + 456 = 3506
+FINAL: 3506",3506.0,True,113
+train_1389,10 * 92 - 15,hard,905,N * N - N,dev,"10 * 92 = 92 * 10
+92 * 10 = 900 + 20 = 920
+920 - 15: 20 - 15 = 5, so 905
+FINAL: 905",905.0,True,67
+train_0671,28 * 65 - 11,hard,1809,N * N - N,dev,"28 * 65 = 65 * 20 + 65 * 8
+65 * 20 = 1200 + 100 = 1300
+65 * 8 = 480 + 40 = 520
+520 - 11: 20 - 11 = 9, so 509
+1300 + 509 = 1809
+FINAL: 1809",1809.0,True,114
+train_1415,35 * 85 - 52,hard,2923,N * N - N,dev,"35 * 85 = 85 * 30 + 85 * 5
+85 * 30 = 2400 + 150 = 2550
+85 * 5 = 400 + 25 = 425
+425 - 52: 125 - 52 = 73, so 373
+2550 + 373 = 2923
+FINAL: 2923",2923.0,True,116
+train_1204,14 + 71,easy,85,N + N,dev,"14 + 71 = 85
+FINAL: 85",85.0,True,16
+train_1627,86 + 88,easy,174,N + N,dev,"86 + 88 = 174
+FINAL: 174",174.0,True,18
+train_0886,28 + 47,easy,75,N + N,dev,"28 + 47 = 75
+FINAL: 75",75.0,True,16
+train_0039,34 + 76,easy,110,N + N,dev,"34 + 76 = 110
+FINAL: 110",110.0,True,18
+train_1419,42 + 92,easy,134,N + N,dev,"42 + 92 = 134
+FINAL: 134",134.0,True,18
+train_1395,32 + 87,easy,119,N + N,dev,"32 + 87 = 119
+FINAL: 119",119.0,True,18
+train_1172,19 + 77,easy,96,N + N,dev,"19 + 77 = 96
+FINAL: 96",96.0,True,16
+train_0645,23 + 41,easy,64,N + N,dev,"23 + 41 = 64
+FINAL: 64",64.0,True,16
+train_0021,43 + 76,easy,119,N + N,dev,"43 + 76 = 119
+FINAL: 119",119.0,True,18
+train_1062,47 + 49,easy,96,N + N,dev,"47 + 49 = 96
+FINAL: 96",96.0,True,16
+train_1440,49 + 84,easy,133,N + N,dev,"49 + 84 = 133
+FINAL: 133",133.0,True,18
+train_0310,48 + 76,easy,124,N + N,dev,"48 + 76 = 124
+FINAL: 124",124.0,True,18
+train_1355,58 + 73,easy,131,N + N,dev,"58 + 73 = 131
+FINAL: 131",131.0,True,18
+train_0236,55 + 63,easy,118,N + N,dev,"55 + 63 = 118
+FINAL: 118",118.0,True,18
+train_1094,18 + 51,easy,69,N + N,dev,"18 + 51 = 69
+FINAL: 69",69.0,True,16
+train_1362,20 + 26,easy,46,N + N,dev,"20 + 26 = 46
+FINAL: 46",46.0,True,16
+train_1732,13 + 15,easy,28,N + N,dev,"13 + 15 = 28
+FINAL: 28",28.0,True,16
+train_1274,79 + 99,easy,178,N + N,dev,"79 + 99 = 178
+FINAL: 178",178.0,True,18
+train_0865,36 + 45,easy,81,N + N,dev,"36 + 45 = 81
+FINAL: 81",81.0,True,16
+train_1004,10 + 98,easy,108,N + N,dev,"10 + 98 = 108
+FINAL: 108",108.0,True,18
+train_0421,26 + 68,easy,94,N + N,dev,"26 + 68 = 94
+FINAL: 94",94.0,True,16
+train_0695,56 + 97,easy,153,N + N,dev,"56 + 97 = 153
+FINAL: 153",153.0,True,18
+train_1515,26 + 72,easy,98,N + N,dev,"26 + 72 = 98
+FINAL: 98",98.0,True,16
+train_1540,40 + 77,easy,117,N + N,dev,"40 + 77 = 117
+FINAL: 117",117.0,True,18
+train_0599,55 + 74,easy,129,N + N,dev,"55 + 74 = 129
+FINAL: 129",129.0,True,18
+train_0206,15 + 90,easy,105,N + N,dev,"15 + 90 = 105
+FINAL: 105",105.0,True,18
+train_1703,24 + 63,easy,87,N + N,dev,"24 + 63 = 87
+FINAL: 87",87.0,True,16
+train_1758,91 + 93,easy,184,N + N,dev,"91 + 93 = 184
+FINAL: 184",184.0,True,18
+train_0936,26 + 84,easy,110,N + N,dev,"26 + 84 = 110
+FINAL: 110",110.0,True,18
+train_1441,13 + 41,easy,54,N + N,dev,"13 + 41 = 54
+FINAL: 54",54.0,True,16
+train_0069,15 + 24,easy,39,N + N,dev,"15 + 24 = 39
+FINAL: 39",39.0,True,16
+train_0989,67 + 91,easy,158,N + N,dev,"67 + 91 = 158
+FINAL: 158",158.0,True,18
+train_0159,31 + 61,easy,92,N + N,dev,"31 + 61 = 92
+FINAL: 92",92.0,True,16
+train_0113,74 + 93,easy,167,N + N,dev,"74 + 93 = 167
+FINAL: 167",167.0,True,18
+train_1324,38 + 98,easy,136,N + N,dev,"38 + 98 = 136
+FINAL: 136",136.0,True,18
+train_0731,88 + 95,easy,183,N + N,dev,"88 + 95 = 183
+FINAL: 183",183.0,True,18
+train_0028,30 + 48,easy,78,N + N,dev,"30 + 48 = 78
+FINAL: 78",78.0,True,16
+train_0511,22 + 33,easy,55,N + N,dev,"22 + 33 = 55
+FINAL: 55",55.0,True,16
+train_0247,46 + 66,easy,112,N + N,dev,"46 + 66 = 112
+FINAL: 112",112.0,True,18
+train_0399,22 + 44,easy,66,N + N,dev,"22 + 44 = 66
+FINAL: 66",66.0,True,16
+train_0531,12 + 34,easy,46,N + N,dev,"12 + 34 = 46
+FINAL: 46",46.0,True,16
+train_0417,81 + 85,easy,166,N + N,dev,"81 + 85 = 166
+FINAL: 166",166.0,True,18
+train_1716,40 + 62,easy,102,N + N,dev,"40 + 62 = 102
+FINAL: 102",102.0,True,18
+train_0345,14 + 70,easy,84,N + N,dev,"14 + 70 = 84
+FINAL: 84",84.0,True,16
+train_0419,51 + 56,easy,107,N + N,dev,"51 + 56 = 107
+FINAL: 107",107.0,True,18
+train_0352,77 + 93,easy,170,N + N,dev,"77 + 93 = 170
+FINAL: 170",170.0,True,18
+train_1426,21 + 33,easy,54,N + N,dev,"21 + 33 = 54
+FINAL: 54",54.0,True,16
+train_1404,43 + 72,easy,115,N + N,dev,"43 + 72 = 115
+FINAL: 115",115.0,True,18
+train_0669,38 + 63,easy,101,N + N,dev,"38 + 63 = 101
+FINAL: 101",101.0,True,18
+train_1412,10 + 44,easy,54,N + N,dev,"10 + 44 = 54
+FINAL: 54",54.0,True,16
+train_1216,60 + 2 * 9,medium,78,N + N * N,dev,"First, do the multiplication inside the parentheses: 2 * 9 = 18
+Then, add the result to 60: 60 + 18 = 78
+FINAL: 78",78.0,True,46
+train_1573,13 + 7 * 7,medium,62,N + N * N,dev,"First, do the multiplication inside the parentheses: 7 * 7 = 49
+Then, add the result to 13: 13 + 49 = 62
+FINAL: 62",62.0,True,46
+train_0941,41 + 3 * 9,medium,68,N + N * N,dev,"First, do the multiplication inside the parentheses: 3 * 9 = 27
+Then, add the result to 41: 41 + 27 = 68
+FINAL: 68",68.0,True,46
+train_0058,19 + 4 * 5,medium,39,N + N * N,dev,"First, do the multiplication inside the parentheses: 4 * 5 = 20
+Then, add the result to 19: 19 + 20 = 39
+FINAL: 39",39.0,True,46
+train_1371,12 + 7 * 9,medium,75,N + N * N,dev,"First, do the multiplication inside the parentheses: 7 * 9 = 63
+Then, add the result to 12: 12 + 63 = 75
+FINAL: 75",75.0,True,46
+train_1328,90 + 7 * 9,medium,153,N + N * N,dev,"First, do the multiplication inside the parentheses: 7 * 9 = 63
+Then, add the result to 90: 90 + 63 = 153
+FINAL: 153",153.0,True,48
+train_1186,65 + 4 * 8,medium,97,N + N * N,dev,"First, do the multiplication inside the parentheses: 4 * 8 = 32
+Then, add the result to 65: 65 + 32 = 97
+FINAL: 97",97.0,True,46
+train_0714,97 + 4 * 8,medium,129,N + N * N,dev,"First, do the multiplication inside the parentheses: 4 * 8 = 32
+Then, add the result to 97: 97 + 32 = 129
+FINAL: 129",129.0,True,48
+train_0038,11 + 3 * 5,medium,26,N + N * N,dev,"First, do the multiplication inside the parentheses: 3 * 5 = 15
+Then, add the result to 11: 11 + 15 = 26
+FINAL: 26",26.0,True,46
+train_1063,59 + 3 * 6,medium,77,N + N * N,dev,"First, do the multiplication inside the parentheses: 3 * 6 = 18
+Then, add the result to 59: 59 + 18 = 77
+FINAL: 77",77.0,True,46
+train_1398,75 + 2 * 3,medium,81,N + N * N,dev,"First, do the multiplication inside the parentheses: 2 * 3 = 6
+Then, add the result to 75: 75 + 6 = 81
+FINAL: 81",81.0,True,44
+train_0358,12 + 2 * 3,medium,18,N + N * N,dev,"First, do the multiplication inside the parentheses: 2 * 3 = 6
+Then, add the result to 12: 12 + 6 = 18
+FINAL: 18",18.0,True,44
+train_1264,30 + 6 * 9,medium,84,N + N * N,dev,"First, do the multiplication inside the parentheses: 6 * 9 = 54
+Then, add the result to 30: 30 + 54 = 84
+FINAL: 84",84.0,True,46
+train_0284,19 + 2 * 3,medium,25,N + N * N,dev,"First, do the multiplication inside the parentheses: 2 * 3 = 6
+Then, add the result to 19: 19 + 6 = 25
+FINAL: 25",25.0,True,44
+train_1097,88 + 2 * 2,medium,92,N + N * N,dev,"First, do the multiplication inside the parentheses: 2 * 2 = 4
+Then, add the result to 88: 88 + 4 = 92
+FINAL: 92",92.0,True,44
+train_1300,77 + 4 * 6,medium,101,N + N * N,dev,"First, do the multiplication inside the parentheses: 4 * 6 = 24
+Then, add the result to 77: 77 + 24 = 101
+FINAL: 101",101.0,True,48
+train_1728,70 + 3 * 9,medium,97,N + N * N,dev,"First, do the multiplication inside the parentheses: 3 * 9 = 27
+Then, add the result to 70: 70 + 27 = 97
+FINAL: 97",97.0,True,46
+train_1237,16 + 5 * 6,medium,46,N + N * N,dev,"First, do the multiplication inside the parentheses: 5 * 6 = 30
+Then, add the result to 16: 16 + 30 = 46
+FINAL: 46",46.0,True,46
+train_0911,26 + 3 * 7,medium,47,N + N * N,dev,"First, do the multiplication inside the parentheses: 3 * 7 = 21
+Then, add the result to the first number: 26 + 21 = 47
+FINAL: 47",47.0,True,46
+train_1020,57 + 3 * 6,medium,75,N + N * N,dev,"First, do the multiplication inside the parentheses: 3 * 6 = 18
+Then, add the result to 57: 57 + 18 = 75
+FINAL: 75",75.0,True,46
+train_0501,61 + 4 * 7,medium,89,N + N * N,dev,"First, do the multiplication inside the parentheses: 4 * 7 = 28
+Then, add the result to 61: 61 + 28 = 89
+FINAL: 89",89.0,True,46
+train_0721,85 + 6 * 9,medium,139,N + N * N,dev,"First, do the multiplication inside the parentheses: 6 * 9 = 54
+Then, add the result to 85: 85 + 54 = 139
+FINAL: 139",139.0,True,48
+train_1464,67 + 7 * 9,medium,130,N + N * N,dev,"First, do the multiplication inside the parentheses: 7 * 9 = 63
+Then, add the result to 67: 67 + 63 = 130
+FINAL: 130",130.0,True,48
+train_1465,59 + 5 * 5,medium,84,N + N * N,dev,"First, do the multiplication inside the parentheses: 5 * 5 = 25
+Then, add the result to 59: 59 + 25 = 84
+FINAL: 84",84.0,True,46
+train_0673,26 + 3 * 8,medium,50,N + N * N,dev,"First, do the multiplication inside the parentheses: 3 * 8 = 24
+Then, add the result to the first number: 26 + 24 = 50
+FINAL: 50",50.0,True,46
+train_0258,96 + 3 * 5,medium,111,N + N * N,dev,"First, do the multiplication inside the parentheses: 3 * 5 = 15
+Then, add the result to 96: 96 + 15 = 111
+FINAL: 111",111.0,True,48
+train_1684,27 + 7 * 8,medium,83,N + N * N,dev,"First, do the multiplication inside the parentheses: 7 * 8 = 56
+Then, add the result to the first number: 27 + 56 = 83
+FINAL: 83",83.0,True,46
+train_1768,82 + 6 * 9,medium,136,N + N * N,dev,"First, do the multiplication inside the parentheses: 6 * 9 = 54
+Then, add the result to 82: 82 + 54 = 136
+FINAL: 136",136.0,True,48
+train_0999,47 + 3 * 7,medium,68,N + N * N,dev,"First, do the multiplication inside the parentheses: 3 * 7 = 21
+Then, add the result to 47: 47 + 21 = 68
+FINAL: 68",68.0,True,46
+train_1405,51 + 2 * 7,medium,65,N + N * N,dev,"First, do the multiplication inside the parentheses: 2 * 7 = 14
+Then, add the result to 51: 51 + 14 = 65
+FINAL: 65",65.0,True,46
+train_0095,96 + 2 * 9,medium,114,N + N * N,dev,"First, do the multiplication inside the parentheses: 2 * 9 = 18
+Then, add the result to 96: 96 + 18 = 114
+FINAL: 114",114.0,True,48
+train_1019,95 + 3 * 7,medium,116,N + N * N,dev,"First, do the multiplication inside the parentheses: 3 * 7 = 21
+Then, add the result to 95: 95 + 21 = 116
+FINAL: 116",116.0,True,48
+train_0210,94 + 2 * 5,medium,104,N + N * N,dev,"First, do the multiplication inside the parentheses: 2 * 5 = 10
+Then, add the result to 94: 94 + 10 = 104
+FINAL: 104",104.0,True,48
+train_0132,61 + 2 * 8,medium,77,N + N * N,dev,"First, do the multiplication inside the parentheses: 2 * 8 = 16
+Then, add the result to 61: 61 + 16 = 77
+FINAL: 77",77.0,True,46
+train_1253,57 + 4 * 7,medium,85,N + N * N,dev,"First, do the multiplication inside the parentheses: 4 * 7 = 28
+Then, add the result to 57: 57 + 28 = 85
+FINAL: 85",85.0,True,46
+train_0747,15 + 5 * 9,medium,60,N + N * N,dev,"First, do the multiplication inside the parentheses: 5 * 9 = 45
+Then, add the result to 15: 15 + 45 = 60
+FINAL: 60",60.0,True,46
+train_0049,49 + 2 * 3,medium,55,N + N * N,dev,"First, do the multiplication inside the parentheses: 2 * 3 = 6
+Then, add the result to 49: 49 + 6 = 55
+FINAL: 55",55.0,True,44
+train_0585,91 + 3 * 4,medium,103,N + N * N,dev,"First, do the multiplication inside the parentheses: 3 * 4 = 12
+Then, add the result to 91: 91 + 12 = 103
+FINAL: 103",103.0,True,48
+train_0296,92 + 3 * 7,medium,113,N + N * N,dev,"First, do the multiplication inside the parentheses: 3 * 7 = 21
+Then, add the result to 92: 92 + 21 = 113
+FINAL: 113",113.0,True,48
+train_0466,50 + 6 * 6,medium,86,N + N * N,dev,"First, do the multiplication inside the parentheses: 6 * 6 = 36
+Then, add the result to 50: 50 + 36 = 86
+FINAL: 86",86.0,True,46
+train_0595,38 + 2 * 8,medium,54,N + N * N,dev,"First, do the multiplication inside the parentheses: 2 * 8 = 16
+Then, add the result to 38: 38 + 16 = 54
+FINAL: 54",54.0,True,46
+train_0484,81 + 4 * 8,medium,113,N + N * N,dev,"First, do the multiplication inside the parentheses: 4 * 8 = 32
+Then, add the result to 81: 81 + 32 = 113
+FINAL: 113",113.0,True,48
+train_1709,19 + 8 * 9,medium,91,N + N * N,dev,"First, do the multiplication inside the parentheses: 8 * 9 = 72
+Then, add the result to 19: 19 + 72 = 91
+FINAL: 91",91.0,True,46
+train_0377,50 + 3 * 4,medium,62,N + N * N,dev,"First, do the multiplication inside the parentheses: 3 * 4 = 12
+Then, add the result to 50: 50 + 12 = 62
+FINAL: 62",62.0,True,46
+train_0494,59 + 5 * 6,medium,89,N + N * N,dev,"First, do the multiplication inside the parentheses: 5 * 6 = 30
+Then, add the result to 59: 59 + 30 = 89
+FINAL: 89",89.0,True,46
+train_0409,21 + 3 * 5,medium,36,N + N * N,dev,"First, do the multiplication inside the parentheses: 3 * 5 = 15
+Then, add the result to the first number: 21 + 15 = 36
+FINAL: 36",36.0,True,46
+train_1377,62 + 5 * 8,medium,102,N + N * N,dev,"First, do the multiplication inside the parentheses: 5 * 8 = 40
+Then, add the result to 62: 62 + 40 = 102
+FINAL: 102",102.0,True,48
+train_1340,86 + 2 * 3,medium,92,N + N * N,dev,"First, do the multiplication inside the parentheses: 2 * 3 = 6
+Then, add the result to 86: 86 + 6 = 92
+FINAL: 92",92.0,True,44
+train_0718,20 + 3 * 8,medium,44,N + N * N,dev,"First, do the multiplication inside the parentheses: 3 * 8 = 24
+Then, add the result to the first number: 20 + 24 = 44
+FINAL: 44",44.0,True,46
+train_1361,58 + 2 * 7,medium,72,N + N * N,dev,"First, do the multiplication inside the parentheses: 2 * 7 = 14
+Then, add the result to 58: 58 + 14 = 72
+FINAL: 72",72.0,True,46
+train_1176,20 - 13,easy,7,N - N,dev,"20 - 13 = 7
+FINAL: 7",7.0,True,14
+train_1596,49 - 11,easy,38,N - N,dev,"49 - 11 = 38
+FINAL: 38",38.0,True,16
+train_0912,92 - 41,easy,51,N - N,dev,"92 - 41 = 51
+FINAL: 51",51.0,True,16
+train_0045,55 - 38,easy,17,N - N,dev,"55 - 38 = 17
+FINAL: 17",17.0,True,16
+train_1388,74 - 10,easy,64,N - N,dev,"74 - 10 = 64
+FINAL: 64",64.0,True,16
+train_1326,53 - 16,easy,37,N - N,dev,"53 - 16 = 37
+FINAL: 37",37.0,True,16
+train_1153,72 - 10,easy,62,N - N,dev,"72 - 10 = 62
+FINAL: 62",62.0,True,16
+train_0634,80 - 55,easy,25,N - N,dev,"80 - 55 = 25
+FINAL: 25",25.0,True,16
+train_0024,89 - 85,easy,4,N - N,dev,"89 - 85 = 4
+FINAL: 4",4.0,True,14
+train_1047,89 - 25,easy,64,N - N,dev,"89 - 25 = 64
+FINAL: 64",64.0,True,16
+train_1436,66 - 39,easy,27,N - N,dev,"66 - 39 = 27
+FINAL: 27",27.0,True,16
+train_0298,84 - 52,easy,32,N - N,dev,"84 - 52 = 32
+FINAL: 32",32.0,True,16
+train_1277,68 - 45,easy,23,N - N,dev,"68 - 45 = 23
+FINAL: 23",23.0,True,16
+train_0251,34 - 32,easy,2,N - N,dev,"34 - 32 = 2
+FINAL: 2",2.0,True,14
+train_1080,51 - 34,easy,17,N - N,dev,"51 - 34 = 17
+FINAL: 17",17.0,True,16
+train_1295,74 - 22,easy,52,N - N,dev,"74 - 22 = 52
+FINAL: 52",52.0,True,16
+train_1749,75 - 65,easy,10,N - N,dev,"75 - 65 = 10
+FINAL: 10",10.0,True,16
+train_1215,78 - 72,easy,6,N - N,dev,"78 - 72 = 6
+FINAL: 6",6.0,True,14
+train_0891,60 - 21,easy,39,N - N,dev,"60 - 21 = 39
+FINAL: 39",39.0,True,16
+train_0991,48 - 41,easy,7,N - N,dev,"48 - 41 = 7
+FINAL: 7",7.0,True,14
+train_0434,91 - 59,easy,32,N - N,dev,"91 - 59 = 32
+FINAL: 32",32.0,True,16
+train_0647,33 - 27,easy,6,N - N,dev,"33 - 27 = 6
+FINAL: 6",6.0,True,14
+train_1499,94 - 84,easy,10,N - N,dev,"94 - 84 = 10
+FINAL: 10",10.0,True,16
+train_1501,80 - 31,easy,49,N - N,dev,"80 - 31 = 49
+FINAL: 49",49.0,True,16
+train_0594,58 - 55,easy,3,N - N,dev,"58 - 55 = 3
+FINAL: 3",3.0,True,14
+train_0240,90 - 74,easy,16,N - N,dev,"90 - 74 = 16
+FINAL: 16",16.0,True,16
+train_1667,30 - 20,easy,10,N - N,dev,"30 - 20 = 10
+FINAL: 10",10.0,True,16
+train_1764,61 - 57,easy,4,N - N,dev,"61 - 57 = 4
+FINAL: 4",4.0,True,14
+train_0928,77 - 54,easy,23,N - N,dev,"77 - 54 = 23
+FINAL: 23",23.0,True,16
+train_1439,64 - 30,easy,34,N - N,dev,"64 - 30 = 34
+FINAL: 34",34.0,True,16
+train_0094,38 - 19,easy,19,N - N,dev,"38 - 19 = 19
+FINAL: 19",19.0,True,16
+train_0979,51 - 46,easy,5,N - N,dev,"51 - 46 = 5
+FINAL: 5",5.0,True,14
+train_0186,41 - 36,easy,5,N - N,dev,"41 - 36 = 5
+FINAL: 5",5.0,True,14
+train_0143,55 - 22,easy,33,N - N,dev,"55 - 22 = 33
+FINAL: 33",33.0,True,16
+train_1254,91 - 68,easy,23,N - N,dev,"91 - 68 = 23
+FINAL: 23",23.0,True,16
+train_0689,87 - 11,easy,76,N - N,dev,"87 - 11 = 76
+FINAL: 76",76.0,True,16
+train_0031,91 - 83,easy,8,N - N,dev,"91 - 83 = 8
+FINAL: 8",8.0,True,14
+train_0509,38 - 14,easy,24,N - N,dev,"38 - 14 = 24
+FINAL: 24",24.0,True,16
+train_0259,61 - 42,easy,19,N - N,dev,"61 - 42 = 19
+FINAL: 19",19.0,True,16
+train_0402,91 - 32,easy,59,N - N,dev,"91 - 32 = 59
+FINAL: 59",59.0,True,16
+train_0522,71 - 32,easy,39,N - N,dev,"71 - 32 = 39
+FINAL: 39",39.0,True,16
+train_0429,47 - 33,easy,14,N - N,dev,"47 - 33 = 14
+FINAL: 14",14.0,True,16
+train_1724,60 - 56,easy,4,N - N,dev,"60 - 56 = 4
+FINAL: 4",4.0,True,14
+train_0314,49 - 29,easy,20,N - N,dev,"49 - 29 = 20
+FINAL: 20",20.0,True,16
+train_0430,96 - 94,easy,2,N - N,dev,"96 - 94 = 2
+FINAL: 2",2.0,True,14
+train_0327,98 - 55,easy,43,N - N,dev,"98 - 55 = 43
+FINAL: 43",43.0,True,16
+train_1390,80 - 40,easy,40,N - N,dev,"80 - 40 = 40
+FINAL: 40",40.0,True,16
+train_1337,92 - 34,easy,58,N - N,dev,"92 - 34 = 58
+FINAL: 58",58.0,True,16
+train_0637,57 - 31,easy,26,N - N,dev,"57 - 31 = 26
+FINAL: 26",26.0,True,16
+train_1363,42 - 33,easy,9,N - N,dev,"42 - 33 = 9
+FINAL: 9",9.0,True,14

@@ -1,0 +1,7 @@
+set,opening,acc,acc_no_tens_operand,strict
+validation a*b-c,none,0.6,0.5476190476190477,1.0
+validation a*b-c,split_b,0.22,0.23809523809523808,0.98
+validation a*b-c,split_a,0.5,0.4523809523809524,1.0
+training a*b-c,none,0.61,0.5384615384615384,0.9966666666666667
+training a*b-c,split_b,0.24,0.2591093117408907,0.99
+training a*b-c,split_a,0.43,0.3765182186234818,1.0

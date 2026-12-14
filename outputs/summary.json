@@ -1,0 +1,33 @@
+{
+ "gpu": "NVIDIA L4",
+ "train_dtype": "torch.bfloat16",
+ "final_lora": {
+  "r": 1,
+  "lora_alpha": 32,
+  "target_modules": [
+   "q_proj",
+   "k_proj",
+   "v_proj",
+   "o_proj",
+   "gate_proj",
+   "up_proj",
+   "down_proj"
+  ]
+ },
+ "final_trainable_params": 549888,
+ "val": {
+  "base": 0.39,
+  "baseline": 0.96,
+  "sft_only": null,
+  "final": 0.9566666666666667
+ },
+ "train_minutes": {
+  "baseline": 19.883540161450703,
+  "final_phase1": 45.65748860438665,
+  "final_phase2": 11.082533192634582
+ },
+ "selected_checkpoint": {
+  "run": "final_phase1",
+  "step": 150
+ }
+}

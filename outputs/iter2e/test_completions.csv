@@ -1,0 +1,2247 @@
+id,expression,difficulty,completion,pred,parsed
+test_0000,62 - 17,easy,"62 - 10 = 52
+52 - 7 = 45
+FINAL: 45",45,True
+test_0001,36 * 6,medium,"36 * 6 = 216
+FINAL: 216",216,True
+test_0002,(41 - 25) * 2,hard,"41 - 20 = 21
+21 - 5 = 16
+16 * 2 = 32
+FINAL: 32",32,True
+test_0003,21 + 50,easy,"21 + 50 = 71
+FINAL: 71",71,True
+test_0004,98 - 15,easy,"98 - 10 = 88
+88 - 5 = 83
+FINAL: 83",83,True
+test_0005,79 - 73,easy,"79 - 70 = 9
+9 - 3 = 6
+FINAL: 6",6,True
+test_0006,(90 - 84) * 4,hard,"90 - 80 = 10
+10 - 4 = 6
+6 * 4 = 24
+FINAL: 24",24,True
+test_0007,27 + 99,easy,"27 + 90 = 117
+117 + 9 = 126
+FINAL: 126",126,True
+test_0008,21 * 58 - 66,hard,"21 * 58 = 58 * 20 + 58 * 1
+58 * 2 = 116
+58 * 20 = 1160
+58 * 1 = 58
+1160 + 58 = 1218
+1218 - 60 = 1158
+1158 - 6 = 1152
+FINAL: 1152",1152,True
+test_0009,99 + 2 * 3,medium,"First, do the multiplication inside the parentheses: 2 * 3 = 6
+Then, add the result to 99: 99 + 6 = 105
+FINAL: 105",105,True
+test_0010,57 + 7 * 8,medium,"First, do the multiplication inside the parentheses: 7 * 8 = 56
+Then, add the result to 57: 57 + 56 = 113
+FINAL: 113",113,True
+test_0011,50 + 2 * 3,medium,"First, do the multiplication inside the parentheses: 2 * 3 = 6
+Then, add the result to 50: 50 + 6 = 56
+FINAL: 56",56,True
+test_0012,54 + 86,easy,"54 + 80 = 134
+134 + 6 = 140
+FINAL: 140",140,True
+test_0013,35 * 58 - 77,hard,"35 * 58 = 58 * 30 + 58 * 5
+58 * 3 = 174
+58 * 5 = 290
+58 * 30 = 1740
+1740 + 290 = 2030
+2030 - 70 = 1960
+1960 - 7 = 1953
+FINAL: 1953",1953,True
+test_0014,85 - 61,easy,"85 - 60 = 25
+25 - 1 = 24
+FINAL: 24",24,True
+test_0015,89 * 6,medium,"89 * 6 = 534
+FINAL: 534",534,True
+test_0016,99 - 79,easy,"99 - 70 = 29
+29 - 9 = 20
+FINAL: 20",20,True
+test_0017,19 + 85,easy,"19 + 80 = 99
+99 + 5 = 104
+FINAL: 104",104,True
+test_0018,62 - 46,easy,"62 - 40 = 22
+22 - 6 = 16
+FINAL: 16",16,True
+test_0019,61 + 63,easy,"61 + 60 = 121
+121 + 3 = 124
+FINAL: 124",124,True
+test_0020,85 + 2 * 8,medium,"First, do the multiplication inside the parentheses: 2 * 8 = 16
+Then, add the result to 85: 85 + 16 = 101
+FINAL: 101",101,True
+test_0021,24 + 58,easy,"24 + 50 = 74
+74 + 8 = 82
+FINAL: 82",82,True
+test_0022,48 - 33,easy,"48 - 30 = 18
+18 - 3 = 15
+FINAL: 15",15,True
+test_0023,22 + 86,easy,"22 + 80 = 102
+102 + 6 = 108
+FINAL: 108",108,True
+test_0024,17 * 90 - 28,hard,"17 * 90 = 90 * 10 + 90 * 7
+90 * 1 = 90
+90 * 10 = 900
+90 * 7 = 630
+900 + 630 = 1530
+1530 - 20 = 1510
+1510 - 8 = 1502
+FINAL: 1502",1502,True
+test_0025,36 + 73,easy,"36 + 70 = 106
+106 + 3 = 109
+FINAL: 109",109,True
+test_0026,(94 - 64) * 7,hard,"94 - 60 = 34
+34 - 4 = 30
+30 * 7 = 210
+FINAL: 210",210,True
+test_0027,83 - 26,easy,"83 - 20 = 63
+63 - 6 = 57
+FINAL: 57",57,True
+test_0028,(62 - 12) * 8,hard,"62 - 10 = 52
+52 - 2 = 50
+50 * 8 = 400
+FINAL: 400",400,True
+test_0029,94 - 63,easy,"94 - 60 = 34
+34 - 3 = 31
+FINAL: 31",31,True
+test_0030,(92 - 61) * 4,hard,"92 - 60 = 32
+32 - 1 = 31
+31 * 4 = 124
+FINAL: 124",124,True
+test_0031,19 * 9,medium,"19 * 9 = 171
+FINAL: 171",171,True
+test_0032,76 - 54,easy,"76 - 50 = 26
+26 - 4 = 22
+FINAL: 22",22,True
+test_0033,(68 - 57) * 6,hard,"68 - 50 = 18
+18 - 7 = 11
+11 * 6 = 66
+FINAL: 66",66,True
+test_0034,81 * 4,medium,"81 * 4 = 324
+FINAL: 324",324,True
+test_0035,19 - 10,easy,"19 - 10 = 9
+FINAL: 9",9,True
+test_0036,70 * 89 - 16,hard,"70 * 89 = 89 * 70 + 89 * 0
+89 * 7 = 623
+89 * 70 = 6230
+89 * 0 = 0
+6230 + 0 = 6230
+6230 - 10 = 6220
+6220 - 6 = 6214
+FINAL: 6214",6214,True
+test_0037,37 + 67,easy,"37 + 60 = 97
+97 + 7 = 104
+FINAL: 104",104,True
+test_0038,90 - 60,easy,"90 - 60 = 30
+FINAL: 30",30,True
+test_0039,59 - 32,easy,"59 - 30 = 29
+29 - 2 = 27
+FINAL: 27",27,True
+test_0040,44 + 50,easy,"44 + 50 = 94
+FINAL: 94",94,True
+test_0041,(84 - 37) * 9,hard,"84 - 30 = 54
+54 - 7 = 47
+47 * 9 = 423
+FINAL: 423",423,True
+test_0042,40 + 48,easy,"40 + 40 = 80
+80 + 8 = 88
+FINAL: 88",88,True
+test_0043,(74 - 73) * 5,hard,"74 - 73 = 1
+1 * 5 = 5
+FINAL: 5",5,True
+test_0044,(28 - 11) * 6,hard,"28 - 10 = 18
+18 - 1 = 17
+17 * 6 = 102
+FINAL: 102",102,True
+test_0045,35 + 99,easy,"35 + 90 = 125
+125 + 9 = 134
+FINAL: 134",134,True
+test_0046,(72 - 27) * 7,hard,"72 - 20 = 52
+52 - 7 = 45
+45 * 7 = 315
+FINAL: 315",315,True
+test_0047,59 - 28,easy,"59 - 20 = 39
+39 - 8 = 31
+FINAL: 31",31,True
+test_0048,18 + 3 * 3,medium,"First, do the multiplication inside the parentheses: 3 * 3 = 9
+Then, add the result to 18: 18 + 9 = 27
+FINAL: 27",27,True
+test_0049,75 - 38,easy,"75 - 30 = 45
+45 - 8 = 37
+FINAL: 37",37,True
+test_0050,79 + 2 * 5,medium,"First, do the multiplication inside the parentheses: 2 * 5 = 10
+Then, add the result to 79: 79 + 10 = 89
+FINAL: 89",89,True
+test_0051,67 * 87 - 41,hard,"67 * 87 = 87 * 60 + 87 * 7
+87 * 6 = 522
+87 * 60 = 5220
+87 * 7 = 609
+5220 + 609 = 5829
+5829 - 40 = 5789
+5789 - 1 = 5790
+FINAL: 5790",5790,True
+test_0052,11 + 3 * 7,medium,"First, do the multiplication inside the parentheses: 3 * 7 = 21
+Then, add the result to 11: 11 + 21 = 32
+FINAL: 32",32,True
+test_0053,44 * 49 - 99,hard,"44 * 49 = 49 * 40 + 49 * 4
+49 * 4 = 196
+49 * 40 = 1960
+1960 + 196 = 2156
+2156 - 90 = 2066
+2066 - 9 = 2057
+FINAL: 2057",2057,True
+test_0054,20 * 80 - 30,hard,"20 * 80 = 80 * 20 + 80 * 0
+80 * 2 = 160
+80 * 20 = 1600
+80 * 0 = 0
+1600 + 0 = 1600
+1600 - 30 = 1570
+FINAL: 1570",1570,True
+test_0055,33 + 71,easy,"33 + 70 = 103
+103 + 1 = 104
+FINAL: 104",104,True
+test_0056,41 + 2 * 7,medium,"First, do the multiplication inside the parentheses: 2 * 7 = 14
+Then, add the result to 41: 41 + 14 = 55
+FINAL: 55",55,True
+test_0057,(70 - 67) * 2,hard,"70 - 60 = 10
+10 - 7 = 3
+3 * 2 = 6
+FINAL: 6",6,True
+test_0058,(96 - 35) * 4,hard,"96 - 30 = 66
+66 - 5 = 61
+61 * 4 = 244
+FINAL: 244",244,True
+test_0059,69 * 81 - 33,hard,"69 * 81 = 81 * 60 + 81 * 9
+81 * 6 = 486
+81 * 60 = 4860
+81 * 9 = 729
+4860 + 729 = 5589
+5589 - 30 = 5559
+5559 - 3 = 5556
+FINAL: 5556",5556,True
+test_0060,43 * 9,medium,"43 * 9 = 387
+FINAL: 387",387,True
+test_0061,13 * 9,medium,"13 * 9 = 117
+FINAL: 117",117,True
+test_0062,(81 - 62) * 7,hard,"81 - 60 = 21
+21 - 2 = 19
+19 * 7 = 133
+FINAL: 133",133,True
+test_0063,21 + 89,easy,"21 + 80 = 101
+101 + 9 = 110
+FINAL: 110",110,True
+test_0064,60 * 5,medium,"60 * 5 = 300
+FINAL: 300",300,True
+test_0065,72 * 96 - 69,hard,"72 * 96 = 96 * 70 + 96 * 2
+96 * 7 = 672
+96 * 2 = 192
+96 * 70 = 6720
+6720 + 192 = 6912
+6912 - 60 = 6852
+6852 - 9 = 6843
+FINAL: 6843",6843,True
+test_0066,19 + 67,easy,"19 + 60 = 79
+79 + 7 = 86
+FINAL: 86",86,True
+test_0067,42 - 41,easy,"42 - 40 = 2
+2 - 1 = 1
+FINAL: 1",1,True
+test_0068,28 + 65,easy,"28 + 60 = 88
+88 + 5 = 93
+FINAL: 93",93,True
+test_0069,73 * 4,medium,"73 * 4 = 292
+FINAL: 292",292,True
+test_0070,33 + 81,easy,"33 + 80 = 113
+113 + 1 = 114
+FINAL: 114",114,True
+test_0071,67 * 68 - 47,hard,"67 * 68 = 68 * 60 + 68 * 7
+68 * 6 = 408
+68 * 60 = 4080
+68 * 7 = 476
+4080 + 476 = 4556
+4556 - 40 = 4516
+4516 - 7 = 4509
+FINAL: 4509",4509,True
+test_0072,47 - 21,easy,"47 - 20 = 27
+27 - 1 = 26
+FINAL: 26",26,True
+test_0073,75 - 50,easy,"75 - 50 = 25
+FINAL: 25",25,True
+test_0074,98 - 44,easy,"98 - 40 = 58
+58 - 4 = 54
+FINAL: 54",54,True
+test_0075,58 * 2,medium,"58 * 2 = 116
+FINAL: 116",116,True
+test_0076,22 + 6 * 7,medium,"First, do the multiplication inside the parentheses: 6 * 7 = 42
+Then, add the result to the first number: 22 + 42 = 64
+FINAL: 64",64,True
+test_0077,15 * 4,medium,"15 * 4 = 60
+FINAL: 60",60,True
+test_0078,38 + 75,easy,"38 + 70 = 108
+108 + 5 = 113
+FINAL: 113",113,True
+test_0079,97 + 6 * 9,medium,"First, do the multiplication inside the parentheses: 6 * 9 = 54
+Then, add the result to 97: 97 + 54 = 151
+FINAL: 151",151,True
+test_0080,54 * 68 - 34,hard,"54 * 68 = 68 * 50 + 68 * 4
+68 * 5 = 340
+68 * 4 = 272
+68 * 50 = 3400
+3400 + 272 = 3672
+3672 - 30 = 3642
+3642 - 4 = 3638
+FINAL: 3638",3638,True
+test_0081,71 + 74,easy,"71 + 70 = 141
+141 + 4 = 145
+FINAL: 145",145,True
+test_0082,76 - 17,easy,"76 - 10 = 66
+66 - 7 = 59
+FINAL: 59",59,True
+test_0083,96 + 6 * 6,medium,"First, do the multiplication inside the parentheses: 6 * 6 = 36
+Then, add the result to 96: 96 + 36 = 132
+FINAL: 132",132,True
+test_0084,82 + 2 * 5,medium,"First, do the multiplication inside the parentheses: 2 * 5 = 10
+Then, add the result to 82: 82 + 10 = 92
+FINAL: 92",92,True
+test_0085,32 * 81 - 26,hard,"32 * 81 = 81 * 30 + 81 * 2
+81 * 3 = 243
+81 * 2 = 162
+81 * 30 = 2430
+2430 + 162 = 2592
+2592 - 20 = 2572
+2572 - 6 = 2566
+FINAL: 2566",2566,True
+test_0086,50 - 16,easy,"50 - 10 = 40
+40 - 6 = 34
+FINAL: 34",34,True
+test_0087,79 * 5,medium,"79 * 5 = 395
+FINAL: 395",395,True
+test_0088,28 * 9,medium,"28 * 9 = 252
+FINAL: 252",252,True
+test_0089,31 * 7,medium,"31 * 7 = 217
+FINAL: 217",217,True
+test_0090,76 + 98,easy,"76 + 90 = 166
+166 + 8 = 174
+FINAL: 174",174,True
+test_0091,18 + 6 * 9,medium,"First, do the multiplication inside the parentheses: 6 * 9 = 54
+Then, add the result to 18: 18 + 54 = 72
+FINAL: 72",72,True
+test_0092,72 + 4 * 5,medium,"First, do the multiplication inside the parentheses: 4 * 5 = 20
+Then, add the result to 72: 72 + 20 = 92
+FINAL: 92",92,True
+test_0093,64 + 2 * 3,medium,"First, do the multiplication inside the parentheses: 2 * 3 = 6
+Then, add the result to 64: 64 + 6 = 70
+FINAL: 70",70,True
+test_0094,32 + 9 * 9,medium,"First, do the multiplication inside the parentheses: 9 * 9 = 81
+Then, add the result to 32: 32 + 81 = 113
+FINAL: 113",113,True
+test_0095,62 * 94 - 66,hard,"62 * 94 = 94 * 60 + 94 * 2
+94 * 6 = 564
+94 * 2 = 188
+94 * 60 = 5640
+5640 + 188 = 5828
+5828 - 60 = 5768
+5768 - 6 = 5762
+FINAL: 5762",5762,True
+test_0096,(90 - 41) * 4,hard,"90 - 40 = 50
+50 - 1 = 49
+49 * 4 = 196
+FINAL: 196",196,True
+test_0097,72 * 81 - 73,hard,"72 * 81 = 81 * 70 + 81 * 2
+81 * 7 = 567
+81 * 2 = 162
+81 * 70 = 5670
+5670 + 162 = 5832
+5832 - 70 = 5762
+5762 - 3 = 5760
+FINAL: 5760",5760,True
+test_0098,58 - 48,easy,"58 - 40 = 18
+18 - 8 = 10
+FINAL: 10",10,True
+test_0099,18 * 9,medium,"18 * 9 = 162
+FINAL: 162",162,True
+test_0100,52 + 76,easy,"52 + 70 = 122
+122 + 6 = 128
+FINAL: 128",128,True
+test_0101,59 * 9,medium,"59 * 9 = 531
+FINAL: 531",531,True
+test_0102,77 * 88 - 52,hard,"77 * 88 = 88 * 70 + 88 * 7
+88 * 7 = 616
+88 * 70 = 6160
+6160 + 616 = 6776
+6776 - 50 = 6726
+6726 - 2 = 6724
+FINAL: 6724",6724,True
+test_0103,15 + 33,easy,"15 + 30 = 45
+45 + 3 = 48
+FINAL: 48",48,True
+test_0104,22 + 3 * 7,medium,"First, do the multiplication inside the parentheses: 3 * 7 = 21
+Then, add the result to the first number: 22 + 21 = 43
+FINAL: 43",43,True
+test_0105,(77 - 58) * 9,hard,"77 - 50 = 27
+27 - 8 = 19
+19 * 9 = 171
+FINAL: 171",171,True
+test_0106,32 * 93 - 96,hard,"32 * 93 = 93 * 30 + 93 * 2
+93 * 3 = 279
+93 * 2 = 186
+93 * 30 = 2790
+2790 + 186 = 3076
+3076 - 90 = 2986
+2986 - 6 = 2980
+FINAL: 2980",2980,True
+test_0107,47 * 88 - 83,hard,"47 * 88 = 88 * 40 + 88 * 7
+88 * 4 = 352
+88 * 40 = 3520
+88 * 7 = 616
+3520 + 616 = 4136
+4136 - 80 = 4056
+4056 - 3 = 4053
+FINAL: 4053",4053,True
+test_0108,17 * 77 - 83,hard,"17 * 77 = 77 * 10 + 77 * 7
+77 * 1 = 77
+77 * 10 = 770
+77 * 7 = 539
+770 + 539 = 1309
+1309 - 80 = 1229
+1229 - 3 = 1226
+FINAL: 1226",1226,True
+test_0109,60 + 71,easy,"60 + 70 = 130
+130 + 1 = 131
+FINAL: 131",131,True
+test_0110,78 - 56,easy,"78 - 50 = 28
+28 - 6 = 22
+FINAL: 22",22,True
+test_0111,84 * 90 - 28,hard,"84 * 90 = 90 * 80 + 90 * 4
+90 * 8 = 720
+90 * 4 = 360
+90 * 80 = 7200
+7200 + 360 = 7560
+7560 - 20 = 7540
+7540 - 8 = 7532
+FINAL: 7532",7532,True
+test_0112,72 * 9,medium,"72 * 9 = 648
+FINAL: 648",648,True
+test_0113,74 * 6,medium,"74 * 6 = 444
+FINAL: 444",444,True
+test_0114,85 - 83,easy,"85 - 80 = 5
+5 - 3 = 2
+FINAL: 2",2,True
+test_0115,(83 - 76) * 6,hard,"83 - 70 = 13
+13 - 6 = 7
+7 * 6 = 42
+FINAL: 42",42,True
+test_0116,76 + 2 * 7,medium,"First, do the multiplication inside the parentheses: 2 * 7 = 14
+Then, add the result to 76: 76 + 14 = 90
+FINAL: 90",90,True
+test_0117,(78 - 14) * 4,hard,"78 - 10 = 68
+68 - 4 = 64
+64 * 4 = 256
+FINAL: 256",256,True
+test_0118,(90 - 85) * 9,hard,"90 - 80 = 10
+10 - 5 = 5
+5 * 9 = 45
+FINAL: 45",45,True
+test_0119,(32 - 28) * 7,hard,"32 - 20 = 12
+12 - 8 = 4
+4 * 7 = 28
+FINAL: 28",28,True
+test_0120,28 + 8 * 9,medium,"First, do the multiplication inside the parentheses: 8 * 9 = 72
+Then, add the result to the first number: 28 + 72 = 100
+FINAL: 100",100,True
+test_0121,59 + 3 * 5,medium,"First, do the multiplication inside the parentheses: 3 * 5 = 15
+Then, add the result to 59: 59 + 15 = 74
+FINAL: 74",74,True
+test_0122,97 - 45,easy,"97 - 40 = 57
+57 - 5 = 52
+FINAL: 52",52,True
+test_0123,34 * 61 - 90,hard,"34 * 61 = 61 * 30 + 61 * 4
+61 * 3 = 183
+61 * 4 = 244
+61 * 30 = 1830
+1830 + 244 = 2074
+2074 - 90 = 1984
+FINAL: 1984",1984,True
+test_0124,27 * 9,medium,"27 * 9 = 243
+FINAL: 243",243,True
+test_0125,34 * 99 - 43,hard,"34 * 99 = 99 * 30 + 99 * 4
+99 * 3 = 297
+99 * 4 = 396
+99 * 30 = 2970
+2970 + 396 = 3366
+3366 - 40 = 3326
+3326 - 3 = 3323
+FINAL: 3323",3323,True
+test_0126,21 + 34,easy,"21 + 30 = 51
+51 + 4 = 55
+FINAL: 55",55,True
+test_0127,38 * 38 - 59,hard,"38 * 38 = 38 * 30 + 38 * 8
+38 * 3 = 114
+38 * 30 = 1140
+38 * 8 = 304
+1140 + 304 = 1444
+1444 - 50 = 1394
+1394 - 9 = 1385
+FINAL: 1385",1385,True
+test_0128,10 * 40 - 87,hard,"10 * 40 = 400
+400 - 80 = 320
+320 - 7 = 313
+FINAL: 313",313,True
+test_0129,69 * 4,medium,"69 * 4 = 276
+FINAL: 276",276,True
+test_0130,53 + 64,easy,"53 + 60 = 113
+113 + 4 = 117
+FINAL: 117",117,True
+test_0131,92 + 4 * 5,medium,"First, do the multiplication inside the parentheses: 4 * 5 = 20
+Then, add the result to 92: 92 + 20 = 112
+FINAL: 112",112,True
+test_0132,47 - 44,easy,"47 - 40 = 7
+7 - 4 = 3
+FINAL: 3",3,True
+test_0133,(41 - 20) * 4,hard,"41 - 20 = 21
+21 * 4 = 84
+FINAL: 84",84,True
+test_0134,39 * 5,medium,"39 * 5 = 195
+FINAL: 195",195,True
+test_0135,82 - 68,easy,"82 - 60 = 22
+22 - 8 = 14
+FINAL: 14",14,True
+test_0136,(57 - 16) * 3,hard,"57 - 10 = 47
+47 - 6 = 41
+41 * 3 = 123
+FINAL: 123",123,True
+test_0137,59 + 86,easy,"59 + 80 = 139
+139 + 6 = 145
+FINAL: 145",145,True
+test_0138,(67 - 54) * 8,hard,"67 - 50 = 17
+17 - 4 = 13
+13 * 8 = 104
+FINAL: 104",104,True
+test_0139,38 * 76 - 68,hard,"38 * 76 = 76 * 30 + 76 * 8
+76 * 3 = 228
+76 * 30 = 2280
+76 * 8 = 608
+2280 + 608 = 2888
+2888 - 60 = 2828
+2828 - 8 = 2820
+FINAL: 2820",2820,True
+test_0140,(96 - 72) * 6,hard,"96 - 70 = 26
+26 - 2 = 24
+24 * 6 = 144
+FINAL: 144",144,True
+test_0141,67 + 85,easy,"67 + 80 = 147
+147 + 5 = 152
+FINAL: 152",152,True
+test_0142,23 + 4 * 5,medium,"First, do the multiplication inside the parentheses: 4 * 5 = 20
+Then, add the result to the first number: 23 + 20 = 43
+FINAL: 43",43,True
+test_0143,89 * 7,medium,"89 * 7 = 623
+FINAL: 623",623,True
+test_0144,(74 - 36) * 2,hard,"74 - 30 = 44
+44 - 6 = 38
+38 * 2 = 76
+FINAL: 76",76,True
+test_0145,28 * 35 - 31,hard,"28 * 35 = 35 * 20 + 35 * 8
+35 * 2 = 70
+35 * 8 = 280
+35 * 20 = 700
+700 + 280 = 980
+980 - 30 = 950
+950 - 1 = 949
+FINAL: 949",949,True
+test_0146,76 * 3,medium,"76 * 3 = 228
+FINAL: 228",228,True
+test_0147,32 + 84,easy,"32 + 80 = 112
+112 + 4 = 116
+FINAL: 116",116,True
+test_0148,15 + 6 * 9,medium,"First, do the multiplication inside the parentheses: 6 * 9 = 54
+Then, add the result to 15: 15 + 54 = 69
+FINAL: 69",69,True
+test_0149,68 * 3,medium,"68 * 3 = 204
+FINAL: 204",204,True
+test_0150,79 * 96 - 31,hard,"79 * 96 = 96 * 70 + 96 * 9
+96 * 7 = 672
+96 * 70 = 6720
+96 * 9 = 864
+6720 + 864 = 7584
+7584 - 30 = 7554
+7554 - 1 = 7553
+FINAL: 7553",7553,True
+test_0151,40 * 7,medium,"40 * 7 = 280
+FINAL: 280",280,True
+test_0152,89 * 2,medium,"89 * 2 = 178
+FINAL: 178",178,True
+test_0153,78 * 5,medium,"78 * 5 = 390
+FINAL: 390",390,True
+test_0154,69 * 80 - 31,hard,"69 * 80 = 80 * 60 + 80 * 9
+80 * 6 = 480
+80 * 60 = 4800
+80 * 9 = 720
+4800 + 720 = 5520
+5520 - 30 = 5490
+5490 - 1 = 5489
+FINAL: 5489",5489,True
+test_0155,29 + 7 * 9,medium,"First, do the multiplication inside the parentheses: 7 * 9 = 63
+Then, add the result to the first number: 29 + 63 = 92
+FINAL: 92",92,True
+test_0156,53 * 3,medium,"53 * 3 = 159
+FINAL: 159",159,True
+test_0157,(54 - 41) * 2,hard,"54 - 40 = 14
+14 - 1 = 13
+13 * 2 = 26
+FINAL: 26",26,True
+test_0158,19 + 45,easy,"19 + 40 = 59
+59 + 5 = 64
+FINAL: 64",64,True
+test_0159,56 + 63,easy,"56 + 60 = 116
+116 + 3 = 119
+FINAL: 119",119,True
+test_0160,13 * 83 - 35,hard,"13 * 83 = 83 * 10 + 83 * 3
+83 * 1 = 83
+83 * 3 = 249
+83 * 10 = 830
+830 + 249 = 1079
+1079 - 30 = 1049
+1049 - 5 = 1044
+FINAL: 1044",1044,True
+test_0161,54 + 58,easy,"54 + 50 = 104
+104 + 8 = 112
+FINAL: 112",112,True
+test_0162,(52 - 50) * 4,hard,"52 - 50 = 2
+2 * 4 = 8
+FINAL: 8",8,True
+test_0163,46 + 84,easy,"46 + 80 = 126
+126 + 4 = 130
+FINAL: 130",130,True
+test_0164,26 * 89 - 39,hard,"26 * 89 = 89 * 20 + 89 * 6
+89 * 2 = 178
+89 * 6 = 534
+89 * 20 = 1780
+1780 + 534 = 2314
+2314 - 30 = 2284
+2284 - 9 = 2275
+FINAL: 2275",2275,True
+test_0165,19 + 59,easy,"19 + 50 = 69
+69 + 9 = 78
+FINAL: 78",78,True
+test_0166,48 + 3 * 4,medium,"First, do the multiplication inside the parentheses: 3 * 4 = 12
+Then, add the result to 48: 48 + 12 = 60
+FINAL: 60",60,True
+test_0167,(27 - 12) * 7,hard,"27 - 10 = 17
+17 - 2 = 15
+15 * 7 = 105
+FINAL: 105",105,True
+test_0168,78 + 9 * 9,medium,"First, do the multiplication inside the parentheses: 9 * 9 = 81
+Then, add the result to 78: 78 + 81 = 159
+FINAL: 159",159,True
+test_0169,59 * 7,medium,"59 * 7 = 413
+FINAL: 413",413,True
+test_0170,85 * 98 - 80,hard,"85 * 98 = 98 * 80 + 98 * 5
+98 * 8 = 784
+98 * 5 = 490
+98 * 80 = 7840
+7840 + 490 = 8330
+8330 - 80 = 8250
+FINAL: 8250",8250,True
+test_0171,(80 - 12) * 6,hard,"80 - 10 = 70
+70 - 2 = 68
+68 * 6 = 408
+FINAL: 408",408,True
+test_0172,39 + 7 * 8,medium,"First, do the multiplication inside the parentheses: 7 * 8 = 56
+Then, add the result to 39: 39 + 56 = 95
+FINAL: 95",95,True
+test_0173,75 * 96 - 82,hard,"75 * 96 = 96 * 70 + 96 * 5
+96 * 7 = 672
+96 * 5 = 480
+96 * 70 = 6720
+6720 + 480 = 7200
+7200 - 80 = 7120
+7120 - 2 = 7118
+FINAL: 7118",7118,True
+test_0174,79 - 35,easy,"79 - 30 = 49
+49 - 5 = 44
+FINAL: 44",44,True
+test_0175,30 * 36 - 31,hard,"30 * 36 = 36 * 30 + 36 * 0
+36 * 3 = 108
+36 * 30 = 1080
+36 * 0 = 0
+1080 + 0 = 1080
+1080 - 30 = 1050
+1050 - 1 = 1049
+FINAL: 1049",1049,True
+test_0176,68 + 3 * 5,medium,"First, do the multiplication inside the parentheses: 3 * 5 = 15
+Then, add the result to 68: 68 + 15 = 83
+FINAL: 83",83,True
+test_0177,(83 - 76) * 7,hard,"83 - 70 = 13
+13 - 6 = 7
+7 * 7 = 49
+FINAL: 49",49,True
+test_0178,87 + 3 * 6,medium,"First, do the multiplication inside the parentheses: 3 * 6 = 18
+Then, add the result to 87: 87 + 18 = 105
+FINAL: 105",105,True
+test_0179,91 * 4,medium,"91 * 4 = 364
+FINAL: 364",364,True
+test_0180,65 * 66 - 43,hard,"65 * 66 = 66 * 60 + 66 * 5
+66 * 6 = 396
+66 * 5 = 330
+66 * 60 = 3960
+3960 + 330 = 4290
+4290 - 40 = 4250
+4250 - 3 = 4247
+FINAL: 4247",4247,True
+test_0181,21 + 96,easy,"21 + 90 = 111
+111 + 6 = 117
+FINAL: 117",117,True
+test_0182,97 - 58,easy,"97 - 50 = 47
+47 - 8 = 39
+FINAL: 39",39,True
+test_0183,66 * 83 - 18,hard,"66 * 83 = 83 * 60 + 83 * 6
+83 * 6 = 508
+83 * 60 = 5080
+5080 + 508 = 5588
+5588 - 10 = 5578
+5578 - 8 = 5570
+FINAL: 5570",5570,True
+test_0184,49 - 13,easy,"49 - 10 = 39
+39 - 3 = 36
+FINAL: 36",36,True
+test_0185,92 - 39,easy,"92 - 30 = 62
+62 - 9 = 53
+FINAL: 53",53,True
+test_0186,20 * 3,medium,"20 * 3 = 60
+FINAL: 60",60,True
+test_0187,(27 - 26) * 7,hard,"27 - 20 = 7
+7 - 6 = 1
+1 * 7 = 7
+FINAL: 7",7,True
+test_0188,11 + 17,easy,"11 + 10 = 21
+21 + 7 = 28
+FINAL: 28",28,True
+test_0189,(14 - 14) * 3,hard,"14 - 10 = 4
+4 - 4 = 0
+0 * 3 = 0
+FINAL: 0",0,True
+test_0190,74 - 44,easy,"74 - 40 = 34
+34 - 4 = 30
+FINAL: 30",30,True
+test_0191,52 + 7 * 7,medium,"First, do the multiplication inside the parentheses: 7 * 7 = 49
+Then, add the result to 52: 52 + 49 = 101
+FINAL: 101",101,True
+test_0192,76 + 97,easy,"76 + 90 = 166
+166 + 7 = 173
+FINAL: 173",173,True
+test_0193,17 * 97 - 79,hard,"17 * 97 = 97 * 10 + 97 * 7
+97 * 1 = 97
+97 * 10 = 970
+97 * 7 = 679
+970 + 679 = 1649
+1649 - 70 = 1579
+1579 - 9 = 1560
+FINAL: 1560",1560,True
+test_0194,84 - 68,easy,"84 - 60 = 24
+24 - 8 = 16
+FINAL: 16",16,True
+test_0195,78 * 87 - 47,hard,"78 * 87 = 87 * 70 + 87 * 8
+87 * 7 = 609
+87 * 70 = 6090
+87 * 8 = 704
+6090 + 704 = 6794
+6794 - 40 = 6754
+6754 - 7 = 6747
+FINAL: 6747",6747,True
+test_0196,48 * 5,medium,"48 * 5 = 240
+FINAL: 240",240,True
+test_0197,62 * 7,medium,"62 * 7 = 434
+FINAL: 434",434,True
+test_0198,35 * 7,medium,"35 * 7 = 245
+FINAL: 245",245,True
+test_0199,65 * 67 - 18,hard,"65 * 67 = 67 * 60 + 67 * 5
+67 * 6 = 462
+67 * 5 = 335
+67 * 60 = 4020
+4020 + 335 = 4355
+4355 - 10 = 4345
+4345 - 8 = 4337
+FINAL: 4337",4337,True
+test_0200,90 + 2 * 4,medium,"First, do the multiplication inside the parentheses: 2 * 4 = 8
+Then, add the result to 90: 90 + 8 = 98
+FINAL: 98",98,True
+test_0201,65 * 80 - 14,hard,"65 * 80 = 80 * 60 + 80 * 5
+80 * 6 = 480
+80 * 5 = 400
+80 * 60 = 4800
+4800 + 400 = 5200
+5200 - 10 = 5190
+5190 - 4 = 5186
+FINAL: 5186",5186,True
+test_0202,62 + 63,easy,"62 + 60 = 122
+122 + 3 = 125
+FINAL: 125",125,True
+test_0203,69 - 57,easy,"69 - 50 = 19
+19 - 7 = 12
+FINAL: 12",12,True
+test_0204,38 + 86,easy,"38 + 80 = 118
+118 + 6 = 124
+FINAL: 124",124,True
+test_0205,(47 - 41) * 4,hard,"47 - 40 = 7
+7 - 1 = 6
+6 * 4 = 24
+FINAL: 24",24,True
+test_0206,59 * 79 - 88,hard,"59 * 79 = 79 * 50 + 79 * 9
+79 * 5 = 395
+79 * 50 = 3950
+79 * 9 = 711
+3950 + 711 = 4661
+4661 - 80 = 4581
+4581 - 8 = 4573
+FINAL: 4573",4573,True
+test_0207,34 + 53,easy,"34 + 50 = 84
+84 + 3 = 87
+FINAL: 87",87,True
+test_0208,15 * 2,medium,"15 * 2 = 30
+FINAL: 30",30,True
+test_0209,80 - 15,easy,"80 - 10 = 70
+70 - 5 = 65
+FINAL: 65",65,True
+test_0210,32 * 4,medium,"32 * 4 = 128
+FINAL: 128",128,True
+test_0211,81 - 53,easy,"81 - 50 = 31
+31 - 3 = 28
+FINAL: 28",28,True
+test_0212,(85 - 47) * 2,hard,"85 - 40 = 45
+45 - 7 = 38
+38 * 2 = 76
+FINAL: 76",76,True
+test_0213,51 - 26,easy,"51 - 20 = 31
+31 - 6 = 25
+FINAL: 25",25,True
+test_0214,57 * 9,medium,"57 * 9 = 513
+FINAL: 513",513,True
+test_0215,(95 - 19) * 8,hard,"95 - 10 = 85
+85 - 9 = 76
+76 * 8 = 608
+FINAL: 608",608,True
+test_0216,67 * 8,medium,"67 * 8 = 536
+FINAL: 536",536,True
+test_0217,(81 - 48) * 3,hard,"81 - 40 = 41
+41 - 8 = 33
+33 * 3 = 99
+FINAL: 99",99,True
+test_0218,66 + 2 * 9,medium,"First, do the multiplication inside the parentheses: 2 * 9 = 18
+Then, add the result to 66: 66 + 18 = 84
+FINAL: 84",84,True
+test_0219,86 + 89,easy,"86 + 80 = 166
+166 + 9 = 175
+FINAL: 175",175,True
+test_0220,68 - 57,easy,"68 - 50 = 18
+18 - 7 = 11
+FINAL: 11",11,True
+test_0221,97 - 68,easy,"97 - 60 = 37
+37 - 8 = 29
+FINAL: 29",29,True
+test_0222,(92 - 69) * 8,hard,"92 - 60 = 32
+32 - 9 = 23
+23 * 8 = 184
+FINAL: 184",184,True
+test_0223,50 + 3 * 9,medium,"First, do the multiplication inside the parentheses: 3 * 9 = 27
+Then, add the result to 50: 50 + 27 = 77
+FINAL: 77",77,True
+test_0224,(40 - 16) * 2,hard,"40 - 10 = 30
+30 - 6 = 24
+24 * 2 = 48
+FINAL: 48",48,True
+test_0225,54 + 3 * 6,medium,"First, do the multiplication inside the parentheses: 3 * 6 = 18
+Then, add the result to 54: 54 + 18 = 72
+FINAL: 72",72,True
+test_0226,73 + 7 * 9,medium,"First, do the multiplication inside the parentheses: 7 * 9 = 63
+Then, add the result to 73: 73 + 63 = 136
+FINAL: 136",136,True
+test_0227,40 * 4,medium,"40 * 4 = 160
+FINAL: 160",160,True
+test_0228,46 + 3 * 4,medium,"First, do the multiplication inside the parentheses: 3 * 4 = 12
+Then, add the result to 46: 46 + 12 = 58
+FINAL: 58",58,True
+test_0229,25 * 74 - 10,hard,"25 * 74 = 74 * 20 + 74 * 5
+74 * 2 = 148
+74 * 5 = 370
+74 * 20 = 1480
+1480 + 370 = 1850
+1850 - 10 = 1840
+FINAL: 1840",1840,True
+test_0230,75 * 5,medium,"75 * 5 = 375
+FINAL: 375",375,True
+test_0231,96 - 33,easy,"96 - 30 = 66
+66 - 3 = 63
+FINAL: 63",63,True
+test_0232,(86 - 24) * 4,hard,"86 - 20 = 66
+66 - 4 = 62
+62 * 4 = 248
+FINAL: 248",248,True
+test_0233,36 * 51 - 66,hard,"36 * 51 = 51 * 30 + 51 * 6
+51 * 3 = 153
+51 * 30 = 1530
+51 * 6 = 306
+1530 + 306 = 1836
+1836 - 60 = 1776
+1776 - 6 = 1770
+FINAL: 1770",1770,True
+test_0234,(40 - 14) * 8,hard,"40 - 10 = 30
+30 - 4 = 26
+26 * 8 = 208
+FINAL: 208",208,True
+test_0235,30 + 91,easy,"30 + 90 = 120
+120 + 1 = 121
+FINAL: 121",121,True
+test_0236,60 * 86 - 55,hard,"60 * 86 = 86 * 60 + 86 * 0
+86 * 6 = 516
+86 * 60 = 5160
+86 * 0 = 0
+5160 + 0 = 5160
+5160 - 50 = 5110
+5110 - 5 = 5105
+FINAL: 5105",5105,True
+test_0237,47 - 27,easy,"47 - 20 = 27
+27 - 7 = 20
+FINAL: 20",20,True
+test_0238,19 * 43 - 12,hard,"19 * 43 = 43 * 10 + 43 * 9
+43 * 1 = 43
+43 * 10 = 430
+43 * 9 = 387
+430 + 387 = 817
+817 - 10 = 807
+807 - 2 = 805
+FINAL: 805",805,True
+test_0239,39 * 47 - 28,hard,"39 * 47 = 47 * 30 + 47 * 9
+47 * 3 = 141
+47 * 30 = 1410
+47 * 9 = 423
+1410 + 423 = 1833
+1833 - 20 = 1813
+1813 - 8 = 1805
+FINAL: 1805",1805,True
+test_0240,15 * 7,medium,"15 * 7 = 105
+FINAL: 105",105,True
+test_0241,(31 - 25) * 8,hard,"31 - 20 = 11
+11 - 5 = 6
+6 * 8 = 48
+FINAL: 48",48,True
+test_0242,22 + 65,easy,"22 + 60 = 82
+82 + 5 = 87
+FINAL: 87",87,True
+test_0243,(25 - 15) * 4,hard,"25 - 10 = 15
+15 - 5 = 10
+10 * 4 = 40
+FINAL: 40",40,True
+test_0244,(91 - 68) * 9,hard,"91 - 60 = 31
+31 - 8 = 23
+23 * 9 = 207
+FINAL: 207",207,True
+test_0245,34 + 49,easy,"34 + 40 = 74
+74 + 9 = 83
+FINAL: 83",83,True
+test_0246,23 + 52,easy,"23 + 50 = 73
+73 + 2 = 75
+FINAL: 75",75,True
+test_0247,75 - 62,easy,"75 - 60 = 15
+15 - 2 = 13
+FINAL: 13",13,True
+test_0248,20 * 92 - 75,hard,"20 * 92 = 92 * 20 + 92 * 0
+92 * 2 = 184
+92 * 20 = 1840
+92 * 0 = 0
+1840 + 0 = 1840
+1840 - 70 = 1770
+1770 - 5 = 1765
+FINAL: 1765",1765,True
+test_0249,58 + 3 * 5,medium,"First, do the multiplication inside the parentheses: 3 * 5 = 15
+Then, add the result to 58: 58 + 15 = 73
+FINAL: 73",73,True
+test_0250,87 + 7 * 8,medium,"First, do the multiplication inside the parentheses: 7 * 8 = 56
+Then, add the result to 87: 87 + 56 = 143
+FINAL: 143",143,True
+test_0251,45 - 21,easy,"45 - 20 = 25
+25 - 1 = 24
+FINAL: 24",24,True
+test_0252,23 * 7,medium,"23 * 7 = 161
+FINAL: 161",161,True
+test_0253,94 * 9,medium,"94 * 9 = 846
+FINAL: 846",846,True
+test_0254,87 + 5 * 6,medium,"First, do the multiplication inside the parentheses: 5 * 6 = 30
+Then, add the result to 87: 87 + 30 = 117
+FINAL: 117",117,True
+test_0255,(91 - 61) * 5,hard,"91 - 60 = 31
+31 - 1 = 30
+30 * 5 = 150
+FINAL: 150",150,True
+test_0256,31 + 87,easy,"31 + 80 = 111
+111 + 7 = 118
+FINAL: 118",118,True
+test_0257,87 - 59,easy,"87 - 50 = 37
+37 - 9 = 28
+FINAL: 28",28,True
+test_0258,10 + 2 * 9,medium,"First, do the multiplication inside the parentheses: 2 * 9 = 18
+Then, add the result to 10: 10 + 18 = 28
+FINAL: 28",28,True
+test_0259,44 + 6 * 9,medium,"First, do the multiplication inside the parentheses: 6 * 9 = 54
+Then, add the result to 44: 44 + 54 = 98
+FINAL: 98",98,True
+test_0260,41 + 47,easy,"41 + 40 = 81
+81 + 7 = 88
+FINAL: 88",88,True
+test_0261,69 * 6,medium,"69 * 6 = 414
+FINAL: 414",414,True
+test_0262,45 - 15,easy,"45 - 10 = 35
+35 - 5 = 30
+FINAL: 30",30,True
+test_0263,84 - 78,easy,"84 - 70 = 14
+14 - 8 = 6
+FINAL: 6",6,True
+test_0264,97 - 28,easy,"97 - 20 = 77
+77 - 8 = 69
+FINAL: 69",69,True
+test_0265,95 + 6 * 9,medium,"First, do the multiplication inside the parentheses: 6 * 9 = 54
+Then, add the result to 95: 95 + 54 = 149
+FINAL: 149",149,True
+test_0266,58 * 4,medium,"58 * 4 = 232
+FINAL: 232",232,True
+test_0267,66 - 58,easy,"66 - 50 = 16
+16 - 8 = 8
+FINAL: 8",8,True
+test_0268,43 + 3 * 7,medium,"First, do the multiplication inside the parentheses: 3 * 7 = 21
+Then, add the result to 43: 43 + 21 = 64
+FINAL: 64",64,True
+test_0269,15 * 9,medium,"15 * 9 = 135
+FINAL: 135",135,True
+test_0270,16 + 29,easy,"16 + 20 = 36
+36 + 9 = 45
+FINAL: 45",45,True
+test_0271,51 + 3 * 9,medium,"First, do the multiplication inside the parentheses: 3 * 9 = 27
+Then, add the result to 51: 51 + 27 = 78
+FINAL: 78",78,True
+test_0272,69 - 67,easy,"69 - 60 = 9
+9 - 7 = 2
+FINAL: 2",2,True
+test_0273,83 - 12,easy,"83 - 10 = 73
+73 - 2 = 71
+FINAL: 71",71,True
+test_0274,77 - 14,easy,"77 - 10 = 67
+67 - 4 = 63
+FINAL: 63",63,True
+test_0275,(36 - 23) * 2,hard,"36 - 20 = 16
+16 - 3 = 13
+13 * 2 = 26
+FINAL: 26",26,True
+test_0276,27 * 83 - 86,hard,"27 * 83 = 83 * 20 + 83 * 7
+83 * 2 = 166
+83 * 20 = 1660
+83 * 7 = 581
+1660 + 581 = 2241
+2241 - 80 = 2161
+2161 - 6 = 2155
+FINAL: 2155",2155,True
+test_0277,22 * 42 - 84,hard,"22 * 42 = 42 * 20 + 42 * 2
+42 * 2 = 84
+42 * 20 = 840
+42 * 2 = 84
+840 + 84 = 924
+924 - 80 = 844
+844 - 4 = 840
+FINAL: 840",840,True
+test_0278,87 + 88,easy,"87 + 80 = 167
+167 + 8 = 175
+FINAL: 175",175,True
+test_0279,(60 - 42) * 5,hard,"60 - 40 = 20
+20 - 2 = 18
+18 * 5 = 90
+FINAL: 90",90,True
+test_0280,70 - 41,easy,"70 - 40 = 30
+30 - 1 = 29
+FINAL: 29",29,True
+test_0281,46 + 95,easy,"46 + 90 = 136
+136 + 5 = 141
+FINAL: 141",141,True
+test_0282,11 * 3,medium,"11 * 3 = 33
+FINAL: 33",33,True
+test_0283,(84 - 36) * 9,hard,"84 - 30 = 54
+54 - 6 = 48
+48 * 9 = 432
+FINAL: 432",432,True
+test_0284,(70 - 65) * 9,hard,"70 - 60 = 10
+10 - 5 = 5
+5 * 9 = 45
+FINAL: 45",45,True
+test_0285,30 + 3 * 8,medium,"First, do the multiplication inside the parentheses: 3 * 8 = 24
+Then, add the result to 30: 30 + 24 = 54
+FINAL: 54",54,True
+test_0286,34 * 4,medium,"34 * 4 = 136
+FINAL: 136",136,True
+test_0287,38 + 66,easy,"38 + 60 = 98
+98 + 6 = 104
+FINAL: 104",104,True
+test_0288,85 - 35,easy,"85 - 30 = 55
+55 - 5 = 50
+FINAL: 50",50,True
+test_0289,10 + 2 * 6,medium,"First, do the multiplication inside the parentheses: 2 * 6 = 12
+Then, add the result to 10: 10 + 12 = 22
+FINAL: 22",22,True
+test_0290,69 + 85,easy,"69 + 80 = 149
+149 + 5 = 154
+FINAL: 154",154,True
+test_0291,69 + 2 * 7,medium,"First, do the multiplication inside the parentheses: 2 * 7 = 14
+Then, add the result to 69: 69 + 14 = 83
+FINAL: 83",83,True
+test_0292,92 - 85,easy,"92 - 80 = 12
+12 - 5 = 7
+FINAL: 7",7,True
+test_0293,79 - 72,easy,"79 - 70 = 9
+9 - 2 = 7
+FINAL: 7",7,True
+test_0294,78 * 4,medium,"78 * 4 = 312
+FINAL: 312",312,True
+test_0295,99 - 35,easy,"99 - 30 = 69
+69 - 5 = 64
+FINAL: 64",64,True
+test_0296,38 + 65,easy,"38 + 60 = 98
+98 + 5 = 103
+FINAL: 103",103,True
+test_0297,15 + 2 * 9,medium,"First, do the multiplication inside the parentheses: 2 * 9 = 18
+Then, add the result to 15: 15 + 18 = 33
+FINAL: 33",33,True
+test_0298,24 + 94,easy,"24 + 90 = 114
+114 + 4 = 118
+FINAL: 118",118,True
+test_0299,62 - 13,easy,"62 - 10 = 52
+52 - 3 = 49
+FINAL: 49",49,True
+test_0300,69 - 15,easy,"69 - 10 = 59
+59 - 5 = 54
+FINAL: 54",54,True
+test_0301,15 * 50 - 69,hard,"15 * 50 = 50 * 10 + 50 * 5
+50 * 1 = 50
+50 * 5 = 250
+50 * 10 = 500
+500 + 250 = 750
+750 - 60 = 690
+690 - 9 = 681
+FINAL: 681",681,True
+test_0302,84 * 92 - 41,hard,"84 * 92 = 92 * 80 + 92 * 4
+92 * 8 = 736
+92 * 4 = 368
+92 * 80 = 7360
+7360 + 368 = 7728
+7728 - 40 = 7688
+7688 - 1 = 7687
+FINAL: 7687",7687,True
+test_0303,65 * 3,medium,"65 * 3 = 195
+FINAL: 195",195,True
+test_0304,(93 - 87) * 7,hard,"93 - 80 = 13
+13 - 7 = 6
+6 * 7 = 42
+FINAL: 42",42,True
+test_0305,69 + 3 * 8,medium,"First, do the multiplication inside the parentheses: 3 * 8 = 24
+Then, add the result to 69: 69 + 24 = 93
+FINAL: 93",93,True
+test_0306,92 - 14,easy,"92 - 10 = 82
+82 - 4 = 78
+FINAL: 78",78,True
+test_0307,98 * 6,medium,"98 * 6 = 588
+FINAL: 588",588,True
+test_0308,(63 - 43) * 4,hard,"63 - 40 = 23
+23 - 3 = 20
+20 * 4 = 80
+FINAL: 80",80,True
+test_0309,37 * 99 - 51,hard,"37 * 99 = 99 * 30 + 99 * 7
+99 * 3 = 297
+99 * 30 = 2970
+99 * 7 = 693
+2970 + 693 = 3663
+3663 - 50 = 3613
+3613 - 1 = 3612
+FINAL: 3612",3612,True
+test_0310,16 + 5 * 7,medium,"First, do the multiplication inside the parentheses: 5 * 7 = 35
+Then, add the result to 16: 16 + 35 = 51
+FINAL: 51",51,True
+test_0311,78 * 7,medium,"78 * 7 = 546
+FINAL: 546",546,True
+test_0312,(47 - 12) * 2,hard,"47 - 10 = 37
+37 - 2 = 35
+35 * 2 = 70
+FINAL: 70",70,True
+test_0313,36 * 79 - 60,hard,"36 * 79 = 79 * 30 + 79 * 6
+79 * 3 = 237
+79 * 30 = 2370
+79 * 6 = 474
+2370 + 474 = 2844
+2844 - 60 = 2784
+FINAL: 2784",2784,True
+test_0314,19 * 33 - 86,hard,"19 * 33 = 33 * 10 + 33 * 9
+33 * 1 = 33
+33 * 10 = 330
+33 * 9 = 297
+330 + 297 = 627
+627 - 80 = 547
+547 - 6 = 541
+FINAL: 541",541,True
+test_0315,92 + 3 * 8,medium,"First, do the multiplication inside the parentheses: 3 * 8 = 24
+Then, add the result to 92: 92 + 24 = 116
+FINAL: 116",116,True
+test_0316,52 - 31,easy,"52 - 30 = 22
+22 - 1 = 21
+FINAL: 21",21,True
+test_0317,39 + 49,easy,"39 + 40 = 79
+79 + 9 = 88
+FINAL: 88",88,True
+test_0318,97 * 6,medium,"97 * 6 = 582
+FINAL: 582",582,True
+test_0319,10 * 7,medium,"10 * 7 = 70
+FINAL: 70",70,True
+test_0320,(47 - 28) * 3,hard,"47 - 20 = 27
+27 - 8 = 19
+19 * 3 = 57
+FINAL: 57",57,True
+test_0321,(57 - 27) * 8,hard,"57 - 20 = 37
+37 - 7 = 30
+30 * 8 = 240
+FINAL: 240",240,True
+test_0322,51 + 4 * 9,medium,"First, do the multiplication inside the parentheses: 4 * 9 = 36
+Then, add the result to 51: 51 + 36 = 87
+FINAL: 87",87,True
+test_0323,57 + 2 * 5,medium,"First, do the multiplication inside the parentheses: 2 * 5 = 10
+Then, add the result to 57: 57 + 10 = 67
+FINAL: 67",67,True
+test_0324,69 + 83,easy,"69 + 80 = 149
+149 + 3 = 152
+FINAL: 152",152,True
+test_0325,14 * 3,medium,"14 * 3 = 42
+FINAL: 42",42,True
+test_0326,49 + 91,easy,"49 + 90 = 139
+139 + 1 = 140
+FINAL: 140",140,True
+test_0327,66 + 4 * 5,medium,"First, do the multiplication inside the parentheses: 4 * 5 = 20
+Then, add the result to 66: 66 + 20 = 86
+FINAL: 86",86,True
+test_0328,46 + 48,easy,"46 + 40 = 86
+86 + 8 = 94
+FINAL: 94",94,True
+test_0329,87 - 77,easy,"87 - 70 = 17
+17 - 7 = 10
+FINAL: 10",10,True
+test_0330,39 * 75 - 42,hard,"39 * 75 = 75 * 30 + 75 * 9
+75 * 3 = 225
+75 * 30 = 2250
+75 * 9 = 675
+2250 + 675 = 2925
+2925 - 40 = 2885
+2885 - 2 = 2883
+FINAL: 2883",2883,True
+test_0331,83 * 3,medium,"83 * 3 = 249
+FINAL: 249",249,True
+test_0332,77 + 3 * 3,medium,"First, do the multiplication inside the parentheses: 3 * 3 = 9
+Then, add the result to 77: 77 + 9 = 86
+FINAL: 86",86,True
+test_0333,40 + 8 * 9,medium,"First, do the multiplication inside the parentheses: 8 * 9 = 72
+Then, add the result to 40: 40 + 72 = 112
+FINAL: 112",112,True
+test_0334,66 * 4,medium,"66 * 4 = 264
+FINAL: 264",264,True
+test_0335,24 + 5 * 9,medium,"First, do the multiplication inside the parentheses: 5 * 9 = 45
+Then, add the result to the first number: 24 + 45 = 69
+FINAL: 69",69,True
+test_0336,73 * 3,medium,"73 * 3 = 219
+FINAL: 219",219,True
+test_0337,30 * 2,medium,"30 * 2 = 60
+FINAL: 60",60,True
+test_0338,24 * 9,medium,"24 * 9 = 216
+FINAL: 216",216,True
+test_0339,11 * 52 - 87,hard,"11 * 52 = 52 * 10 + 52 * 1
+52 * 1 = 52
+52 * 10 = 520
+520 + 52 = 572
+572 - 80 = 492
+492 - 7 = 485
+FINAL: 485",485,True
+test_0340,18 * 98 - 31,hard,"18 * 98 = 98 * 10 + 98 * 8
+98 * 1 = 98
+98 * 8 = 784
+98 * 10 = 980
+980 + 784 = 1764
+1764 - 30 = 1734
+1734 - 1 = 1733
+FINAL: 1733",1733,True
+test_0341,63 - 14,easy,"63 - 10 = 53
+53 - 4 = 59
+FINAL: 59",59,True
+test_0342,60 + 3 * 9,medium,"First, do the multiplication inside the parentheses: 3 * 9 = 27
+Then, add the result to 60: 60 + 27 = 87
+FINAL: 87",87,True
+test_0343,59 - 17,easy,"59 - 10 = 49
+49 - 7 = 42
+FINAL: 42",42,True
+test_0344,(84 - 18) * 7,hard,"84 - 10 = 74
+74 - 8 = 66
+66 * 7 = 462
+FINAL: 462",462,True
+test_0345,11 + 3 * 9,medium,"First, do the multiplication inside the parentheses: 3 * 9 = 27
+Then, add the result to 11: 11 + 27 = 38
+FINAL: 38",38,True
+test_0346,85 * 99 - 73,hard,"85 * 99 = 99 * 80 + 99 * 5
+99 * 8 = 792
+99 * 5 = 495
+99 * 80 = 7920
+7920 + 495 = 8415
+8415 - 70 = 8345
+8345 - 3 = 8342
+FINAL: 8342",8342,True
+test_0347,(66 - 58) * 7,hard,"66 - 50 = 16
+16 - 8 = 8
+8 * 7 = 56
+FINAL: 56",56,True
+test_0348,66 * 5,medium,"66 * 5 = 330
+FINAL: 330",330,True
+test_0349,92 - 23,easy,"92 - 20 = 72
+72 - 3 = 69
+FINAL: 69",69,True
+test_0350,32 * 7,medium,"32 * 7 = 224
+FINAL: 224",224,True
+test_0351,82 * 9,medium,"82 * 9 = 738
+FINAL: 738",738,True
+test_0352,15 + 85,easy,"15 + 80 = 95
+95 + 5 = 100
+FINAL: 100",100,True
+test_0353,(60 - 58) * 2,hard,"60 - 50 = 10
+10 - 8 = 2
+2 * 2 = 4
+FINAL: 4",4,True
+test_0354,95 - 73,easy,"95 - 70 = 25
+25 - 3 = 22
+FINAL: 22",22,True
+test_0355,(66 - 46) * 5,hard,"66 - 40 = 26
+26 - 6 = 20
+20 * 5 = 100
+FINAL: 100",100,True
+test_0356,21 - 18,easy,"21 - 10 = 11
+11 - 8 = 3
+FINAL: 3",3,True
+test_0357,34 * 41 - 13,hard,"34 * 41 = 41 * 30 + 41 * 4
+41 * 3 = 123
+41 * 4 = 164
+41 * 30 = 1230
+1230 + 164 = 1394
+1394 - 10 = 1384
+1384 - 3 = 1381
+FINAL: 1381",1381,True
+test_0358,96 * 5,medium,"96 * 5 = 480
+FINAL: 480",480,True
+test_0359,19 * 4,medium,"19 * 4 = 76
+FINAL: 76",76,True
+test_0360,70 - 29,easy,"70 - 20 = 50
+50 - 9 = 41
+FINAL: 41",41,True
+test_0361,(87 - 66) * 3,hard,"87 - 60 = 27
+27 - 6 = 21
+21 * 3 = 63
+FINAL: 63",63,True
+test_0362,11 * 18 - 15,hard,"11 * 18 = 18 * 10 + 18 * 1
+18 * 1 = 18
+18 * 10 = 180
+180 + 18 = 198
+198 - 10 = 188
+188 - 5 = 183
+FINAL: 183",183,True
+test_0363,23 + 36,easy,"23 + 30 = 53
+53 + 6 = 59
+FINAL: 59",59,True
+test_0364,34 - 21,easy,"34 - 20 = 14
+14 - 1 = 13
+FINAL: 13",13,True
+test_0365,44 + 98,easy,"44 + 90 = 134
+134 + 8 = 142
+FINAL: 142",142,True
+test_0366,31 + 49,easy,"31 + 40 = 71
+71 + 9 = 80
+FINAL: 80",80,True
+test_0367,44 + 59,easy,"44 + 50 = 94
+94 + 9 = 103
+FINAL: 103",103,True
+test_0368,(86 - 44) * 6,hard,"86 - 40 = 46
+46 - 4 = 42
+42 * 6 = 252
+FINAL: 252",252,True
+test_0369,14 + 93,easy,"14 + 90 = 104
+104 + 3 = 107
+FINAL: 107",107,True
+test_0370,41 + 2 * 6,medium,"First, do the multiplication inside the parentheses: 2 * 6 = 12
+Then, add the result to 41: 41 + 12 = 53
+FINAL: 53",53,True
+test_0371,52 * 4,medium,"52 * 4 = 208
+FINAL: 208",208,True
+test_0372,37 + 55,easy,"37 + 50 = 87
+87 + 5 = 92
+FINAL: 92",92,True
+test_0373,(96 - 18) * 8,hard,"96 - 10 = 86
+86 - 8 = 78
+78 * 8 = 624
+FINAL: 624",624,True
+test_0374,51 + 55,easy,"51 + 50 = 101
+101 + 5 = 106
+FINAL: 106",106,True
+test_0375,92 * 4,medium,"92 * 4 = 368
+FINAL: 368",368,True
+test_0376,98 + 2 * 5,medium,"First, do the multiplication inside the parentheses: 2 * 5 = 10
+Then, add the result to 98: 98 + 10 = 108
+FINAL: 108",108,True
+test_0377,34 + 45,easy,"34 + 40 = 74
+74 + 5 = 79
+FINAL: 79",79,True
+test_0378,80 - 52,easy,"80 - 50 = 30
+30 - 2 = 28
+FINAL: 28",28,True
+test_0379,86 - 69,easy,"86 - 60 = 26
+26 - 9 = 17
+FINAL: 17",17,True
+test_0380,14 * 6,medium,"14 * 6 = 84
+FINAL: 84",84,True
+test_0381,(26 - 23) * 9,hard,"26 - 20 = 6
+6 - 3 = 3
+3 * 9 = 27
+FINAL: 27",27,True
+test_0382,76 - 74,easy,"76 - 70 = 6
+6 - 4 = 2
+FINAL: 2",2,True
+test_0383,16 * 8,medium,"16 * 8 = 128
+FINAL: 128",128,True
+test_0384,78 * 9,medium,"78 * 9 = 682
+FINAL: 682",682,True
+test_0385,27 + 3 * 6,medium,"First, do the multiplication inside the parentheses: 3 * 6 = 18
+Then, add the result to the first number: 27 + 18 = 45
+FINAL: 45",45,True
+test_0386,65 * 87 - 10,hard,"65 * 87 = 87 * 60 + 87 * 5
+87 * 6 = 522
+87 * 5 = 435
+87 * 60 = 5220
+5220 + 435 = 5655
+5655 - 10 = 5645
+FINAL: 5645",5645,True
+test_0387,31 * 58 - 70,hard,"31 * 58 = 58 * 30 + 58 * 1
+58 * 3 = 174
+58 * 30 = 1740
+58 * 1 = 58
+1740 + 58 = 1898
+1898 - 70 = 1828
+FINAL: 1828",1828,True
+test_0388,91 * 3,medium,"91 * 3 = 273
+FINAL: 273",273,True
+test_0389,(93 - 44) * 5,hard,"93 - 40 = 53
+53 - 4 = 59
+59 * 5 = 295
+FINAL: 295",295,True
+test_0390,27 + 6 * 9,medium,"First, do the multiplication inside the parentheses: 6 * 9 = 54
+Then, add the result to the first number: 27 + 54 = 81
+FINAL: 81",81,True
+test_0391,44 * 86 - 42,hard,"44 * 86 = 86 * 40 + 86 * 4
+86 * 4 = 344
+86 * 40 = 3440
+3440 + 344 = 3784
+3784 - 40 = 3744
+3744 - 2 = 3742
+FINAL: 3742",3742,True
+test_0392,13 * 84 - 37,hard,"13 * 84 = 84 * 10 + 84 * 3
+84 * 1 = 84
+84 * 3 = 252
+84 * 10 = 840
+840 + 252 = 1092
+1092 - 30 = 1062
+1062 - 7 = 1055
+FINAL: 1055",1055,True
+test_0393,93 * 7,medium,"93 * 7 = 651
+FINAL: 651",651,True
+test_0394,29 + 35,easy,"29 + 30 = 59
+59 + 5 = 64
+FINAL: 64",64,True
+test_0395,(81 - 45) * 2,hard,"81 - 40 = 41
+41 - 5 = 36
+36 * 2 = 72
+FINAL: 72",72,True
+test_0396,33 * 57 - 59,hard,"33 * 57 = 57 * 30 + 57 * 3
+57 * 3 = 171
+57 * 30 = 1710
+1710 + 171 = 1881
+1881 - 50 = 1831
+1831 - 9 = 1822
+FINAL: 1822",1822,True
+test_0397,(91 - 75) * 4,hard,"91 - 70 = 21
+21 - 5 = 16
+16 * 4 = 64
+FINAL: 64",64,True
+test_0398,87 * 90 - 17,hard,"87 * 90 = 90 * 80 + 90 * 7
+90 * 8 = 720
+90 * 80 = 7200
+90 * 7 = 630
+7200 + 630 = 7830
+7830 - 10 = 7820
+7820 - 7 = 7813
+FINAL: 7813",7813,True
+test_0399,(95 - 44) * 8,hard,"95 - 40 = 55
+55 - 4 = 51
+51 * 8 = 408
+FINAL: 408",408,True
+test_0400,33 + 4 * 5,medium,"First, do the multiplication inside the parentheses: 4 * 5 = 20
+Then, add the result to 33: 33 + 20 = 53
+FINAL: 53",53,True
+test_0401,49 * 86 - 15,hard,"49 * 86 = 86 * 40 + 86 * 9
+86 * 4 = 344
+86 * 40 = 3440
+86 * 9 = 774
+3440 + 774 = 4214
+4214 - 10 = 4204
+4204 - 5 = 4199
+FINAL: 4199",4199,True
+test_0402,24 + 3 * 9,medium,"First, do the multiplication inside the parentheses: 3 * 9 = 27
+Then, add the result to the first number: 24 + 27 = 51
+FINAL: 51",51,True
+test_0403,67 - 17,easy,"67 - 10 = 57
+57 - 7 = 50
+FINAL: 50",50,True
+test_0404,(92 - 31) * 5,hard,"92 - 30 = 62
+62 - 1 = 61
+61 * 5 = 305
+FINAL: 305",305,True
+test_0405,36 + 57,easy,"36 + 50 = 86
+86 + 7 = 93
+FINAL: 93",93,True
+test_0406,95 * 5,medium,"95 * 5 = 475
+FINAL: 475",475,True
+test_0407,(88 - 70) * 6,hard,"88 - 70 = 18
+18 * 6 = 108
+FINAL: 108",108,True
+test_0408,47 + 92,easy,"47 + 90 = 137
+137 + 2 = 139
+FINAL: 139",139,True
+test_0409,33 * 6,medium,"33 * 6 = 198
+FINAL: 198",198,True
+test_0410,18 + 45,easy,"18 + 40 = 58
+58 + 5 = 63
+FINAL: 63",63,True
+test_0411,18 + 98,easy,"18 + 90 = 108
+108 + 8 = 116
+FINAL: 116",116,True
+test_0412,55 * 99 - 95,hard,"55 * 99 = 99 * 50 + 99 * 5
+99 * 5 = 495
+99 * 50 = 4950
+4950 + 495 = 5445
+5445 - 90 = 5355
+5355 - 5 = 5350
+FINAL: 5350",5350,True
+test_0413,52 - 35,easy,"52 - 30 = 22
+22 - 5 = 17
+FINAL: 17",17,True
+test_0414,(36 - 15) * 3,hard,"36 - 10 = 26
+26 - 5 = 21
+21 * 3 = 63
+FINAL: 63",63,True
+test_0415,21 * 32 - 79,hard,"21 * 32 = 32 * 20 + 32 * 1
+32 * 2 = 64
+32 * 20 = 640
+32 * 1 = 32
+640 + 32 = 672
+672 - 70 = 602
+602 - 9 = 593
+FINAL: 593",593,True
+test_0416,11 * 35 - 19,hard,"11 * 35 = 35 * 10 + 35 * 1
+35 * 1 = 35
+35 * 10 = 350
+350 + 35 = 385
+385 - 10 = 375
+375 - 9 = 366
+FINAL: 366",366,True
+test_0417,(28 - 20) * 8,hard,"28 - 20 = 8
+8 * 8 = 64
+FINAL: 64",64,True
+test_0418,(95 - 32) * 2,hard,"95 - 30 = 65
+65 - 2 = 63
+63 * 2 = 126
+FINAL: 126",126,True
+test_0419,44 * 98 - 44,hard,"44 * 98 = 98 * 40 + 98 * 4
+98 * 4 = 392
+98 * 40 = 3920
+3920 + 392 = 4312
+4312 - 40 = 4272
+4272 - 4 = 4268
+FINAL: 4268",4268,True
+test_0420,92 * 7,medium,"92 * 7 = 644
+FINAL: 644",644,True
+test_0421,48 * 4,medium,"48 * 4 = 192
+FINAL: 192",192,True
+test_0422,94 - 77,easy,"94 - 70 = 24
+24 - 7 = 17
+FINAL: 17",17,True
+test_0423,17 * 44 - 31,hard,"17 * 44 = 44 * 10 + 44 * 7
+44 * 1 = 44
+44 * 10 = 440
+44 * 7 = 308
+440 + 308 = 748
+748 - 30 = 718
+718 - 1 = 717
+FINAL: 717",717,True
+test_0424,20 + 2 * 6,medium,"First, do the multiplication inside the parentheses: 2 * 6 = 12
+Then, add the result to the first number: 20 + 12 = 32
+FINAL: 32",32,True
+test_0425,73 - 42,easy,"73 - 40 = 33
+33 - 2 = 31
+FINAL: 31",31,True
+test_0426,65 * 85 - 51,hard,"65 * 85 = 85 * 60 + 85 * 5
+85 * 6 = 510
+85 * 5 = 425
+85 * 60 = 5100
+5100 + 425 = 5525
+5525 - 50 = 5475
+5475 - 1 = 5474
+FINAL: 5474",5474,True
+test_0427,74 + 79,easy,"74 + 70 = 144
+144 + 9 = 153
+FINAL: 153",153,True
+test_0428,74 - 33,easy,"74 - 30 = 44
+44 - 3 = 41
+FINAL: 41",41,True
+test_0429,14 * 87 - 28,hard,"14 * 87 = 87 * 10 + 87 * 4
+87 * 1 = 87
+87 * 4 = 348
+87 * 10 = 870
+870 + 348 = 1218
+1218 - 20 = 1198
+1198 - 8 = 1190
+FINAL: 1190",1190,True
+test_0430,51 * 8,medium,"51 * 8 = 408
+FINAL: 408",408,True
+test_0431,(64 - 62) * 9,hard,"64 - 62 = 2
+2 * 9 = 18
+FINAL: 18",18,True
+test_0432,66 - 44,easy,"66 - 40 = 26
+26 - 4 = 22
+FINAL: 22",22,True
+test_0433,24 + 3 * 8,medium,"First, do the multiplication inside the parentheses: 3 * 8 = 24
+Then, add the result to the first number: 24 + 24 = 48
+FINAL: 48",48,True
+test_0434,83 - 63,easy,"83 - 60 = 23
+23 - 3 = 20
+FINAL: 20",20,True
+test_0435,55 + 58,easy,"55 + 50 = 105
+105 + 8 = 113
+FINAL: 113",113,True
+test_0436,(91 - 81) * 9,hard,"91 - 80 = 11
+11 - 1 = 10
+10 * 9 = 90
+FINAL: 90",90,True
+test_0437,57 + 2 * 7,medium,"First, do the multiplication inside the parentheses: 2 * 7 = 14
+Then, add the result to 57: 57 + 14 = 71
+FINAL: 71",71,True
+test_0438,41 * 48 - 52,hard,"41 * 48 = 48 * 40 + 48 * 1
+48 * 4 = 192
+48 * 40 = 1920
+48 * 1 = 48
+1920 + 48 = 2068
+2068 - 50 = 1918
+1918 - 2 = 1916
+FINAL: 1916",1916,True
+test_0439,16 + 70,easy,"16 + 70 = 86
+FINAL: 86",86,True
+test_0440,67 - 54,easy,"67 - 50 = 17
+17 - 4 = 13
+FINAL: 13",13,True
+test_0441,19 * 8,medium,"19 * 8 = 152
+FINAL: 152",152,True
+test_0442,54 * 77 - 78,hard,"54 * 77 = 77 * 50 + 77 * 4
+77 * 5 = 385
+77 * 4 = 308
+77 * 50 = 3850
+3850 + 308 = 4158
+4158 - 70 = 4088
+4088 - 8 = 4080
+FINAL: 4080",4080,True
+test_0443,(76 - 70) * 4,hard,"76 - 70 = 6
+6 * 4 = 24
+FINAL: 24",24,True
+test_0444,23 + 2 * 3,medium,"First, do the multiplication inside the parentheses: 2 * 3 = 6
+Then, add the result to the first number: 23 + 6 = 29
+FINAL: 29",29,True
+test_0445,94 - 85,easy,"94 - 80 = 14
+14 - 5 = 9
+FINAL: 9",9,True
+test_0446,32 + 67,easy,"32 + 60 = 92
+92 + 7 = 109
+FINAL: 109",109,True
+test_0447,36 * 7,medium,"36 * 7 = 252
+FINAL: 252",252,True
+test_0448,50 + 73,easy,"50 + 70 = 120
+120 + 3 = 123
+FINAL: 123",123,True
+test_0449,25 - 15,easy,"25 - 10 = 15
+15 - 5 = 10
+FINAL: 10",10,True
+test_0450,63 * 8,medium,"63 * 8 = 504
+FINAL: 504",504,True
+test_0451,(92 - 49) * 5,hard,"92 - 40 = 52
+52 - 9 = 43
+43 * 5 = 215
+FINAL: 215",215,True
+test_0452,98 - 22,easy,"98 - 20 = 78
+78 - 2 = 76
+FINAL: 76",76,True
+test_0453,(74 - 24) * 9,hard,"74 - 20 = 54
+54 - 4 = 50
+50 * 9 = 450
+FINAL: 450",450,True
+test_0454,49 + 3 * 4,medium,"First, do the multiplication inside the parentheses: 3 * 4 = 12
+Then, add the result to 49: 49 + 12 = 61
+FINAL: 61",61,True
+test_0455,80 - 60,easy,"80 - 60 = 20
+FINAL: 20",20,True
+test_0456,(48 - 45) * 6,hard,"48 - 40 = 8
+8 - 5 = 3
+3 * 6 = 18
+FINAL: 18",18,True
+test_0457,22 * 77 - 69,hard,"22 * 77 = 77 * 20 + 77 * 2
+77 * 2 = 154
+77 * 20 = 1540
+1540 + 154 = 1794
+1794 - 60 = 1734
+1734 - 9 = 1725
+FINAL: 1725",1725,True
+test_0458,19 * 6,medium,"19 * 6 = 114
+FINAL: 114",114,True
+test_0459,(88 - 40) * 4,hard,"88 - 40 = 48
+48 * 4 = 192
+FINAL: 192",192,True
+test_0460,72 * 74 - 63,hard,"72 * 74 = 74 * 70 + 74 * 2
+74 * 7 = 518
+74 * 2 = 148
+74 * 70 = 5180
+5180 + 148 = 5328
+5328 - 60 = 5268
+5268 - 3 = 5265
+FINAL: 5265",5265,True
+test_0461,17 * 8,medium,"17 * 8 = 136
+FINAL: 136",136,True
+test_0462,10 + 71,easy,"10 + 70 = 80
+80 + 1 = 81
+FINAL: 81",81,True
+test_0463,87 * 5,medium,"87 * 5 = 435
+FINAL: 435",435,True
+test_0464,22 * 46 - 92,hard,"22 * 46 = 46 * 20 + 46 * 2
+46 * 2 = 92
+46 * 20 = 920
+46 * 2 = 92
+920 + 92 = 1012
+1012 - 90 = 922
+922 - 2 = 920
+FINAL: 920",920,True
+test_0465,98 - 19,easy,"98 - 10 = 88
+88 - 9 = 79
+FINAL: 79",79,True
+test_0466,62 + 6 * 7,medium,"First, do the multiplication inside the parentheses: 6 * 7 = 42
+Then, add the result to 62: 62 + 42 = 104
+FINAL: 104",104,True
+test_0467,21 * 2,medium,"21 * 2 = 42
+FINAL: 42",42,True
+test_0468,13 + 6 * 6,medium,"First, do the multiplication inside the parentheses: 6 * 6 = 36
+Then, add the result to 13: 13 + 36 = 49
+FINAL: 49",49,True
+test_0469,89 * 4,medium,"89 * 4 = 356
+FINAL: 356",356,True
+test_0470,14 * 7,medium,"14 * 7 = 98
+FINAL: 98",98,True
+test_0471,52 + 5 * 7,medium,"First, do the multiplication inside the parentheses: 5 * 7 = 35
+Then, add the result to 52: 52 + 35 = 87
+FINAL: 87",87,True
+test_0472,(92 - 74) * 8,hard,"92 - 70 = 22
+22 - 4 = 18
+18 * 8 = 144
+FINAL: 144",144,True
+test_0473,36 + 5 * 7,medium,"First, do the multiplication inside the parentheses: 5 * 7 = 35
+Then, add the result to 36: 36 + 35 = 71
+FINAL: 71",71,True
+test_0474,26 * 47 - 82,hard,"26 * 47 = 47 * 20 + 47 * 6
+47 * 2 = 94
+47 * 6 = 282
+47 * 20 = 940
+940 + 282 = 1222
+1222 - 80 = 1142
+1142 - 2 = 1140
+FINAL: 1140",1140,True
+test_0475,50 * 59 - 51,hard,"50 * 59 = 59 * 50 + 59 * 0
+59 * 5 = 295
+59 * 50 = 2950
+59 * 0 = 0
+2950 + 0 = 2950
+2950 - 50 = 2900
+2900 - 1 = 2899
+FINAL: 2899",2899,True
+test_0476,74 - 20,easy,"74 - 20 = 54
+FINAL: 54",54,True
+test_0477,58 + 60,easy,"58 + 60 = 118
+FINAL: 118",118,True
+test_0478,42 + 73,easy,"42 + 70 = 112
+112 + 3 = 115
+FINAL: 115",115,True
+test_0479,(97 - 74) * 4,hard,"97 - 70 = 27
+27 - 4 = 23
+23 * 4 = 92
+FINAL: 92",92,True
+test_0480,91 * 2,medium,"91 * 2 = 182
+FINAL: 182",182,True
+test_0481,14 * 76 - 97,hard,"14 * 76 = 76 * 10 + 76 * 4
+76 * 1 = 76
+76 * 4 = 304
+76 * 10 = 760
+760 + 304 = 1064
+1064 - 90 = 974
+974 - 7 = 967
+FINAL: 967",967,True
+test_0482,85 - 40,easy,"85 - 40 = 45
+FINAL: 45",45,True
+test_0483,17 + 6 * 6,medium,"First, do the multiplication inside the parentheses: 6 * 6 = 36
+Then, add the result to 17: 17 + 36 = 53
+FINAL: 53",53,True
+test_0484,79 - 55,easy,"79 - 50 = 29
+29 - 5 = 24
+FINAL: 24",24,True
+test_0485,78 + 4 * 5,medium,"First, do the multiplication inside the parentheses: 4 * 5 = 20
+Then, add the result to 78: 78 + 20 = 98
+FINAL: 98",98,True
+test_0486,23 * 4,medium,"23 * 4 = 92
+FINAL: 92",92,True
+test_0487,(49 - 16) * 2,hard,"49 - 10 = 39
+39 - 6 = 33
+33 * 2 = 66
+FINAL: 66",66,True
+test_0488,(43 - 18) * 6,hard,"43 - 10 = 33
+33 - 8 = 25
+25 * 6 = 150
+FINAL: 150",150,True
+test_0489,92 * 5,medium,"92 * 5 = 460
+FINAL: 460",460,True
+test_0490,90 - 45,easy,"90 - 40 = 50
+50 - 5 = 45
+FINAL: 45",45,True
+test_0491,35 * 72 - 89,hard,"35 * 72 = 72 * 30 + 72 * 5
+72 * 3 = 216
+72 * 5 = 360
+72 * 30 = 2160
+2160 + 360 = 2520
+2520 - 80 = 2440
+2440 - 9 = 2431
+FINAL: 2431",2431,True
+test_0492,34 + 36,easy,"34 + 30 = 64
+64 + 6 = 70
+FINAL: 70",70,True
+test_0493,65 * 9,medium,"65 * 9 = 585
+FINAL: 585",585,True
+test_0494,53 + 99,easy,"53 + 90 = 143
+143 + 9 = 152
+FINAL: 152",152,True
+test_0495,(65 - 56) * 7,hard,"65 - 50 = 15
+15 - 6 = 9
+9 * 7 = 63
+FINAL: 63",63,True
+test_0496,(54 - 45) * 8,hard,"54 - 40 = 14
+14 - 5 = 9
+9 * 8 = 72
+FINAL: 72",72,True
+test_0497,26 + 8 * 9,medium,"First, do the multiplication inside the parentheses: 8 * 9 = 72
+Then, add the result to the first number: 26 + 72 = 98
+FINAL: 98",98,True
+test_0498,38 + 58,easy,"38 + 50 = 88
+88 + 8 = 96
+FINAL: 96",96,True
+test_0499,12 + 2 * 4,medium,"First, do the multiplication inside the parentheses: 2 * 4 = 8
+Then, add the result to 12: 12 + 8 = 20
+FINAL: 20",20,True
+test_0500,17 + 69,easy,"17 + 60 = 77
+77 + 9 = 86
+FINAL: 86",86,True
+test_0501,21 + 87,easy,"21 + 80 = 101
+101 + 7 = 108
+FINAL: 108",108,True
+test_0502,59 + 85,easy,"59 + 80 = 139
+139 + 5 = 144
+FINAL: 144",144,True
+test_0503,84 + 96,easy,"84 + 90 = 174
+174 + 6 = 180
+FINAL: 180",180,True
+test_0504,62 - 23,easy,"62 - 20 = 42
+42 - 3 = 39
+FINAL: 39",39,True
+test_0505,65 * 8,medium,"65 * 8 = 520
+FINAL: 520",520,True
+test_0506,(91 - 14) * 7,hard,"91 - 10 = 81
+81 - 4 = 77
+77 * 7 = 539
+FINAL: 539",539,True
+test_0507,97 - 36,easy,"97 - 30 = 67
+67 - 6 = 61
+FINAL: 61",61,True
+test_0508,21 + 69,easy,"21 + 60 = 81
+81 + 9 = 90
+FINAL: 90",90,True
+test_0509,21 * 4,medium,"21 * 4 = 84
+FINAL: 84",84,True
+test_0510,54 - 19,easy,"54 - 10 = 44
+44 - 9 = 35
+FINAL: 35",35,True
+test_0511,54 * 4,medium,"54 * 4 = 216
+FINAL: 216",216,True
+test_0512,42 + 3 * 9,medium,"First, do the multiplication inside the parentheses: 3 * 9 = 27
+Then, add the result to 42: 42 + 27 = 69
+FINAL: 69",69,True
+test_0513,25 + 66,easy,"25 + 60 = 85
+85 + 6 = 91
+FINAL: 91",91,True
+test_0514,(54 - 20) * 3,hard,"54 - 20 = 34
+34 * 3 = 102
+FINAL: 102",102,True
+test_0515,54 - 28,easy,"54 - 20 = 34
+34 - 8 = 26
+FINAL: 26",26,True
+test_0516,53 + 2 * 4,medium,"First, do the multiplication inside the parentheses: 2 * 4 = 8
+Then, add the result to 53: 53 + 8 = 61
+FINAL: 61",61,True
+test_0517,(51 - 11) * 8,hard,"51 - 10 = 41
+41 - 1 = 40
+40 * 8 = 320
+FINAL: 320",320,True
+test_0518,93 - 30,easy,"93 - 30 = 63
+FINAL: 63",63,True
+test_0519,78 + 2 * 8,medium,"First, do the multiplication inside the parentheses: 2 * 8 = 16
+Then, add the result to 78: 78 + 16 = 94
+FINAL: 94",94,True
+test_0520,99 * 3,medium,"99 * 3 = 297
+FINAL: 297",297,True
+test_0521,35 - 13,easy,"35 - 10 = 25
+25 - 3 = 22
+FINAL: 22",22,True
+test_0522,42 * 6,medium,"42 * 6 = 252
+FINAL: 252",252,True
+test_0523,(74 - 61) * 9,hard,"74 - 60 = 14
+14 - 1 = 13
+13 * 9 = 117
+FINAL: 117",117,True
+test_0524,61 * 4,medium,"61 * 4 = 244
+FINAL: 244",244,True
+test_0525,(29 - 22) * 7,hard,"29 - 20 = 9
+9 - 2 = 7
+7 * 7 = 49
+FINAL: 49",49,True
+test_0526,(82 - 56) * 8,hard,"82 - 50 = 32
+32 - 6 = 26
+26 * 8 = 208
+FINAL: 208",208,True
+test_0527,11 + 2 * 6,medium,"First, do the multiplication inside the parentheses: 2 * 6 = 12
+Then, add the result to 11: 11 + 12 = 23
+FINAL: 23",23,True
+test_0528,64 + 80,easy,"64 + 80 = 144
+FINAL: 144",144,True
+test_0529,25 * 85 - 29,hard,"25 * 85 = 85 * 20 + 85 * 5
+85 * 2 = 170
+85 * 5 = 425
+85 * 20 = 1700
+1700 + 425 = 2125
+2125 - 20 = 2105
+2105 - 9 = 2096
+FINAL: 2096",2096,True
+test_0530,90 - 89,easy,"90 - 80 = 10
+10 - 9 = 1
+FINAL: 1",1,True
+test_0531,84 + 98,easy,"84 + 90 = 174
+174 + 8 = 182
+FINAL: 182",182,True
+test_0532,71 + 3 * 8,medium,"First, do the multiplication inside the parentheses: 3 * 8 = 24
+Then, add the result to 71: 71 + 24 = 95
+FINAL: 95",95,True
+test_0533,25 + 73,easy,"25 + 70 = 95
+95 + 3 = 98
+FINAL: 98",98,True
+test_0534,23 * 30 - 49,hard,"23 * 30 = 30 * 20 + 30 * 3
+30 * 2 = 60
+30 * 3 = 90
+30 * 20 = 600
+600 + 90 = 690
+690 - 40 = 650
+650 - 9 = 641
+FINAL: 641",641,True
+test_0535,92 - 10,easy,"92 - 10 = 82
+FINAL: 82",82,True
+test_0536,45 + 60,easy,"45 + 60 = 105
+FINAL: 105",105,True
+test_0537,70 * 9,medium,"70 * 9 = 630
+FINAL: 630",630,True
+test_0538,58 * 67 - 61,hard,"58 * 67 = 67 * 50 + 67 * 8
+67 * 5 = 335
+67 * 50 = 3350
+67 * 8 = 536
+3350 + 536 = 3886
+3886 - 60 = 3826
+3826 - 1 = 3825
+FINAL: 3825",3825,True
+test_0539,65 + 7 * 8,medium,"First, do the multiplication inside the parentheses: 7 * 8 = 56
+Then, add the result to 65: 65 + 56 = 121
+FINAL: 121",121,True
+test_0540,(72 - 35) * 3,hard,"72 - 30 = 42
+42 - 5 = 37
+37 * 3 = 111
+FINAL: 111",111,True
+test_0541,44 + 46,easy,"44 + 40 = 84
+84 + 6 = 90
+FINAL: 90",90,True
+test_0542,(84 - 15) * 7,hard,"84 - 10 = 74
+74 - 5 = 79
+79 * 7 = 553
+FINAL: 553",553,True
+test_0543,16 * 62 - 44,hard,"16 * 62 = 62 * 10 + 62 * 6
+62 * 1 = 62
+62 * 6 = 372
+62 * 10 = 620
+620 + 372 = 992
+992 - 40 = 952
+952 - 4 = 948
+FINAL: 948",948,True
+test_0544,64 + 7 * 9,medium,"First, do the multiplication inside the parentheses: 7 * 9 = 63
+Then, add the result to 64: 64 + 63 = 127
+FINAL: 127",127,True
+test_0545,44 * 88 - 85,hard,"44 * 88 = 88 * 40 + 88 * 4
+88 * 4 = 352
+88 * 40 = 3520
+3520 + 352 = 3872
+3872 - 80 = 3792
+3792 - 5 = 3787
+FINAL: 3787",3787,True
+test_0546,62 + 90,easy,"62 + 90 = 152
+FINAL: 152",152,True
+test_0547,61 + 3 * 6,medium,"First, do the multiplication inside the parentheses: 3 * 6 = 18
+Then, add the result to 61: 61 + 18 = 79
+FINAL: 79",79,True
+test_0548,78 + 8 * 9,medium,"First, do the multiplication inside the parentheses: 8 * 9 = 72
+Then, add the result to 78: 78 + 72 = 150
+FINAL: 150",150,True
+test_0549,30 * 51 - 73,hard,"30 * 51 = 51 * 30 + 51 * 0
+51 * 3 = 153
+51 * 30 = 1530
+51 * 0 = 0
+1530 + 0 = 1530
+1530 - 70 = 1460
+1460 - 3 = 1457
+FINAL: 1457",1457,True
+test_0550,22 * 60 - 42,hard,"22 * 60 = 60 * 20 + 60 * 2
+60 * 2 = 120
+60 * 20 = 1200
+1200 + 120 = 1320
+1320 - 40 = 1280
+1280 - 2 = 1278
+FINAL: 1278",1278,True
+test_0551,17 + 71,easy,"17 + 70 = 87
+87 + 1 = 88
+FINAL: 88",88,True
+test_0552,(58 - 57) * 5,hard,"58 - 50 = 8
+8 - 7 = 1
+1 * 5 = 5
+FINAL: 5",5,True
+test_0553,11 + 4 * 5,medium,"First, do the multiplication inside the parentheses: 4 * 5 = 20
+Then, add the result to 11: 11 + 20 = 31
+FINAL: 31",31,True
+test_0554,11 * 63 - 96,hard,"11 * 63 = 63 * 10 + 63 * 1
+63 * 1 = 63
+63 * 10 = 630
+630 + 63 = 733
+733 - 90 = 643
+643 - 6 = 637
+FINAL: 637",637,True
+test_0555,71 + 80,easy,"71 + 80 = 151
+FINAL: 151",151,True
+test_0556,49 * 2,medium,"49 * 2 = 98
+FINAL: 98",98,True
+test_0557,98 - 10,easy,"98 - 10 = 88
+FINAL: 88",88,True
+test_0558,33 * 47 - 26,hard,"33 * 47 = 47 * 30 + 47 * 3
+47 * 3 = 141
+47 * 30 = 1410
+47 * 3 = 141
+1410 + 141 = 1551
+1551 - 20 = 1531
+1531 - 6 = 1525
+FINAL: 1525",1525,True
+test_0559,16 + 3 * 9,medium,"First, do the multiplication inside the parentheses: 3 * 9 = 27
+Then, add the result to 16: 16 + 27 = 43
+FINAL: 43",43,True
+test_0560,29 * 75 - 18,hard,"29 * 75 = 75 * 20 + 75 * 9
+75 * 2 = 150
+75 * 20 = 1500
+75 * 9 = 675
+1500 + 675 = 2175
+2175 - 10 = 2165
+2165 - 8 = 2157
+FINAL: 2157",2157,True
+test_0561,37 + 3 * 5,medium,"First, do the multiplication inside the parentheses: 3 * 5 = 15
+Then, add the result to 37: 37 + 15 = 52
+FINAL: 52",52,True
+test_0562,20 * 94 - 33,hard,"20 * 94 = 94 * 20 + 94 * 0
+94 * 2 = 188
+94 * 20 = 1880
+94 * 0 = 0
+1880 + 0 = 1880
+1880 - 30 = 1850
+1850 - 3 = 1847
+FINAL: 1847",1847,True
+test_0563,88 + 2 * 4,medium,"First, do the multiplication inside the parentheses: 2 * 4 = 8
+Then, add the result to 88: 88 + 8 = 96
+FINAL: 96",96,True
+test_0564,64 * 4,medium,"64 * 4 = 256
+FINAL: 256",256,True
+test_0565,57 * 69 - 87,hard,"57 * 69 = 69 * 50 + 69 * 7
+69 * 5 = 345
+69 * 50 = 3450
+69 * 7 = 483
+3450 + 483 = 3933
+3933 - 80 = 3853
+3853 - 7 = 3846
+FINAL: 3846",3846,True
+test_0566,69 + 73,easy,"69 + 70 = 139
+139 + 3 = 142
+FINAL: 142",142,True
+test_0567,42 + 7 * 8,medium,"First, do the multiplication inside the parentheses: 7 * 8 = 56
+Then, add the result to 42: 42 + 56 = 98
+FINAL: 98",98,True
+test_0568,36 * 84 - 91,hard,"36 * 84 = 84 * 30 + 84 * 6
+84 * 3 = 252
+84 * 30 = 2520
+84 * 6 = 504
+2520 + 504 = 2024
+2024 - 90 = 1934
+1934 - 1 = 1933
+FINAL: 1933",1933,True
+test_0569,(86 - 28) * 7,hard,"86 - 20 = 66
+66 - 8 = 58
+58 * 7 = 406
+FINAL: 406",406,True
+test_0570,34 + 68,easy,"34 + 60 = 94
+94 + 8 = 102
+FINAL: 102",102,True
+test_0571,82 - 38,easy,"82 - 30 = 52
+52 - 8 = 44
+FINAL: 44",44,True
+test_0572,72 - 50,easy,"72 - 50 = 22
+FINAL: 22",22,True
+test_0573,79 * 80 - 44,hard,"79 * 80 = 80 * 70 + 80 * 9
+80 * 7 = 560
+80 * 9 = 720
+80 * 70 = 5600
+5600 + 720 = 6320
+6320 - 40 = 6280
+6280 - 4 = 6276
+FINAL: 6276",6276,True
+test_0574,84 + 6 * 8,medium,"First, do the multiplication inside the parentheses: 6 * 8 = 48
+Then, add the result to 84: 84 + 48 = 132
+FINAL: 132",132,True
+test_0575,92 + 8 * 8,medium,"First, do the multiplication inside the parentheses: 8 * 8 = 64
+Then, add the result to 92: 92 + 64 = 156
+FINAL: 156",156,True
+test_0576,51 + 2 * 8,medium,"First, do the multiplication inside the parentheses: 2 * 8 = 16
+Then, add the result to 51: 51 + 16 = 67
+FINAL: 67",67,True
+test_0577,11 * 72 - 56,hard,"11 * 72 = 72 * 10 + 72 * 1
+72 * 1 = 72
+72 * 10 = 720
+720 + 72 = 892
+892 - 50 = 842
+842 - 6 = 836
+FINAL: 836",836,True
+test_0578,67 + 84,easy,"67 + 80 = 147
+147 + 4 = 151
+FINAL: 151",151,True
+test_0579,(70 - 18) * 2,hard,"70 - 10 = 60
+60 - 8 = 52
+52 * 2 = 104
+FINAL: 104",104,True
+test_0580,56 + 2 * 7,medium,"First, do the multiplication inside the parentheses: 2 * 7 = 14
+Then, add the result to 56: 56 + 14 = 70
+FINAL: 70",70,True
+test_0581,(48 - 26) * 2,hard,"48 - 20 = 28
+28 - 6 = 22
+22 * 2 = 44
+FINAL: 44",44,True
+test_0582,99 + 3 * 6,medium,"First, do the multiplication inside the parentheses: 3 * 6 = 18
+Then, add the result to 99: 99 + 18 = 117
+FINAL: 117",117,True
+test_0583,50 * 84 - 50,hard,"50 * 84 = 84 * 50 + 84 * 0
+84 * 5 = 420
+84 * 50 = 4200
+84 * 0 = 0
+4200 + 0 = 4200
+4200 - 50 = 4150
+FINAL: 4150",4150,True
+test_0584,(35 - 25) * 5,hard,"35 - 20 = 15
+15 - 5 = 10
+10 * 5 = 50
+FINAL: 50",50,True
+test_0585,(56 - 18) * 9,hard,"56 - 10 = 46
+46 - 8 = 38
+38 * 9 = 342
+FINAL: 342",342,True
+test_0586,17 + 7 * 8,medium,"First, do the multiplication inside the parentheses: 7 * 8 = 56
+Then, add the result to 17: 17 + 56 = 73
+FINAL: 73",73,True
+test_0587,45 + 8 * 9,medium,"First, do the multiplication inside the parentheses: 8 * 9 = 72
+Then, add the result to 45: 45 + 72 = 117
+FINAL: 117",117,True
+test_0588,12 * 56 - 48,hard,"12 * 56 = 56 * 10 + 56 * 2
+56 * 1 = 56
+56 * 2 = 112
+56 * 10 = 560
+560 + 112 = 672
+672 - 40 = 632
+632 - 8 = 624
+FINAL: 624",624,True
+test_0589,(70 - 17) * 5,hard,"70 - 10 = 60
+60 - 7 = 53
+53 * 5 = 265
+FINAL: 265",265,True
+test_0590,91 * 95 - 68,hard,"91 * 95 = 95 * 90 + 95 * 1
+95 * 9 = 855
+95 * 1 = 95
+95 * 90 = 8550
+8550 + 95 = 9645
+9645 - 60 = 9585
+9585 - 8 = 9577
+FINAL: 9577",9577,True
+test_0591,22 * 9,medium,"22 * 9 = 198
+FINAL: 198",198,True
+test_0592,67 * 6,medium,"67 * 6 = 342
+FINAL: 342",342,True
+test_0593,50 + 65,easy,"50 + 60 = 110
+110 + 5 = 115
+FINAL: 115",115,True
+test_0594,(88 - 29) * 7,hard,"88 - 20 = 68
+68 - 9 = 59
+59 * 7 = 413
+FINAL: 413",413,True
+test_0595,21 + 3 * 3,medium,"First, do the multiplication inside the parentheses: 3 * 3 = 9
+Then, add the result to the first number: 21 + 9 = 30
+FINAL: 30",30,True
+test_0596,38 * 39 - 26,hard,"38 * 39 = 39 * 30 + 39 * 8
+39 * 3 = 117
+39 * 30 = 1170
+39 * 8 = 312
+1170 + 312 = 1482
+1482 - 20 = 1462
+1462 - 6 = 1456
+FINAL: 1456",1456,True
+test_0597,93 - 33,easy,"93 - 30 = 63
+63 - 3 = 60
+FINAL: 60",60,True
+test_0598,(76 - 18) * 8,hard,"76 - 10 = 66
+66 - 8 = 58
+58 * 8 = 464
+FINAL: 464",464,True
+test_0599,(76 - 44) * 6,hard,"76 - 40 = 36
+36 - 4 = 32
+32 * 6 = 192
+FINAL: 192",192,True

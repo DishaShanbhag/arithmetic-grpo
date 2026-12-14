@@ -1,0 +1,11 @@
+# Versions used for every run (Google Colab, Python 3.13, NVIDIA L4 / A100)
+torch            # Colab's preinstalled CUDA build
+transformers==5.25.1
+peft==0.22.0
+trl==1.19.0
+accelerate==1.16.0
+datasets==5.2.0
+pandas
+numpy
+safetensors
+matplotlib
