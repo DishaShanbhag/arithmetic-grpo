@@ -82,8 +82,7 @@ results/      plots
 ## Reproduce the submission (inference only)
 
 1. Install the pinned versions: `pip install -r requirements.txt`.
-2. Download the competition CSVs into `outputs/data/`.
-3. Run:
+2. Run (the competition CSVs are in `outputs/data/`):
 
 ```bash
 cd final
@@ -99,7 +98,7 @@ python infer.py --adapter none    --questions ../outputs/data/validation.csv --o
 
 The notebooks were run on Google Colab with Drive mounted, using `PROJECT_DIR = /content/drive/MyDrive/project 2`.
 
-1. Copy this repository's `outputs/` folder to `MyDrive/project 2/outputs/` and add the competition CSVs to `outputs/data/`.
+1. Copy this repository's `outputs/` folder to `MyDrive/project 2/outputs/`.
 2. Delete `outputs/iter4/` except `sft_data.jsonl`, so the runs start fresh.
 3. Run `notebooks/08_recipe4_data_and_sft_3ep.ipynb`.
    - It finds `sft_data.jsonl`, skips data writing, and trains SFT for 3 epochs.
