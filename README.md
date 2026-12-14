@@ -30,6 +30,8 @@ Validation accuracy is from `final/infer.py` (float32, greedy), file `final/val_
 
 Numbers come from `outputs/results.json` (base and baseline) and `outputs/iter4/` (Recipe 4). The SFT-only row is the bfloat16 evaluation during SFT (`outputs/iter4/sft/sel_epoch3.csv`).
 
+![Validation accuracy by difficulty](results/main_comparison.png)
+
 ### GRPO's contribution
 
 Model selection used 600 held-out questions: the 300 validation questions plus a 300-question dev split held out from training (`outputs/iter3a/dev.csv`, 50 per question type). Training never saw them.
@@ -44,6 +46,21 @@ The SFT model's main remaining error was using the new subtraction order when th
 ![Recipe 4 GRPO training reward and held-out errors](results/recipe4_grpo_training.png)
 
 Left: mean GRPO reward per step. Right: greedy wrong answers on the 600 held-out questions at each saved checkpoint; step 60 was selected.
+
+### Controlled variations
+
+**SFT data source.** Same SFT and GRPO settings; only the `a * b - c` training solutions differ:
+- Recipe 4: written by 3a.
+- 4c: written by a script for every training question.
+- 4d: written by 3a, with script solutions only where 3a had none.
+
+GRPO helped most when the SFT data was written by the model itself.
+
+![GRPO's contribution by SFT data source](results/grpo_contribution_by_data_source.png)
+
+**Number of SFT epochs.** Same data and settings, 3 vs 6 epochs. The 6-epoch schedule does not reach the 3-epoch result on `a * b - c` (0.89 vs 0.92).
+
+![SFT epochs ablation](results/sft_epochs_ablation.png)
 
 ## The method in short
 
@@ -76,7 +93,7 @@ final/        the submission: LoRA adapter, prompt and parser (arith_common.py),
 notebooks/    executed Colab notebooks, in the order the work was done (see below)
 outputs/      everything the notebooks saved: results.json per run, SFT data, adapters of the main models,
               GRPO logs (trainer_state.json), per-question evaluations
-results/      plots
+results/      plots, and make_plots.py, which draws them from outputs/ (python results/make_plots.py)
 ```
 
 ## Reproduce the submission (inference only)
